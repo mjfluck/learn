@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课程中心 - 内容与资源</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f5f7fa; color: #333; display: flex; min-height: 100vh; }
+
+/* Sidebar */
+.sidebar { width: 250px; background: #fff; border-right: 1px solid #e0e0e0; display: flex; flex-direction: column; position: fixed; top: 0; left: 0; bottom: 0; z-index: 100; }
+.sidebar-header { padding: 14px 16px; border-bottom: 1px solid #e8eaed; }
+.sidebar-header h1 { font-size: 16px; color: #1a73e8; }
+.sidebar-header p { font-size: 11px; color: #888; margin-top: 2px; }
+.sidebar-search { padding: 8px 12px; }
+.sidebar-search input { width: 100%; padding: 6px 10px; border: 1px solid #dadce0; border-radius: 6px; font-size: 13px; outline: none; }
+.sidebar-search input:focus { border-color: #1a73e8; }
+.lesson-list { flex: 1; overflow-y: auto; padding: 2px 0; }
+.lesson-item { display: flex; align-items: center; padding: 5px 14px; cursor: pointer; border-left: 3px solid transparent; font-size: 12px; transition: all .12s; }
+.lesson-item:hover { background: #f1f3f4; }
+.lesson-item.active { background: #e8f0fe; border-left-color: #1a73e8; font-weight: 500; }
+.lesson-item .num { color: #1a73e8; font-weight: 600; min-width: 34px; font-size: 11px; }
+.lesson-item .title-txt { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12px; }
+.lesson-item .type-badge { font-size: 9px; padding: 1px 5px; border-radius: 3px; margin-left: 4px; flex-shrink: 0; }
+.lesson-item .type-badge.sp { background: #e8f0fe; color: #1967d2; }
+.lesson-item .type-badge.vp { background: #fef7e0; color: #e37400; }
+.sidebar-toggle { display: none; position: fixed; top: 10px; left: 10px; z-index: 200; background: #1a73e8; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 18px; }
+
+/* Main */
+.main { margin-left: 250px; flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+/* Stats bar */
+.stats-bar { display: flex; gap: 8px; padding: 12px 20px; background: #fff; border-bottom: 1px solid #e8eaed; flex-wrap: wrap; }
+.stat-pill { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px; border-radius: 14px; font-size: 12px; background: #f5f7fa; color: #555; }
+.stat-pill strong { color: #1a73e8; font-size: 14px; }
+.stat-pill .dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+.stat-pill .dot.green { background: #34a853; }
+.stat-pill .dot.orange { background: #fbbc04; }
+
+/* Content area - left/right split */
+.content-split { flex: 1; display: flex; overflow: hidden; }
+.column { overflow-y: auto; padding: 16px 20px; }
+.col-content { flex: 3; border-right: 1px solid #e8eaed; }
+.col-mapping { flex: 2; min-width: 280px; }
+
+/* Loading */
+.loading { display: flex; align-items: center; justify-content: center; height: 100%; color: #888; flex-direction: column; gap: 10px; }
+.loading .spinner { width: 28px; height: 28px; border: 3px solid #e0e0e0; border-top-color: #1a73e8; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Lesson Card (content side) */
+.lesson-card .card-header { margin-bottom: 14px; }
+.lesson-card .card-header .cid { font-size: 20px; font-weight: 700; color: #1a73e8; }
+.lesson-card .card-header .ctitle { font-size: 15px; color: #444; margin-left: 8px; }
+.lesson-card .card-header .ctype { display: inline-block; padding: 2px 8px; border-radius: 8px; font-size: 10px; font-weight: 500; margin-left: 8px; vertical-align: middle; }
+.lesson-card .card-header .ctype.sp { background: #e8f0fe; color: #1967d2; }
+.lesson-card .card-header .ctype.vp { background: #fef7e0; color: #e37400; }
+.pattern-box { background: #f8faff; border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; border-left: 3px solid #1a73e8; }
+.pattern-box .label { font-size: 11px; color: #666; margin-bottom: 2px; text-transform: uppercase; letter-spacing: .5px; }
+.pattern-box .text { font-size: 14px; line-height: 1.5; }
+.pattern-box .phonetic { font-size: 12px; color: #5f6368; font-family: 'Courier New', monospace; }
+.section-block { margin-bottom: 12px; }
+.section-block .section-title { font-size: 13px; font-weight: 600; color: #555; margin-bottom: 6px; }
+.section-block .section-title .count { font-size: 10px; color: #999; font-weight: 400; }
+.sentence-pair { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid #f5f5f5; }
+.sentence-pair:last-child { border-bottom: none; }
+.sentence-pair .en { flex: 1; font-style: italic; color: #222; font-size: 13px; }
+.sentence-pair .cn { flex: 1; color: #666; font-size: 13px; }
+.vocab-grid { display: flex; flex-wrap: wrap; gap: 4px; }
+.vocab-item { padding: 3px 10px; background: #f8f9fa; border-radius: 4px; font-size: 12px; font-family: 'Courier New', monospace; color: #333; }
+.image-gallery { margin-top: 10px; padding-top: 10px; border-top: 1px solid #f0f1f3; }
+.image-gallery .gallery-title { font-size: 12px; color: #666; margin-bottom: 6px; }
+.image-gallery .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 6px; }
+.image-gallery .gallery img { width: 100%; border-radius: 4px; border: 1px solid #eee; cursor: pointer; transition: transform .2s; }
+.image-gallery .gallery img:hover { transform: scale(1.08); }
+
+/* Mapping side */
+.mapping-card { }
+.mapping-card .mc-title { font-size: 15px; font-weight: 600; color: #1a73e8; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #1a73e8; }
+.mapping-card .mc-section { margin-bottom: 14px; }
+.mapping-card .mc-section .mcs-title { font-size: 12px; font-weight: 600; color: #555; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+.mapping-card .mcs-title .tag { font-size: 10px; padding: 1px 6px; border-radius: 4px; }
+.mapping-card .mcs-title .tag.ok { background: #e6f4ea; color: #1e7e34; }
+.mapping-card .mcs-title .tag.miss { background: #fce8e6; color: #c5221f; }
+.mp-table { width: 100%; font-size: 12px; border-collapse: collapse; }
+.mp-table td { padding: 4px 8px; border-bottom: 1px solid #f0f1f3; }
+.mp-table td:first-child { color: #888; width: 70px; }
+.mp-table td:last-child { color: #333; word-break: break-all; font-family: 'Courier New', monospace; font-size: 11px; }
+.status-badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 10px; font-size: 12px; font-weight: 500; }
+.status-badge.complete { background: #e6f4ea; color: #1e7e34; }
+.status-badge.incomplete { background: #fce8e6; color: #c5221f; }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+.dot.yes { background: #34a853; }
+.dot.no { background: #ea4335; }
+.resource-path { font-size: 11px; color: #666; font-family: 'Courier New', monospace; word-break: break-all; background: #f8f9fa; padding: 6px 10px; border-radius: 4px; margin-top: 2px; }
+
+/* Placeholder */
+.placeholder { display: flex; align-items: center; justify-content: center; height: 100%; color: #bbb; font-size: 14px; flex-direction: column; gap: 8px; }
+
+/* Footer */
+.footer { text-align: center; padding: 10px; color: #bbb; font-size: 11px; border-top: 1px solid #e8eaed; }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .sidebar { transform: translateX(-100%); width: 240px; }
+  .sidebar.open { transform: translateX(0); }
+  .sidebar-toggle { display: block; }
+  .main { margin-left: 0; }
+  .content-split { flex-direction: column; }
+  .col-content { border-right: none; border-bottom: 1px solid #e8eaed; flex: none; }
+  .col-mapping { flex: none; }
+  .stats-bar { padding: 8px 12px; }
+  .stat-pill { font-size: 11px; padding: 3px 8px; }
+}
+</style>
+</head>
+<body>
+
+<button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <h1>课程中心</h1>
+    <p id="sidebarInfo">加载中...</p>
+  </div>
+  <div class="sidebar-search">
+    <input type="text" id="searchInput" placeholder="搜索课号或标题..." oninput="filterLessons()">
+  </div>
+  <div class="lesson-list" id="lessonList"></div>
+</div>
+
+<div class="main">
+  <div class="stats-bar" id="statsBar"></div>
+  <div class="content-split">
+    <div class="column col-content" id="colContent">
+      <div class="loading" id="loadingIndicator">
+        <div class="spinner"></div>
+        <div>加载课程数据...</div>
+      </div>
+    </div>
+    <div class="column col-mapping" id="colMapping">
+      <div class="loading" id="mappingLoading">
+        <div class="spinner"></div>
+        <div>加载映射数据...</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <span id="footerInfo"></span>
+  </div>
+</div>
+
+<script>
+let contentData = null;
+let mappingData = null;
+let currentId = null;
+let filteredIds = [];
+
+function el(id) { return document.getElementById(id); }
+function toggleSidebar() { el('sidebar').classList.toggle('open'); }
+
+function loadData() {
+  if (location.protocol === 'file:') {
+    el('colContent').innerHTML = '<div class="placeholder"><p style="color:#ea4335;font-size:16px;">请通过 HTTP 访问</p><p>http://localhost:8000/integrated_course_viewer.html</p></div>';
+    return;
+  }
+  Promise.all([
+    fetch('courses_content.json?v=' + Date.now()).then(r => r.json()),
+    fetch('course_mapping.json?v=' + Date.now()).then(r => r.json())
+  ])
+  .then(function(results) {
+    contentData = results[0];
+    mappingData = results[1];
+    el('loadingIndicator').style.display = 'none';
+    el('mappingLoading').style.display = 'none';
+    renderStats();
+    renderSidebar();
+    if (contentData.lessons.length > 0) {
+      showLesson(contentData.lessons[0].id);
+    }
+    el('footerInfo').textContent = '数据: courses_content.json + course_mapping.json | ' + contentData.total + ' 课';
+  })
+  .catch(function(e) {
+    el('colContent').innerHTML = '<div class="placeholder"><p style="color:#ea4335;">加载失败: ' + e.message + '</p></div>';
+    el('colMapping').innerHTML = '';
+  });
+}
+
+function renderStats() {
+  if (!mappingData) return;
+  var c = mappingData.courses;
+  var total = c.length;
+  var complete = c.filter(function(x) { return x.status === 'complete'; }).length;
+  var hasV = c.filter(function(x) { return x.resources.video.exists; }).length;
+  var hasO = c.filter(function(x) { return x.resources.audio_original.exists && x.resources.audio_original.file_count > 0; }).length;
+  var hasT = c.filter(function(x) { return x.resources.audio_teacher.exists && x.resources.audio_teacher.file_count > 0; }).length;
+  el('statsBar').innerHTML = [
+    '<span class="stat-pill"><strong>' + total + '</strong> 课程</span>',
+    '<span class="stat-pill"><span class="dot green"></span> 完整 <strong>' + complete + '</strong></span>',
+    '<span class="stat-pill"><span class="dot green"></span> 有视频 <strong>' + hasV + '</strong></span>',
+    '<span class="stat-pill"><span class="dot green"></span> 有原声 <strong>' + hasO + '</strong></span>',
+    '<span class="stat-pill"><span class="dot green"></span> 有带读 <strong>' + hasT + '</strong></span>'
+  ].join('');
+}
+
+function renderSidebar() {
+  if (!contentData) return;
+  var list = el('lessonList');
+  filteredIds = contentData.lessons.map(function(l) { return l.id; });
+  list.innerHTML = contentData.lessons.map(function(l) {
+    var label = l.type === 'vocab_pronunciation' ? '词汇' : '句型';
+    var cls = l.type === 'vocab_pronunciation' ? 'vp' : 'sp';
+    return '<div class="lesson-item" data-id="' + l.id + '" onclick="showLesson(\'' + l.id + '\')">' +
+      '<span class="num">L' + l.id + '</span>' +
+      '<span class="title-txt">' + esc(l.title.substring(0, 24)) + '</span>' +
+      '<span class="type-badge ' + cls + '">' + label + '</span></div>';
+  }).join('');
+  el('sidebarInfo').textContent = contentData.total + ' 课';
+}
+
+function filterLessons() {
+  var q = el('searchInput').value.trim().toLowerCase();
+  var items = document.querySelectorAll('.lesson-item');
+  var count = 0;
+  var fids = [];
+  items.forEach(function(item) {
+    var id = item.dataset.id;
+    var l = contentData.lessons.find(function(x) { return x.id === id; });
+    var match = !q || id.includes(q) || (l.title || '').toLowerCase().includes(q) || (l.pattern || '').toLowerCase().includes(q);
+    item.style.display = match ? 'flex' : 'none';
+    if (match) { count++; fids.push(id); }
+  });
+  filteredIds = fids;
+  el('sidebarInfo').textContent = contentData.total + ' 课 (显示' + count + ')';
+  var first = document.querySelector('.lesson-item[style*="flex"]');
+  if (first) showLesson(first.dataset.id);
+}
+
+function showLesson(id) {
+  var l = contentData.lessons.find(function(x) { return x.id === id; });
+  var m = mappingData ? mappingData.courses.find(function(x) { return x.id === id; }) : null;
+  if (!l) return;
+  currentId = id;
+
+  document.querySelectorAll('.lesson-item').forEach(function(el) {
+    el.classList.toggle('active', el.dataset.id === id);
+    if (el.dataset.id === id) el.scrollIntoView({ block: 'nearest' });
+  });
+
+  renderContent(l);
+  renderMapping(m, id);
+}
+
+function renderContent(l) {
+  var html = '<div class="lesson-card">';
+  var typeLabel = l.type === 'vocab_pronunciation' ? '词汇发音课' : '句型课';
+  var typeCls = l.type === 'vocab_pronunciation' ? 'vp' : 'sp';
+  html += '<div class="card-header">';
+  html += '<span class="cid">L' + l.id + '</span>';
+  html += '<span class="ctitle">' + esc(l.title) + '</span>';
+  html += '<span class="ctype ' + typeCls + '">' + typeLabel + '</span>';
+  html += '</div>';
+
+  if (l.pattern) {
+    html += '<div class="pattern-box"><div class="label">句型</div><div class="text">' + esc(l.pattern) + '</div>';
+    if (l.pattern_phonetic) html += '<div class="phonetic">' + esc(l.pattern_phonetic) + '</div>';
+    html += '</div>';
+  }
+
+  if (l.practice_en && l.practice_en.length > 0) {
+    html += '<div class="section-block"><div class="section-title">练习句 <span class="count">' + l.practice_en.length + ' 句</span></div>';
+    for (var i = 0; i < l.practice_en.length; i++) {
+      html += '<div class="sentence-pair"><div class="en">' + esc(l.practice_en[i]) + '</div>';
+      if (l.practice_cn && l.practice_cn[i]) html += '<div class="cn">' + esc(l.practice_cn[i]) + '</div>';
+      html += '</div>';
+    }
+    html += '</div>';
+  }
+
+  if (l.extension_en && l.extension_en.length > 0) {
+    html += '<div class="section-block"><div class="section-title">扩展句 <span class="count">' + l.extension_en.length + ' 句</span></div>';
+    for (var i = 0; i < l.extension_en.length; i++) {
+      html += '<div class="sentence-pair"><div class="en">' + esc(l.extension_en[i]) + '</div>';
+      if (l.extension_cn && l.extension_cn[i]) html += '<div class="cn">' + esc(l.extension_cn[i]) + '</div>';
+      html += '</div>';
+    }
+    html += '</div>';
+  }
+
+  if (l.vocab_words && l.vocab_words.length > 0) {
+    html += '<div class="section-block"><div class="section-title">练习词 <span class="count">' + l.vocab_words.length + ' 个</span></div>';
+    html += '<div class="vocab-grid">';
+    l.vocab_words.forEach(function(w) { html += '<span class="vocab-item">' + esc(w) + '</span>'; });
+    html += '</div></div>';
+  }
+
+  if (l.vocab_extensions && l.vocab_extensions.length > 0) {
+    html += '<div class="section-block"><div class="section-title">扩展词 <span class="count">' + l.vocab_extensions.length + ' 个</span></div>';
+    html += '<div class="vocab-grid">';
+    l.vocab_extensions.forEach(function(w) { html += '<span class="vocab-item">' + esc(w) + '</span>'; });
+    html += '</div></div>';
+  }
+
+  if (l.images && l.images.length > 0) {
+    html += '<div class="image-gallery"><div class="gallery-title">插图 (' + l.images.length + ' 张)</div><div class="gallery">';
+    l.images.forEach(function(img) {
+      html += '<a href="' + img + '" target="_blank"><img src="' + img + '" loading="lazy" alt=""></a>';
+    });
+    html += '</div></div>';
+  }
+
+  html += '</div>';
+  el('colContent').innerHTML = html;
+}
+
+function renderMapping(m, id) {
+  if (!m) {
+    el('colMapping').innerHTML = '<div class="placeholder">course_mapping.json 未加载</div>';
+    return;
+  }
+
+  var v = m.resources.video;
+  var o = m.resources.audio_original;
+  var t = m.resources.audio_teacher;
+  var statusText = m.status === 'complete' ? '完整' : '缺失';
+  var statusCls = m.status === 'complete' ? 'complete' : 'incomplete';
+
+  var html = '<div class="mapping-card">';
+  html += '<div class="mc-title">L' + id + ' 资源映射</div>';
+
+  html += '<div class="mc-section">';
+  html += '<div class="mcs-title"><span class="status-badge ' + statusCls + '">' + (statusCls === 'complete' ? '✔' : '✘') + ' ' + statusText + '</span></div>';
+  html += '</div>';
+
+  html += '<div class="mc-section">';
+  html += '<div class="mcs-title">📹 课程视频 <span class="tag ' + (v.exists ? 'ok' : 'miss') + '">' + (v.exists ? '有' : '无') + '</span></div>';
+  if (v.exists) {
+    html += '<table class="mp-table"><tr><td>文件</td><td>' + esc(v.file) + '</td></tr>';
+    html += '<tr><td>路径</td><td>' + esc(v.path) + '</td></tr></table>';
+  } else {
+    html += '<div class="resource-path">❌ 视频文件缺失</div>';
+  }
+  html += '</div>';
+
+  html += '<div class="mc-section">';
+  html += '<div class="mcs-title">🎤 原声音频 <span class="tag ' + (o.exists && o.file_count > 0 ? 'ok' : 'miss') + '">' + (o.exists ? o.file_count + ' 个文件' : '无') + '</span></div>';
+  if (o.exists) {
+    html += '<div class="resource-path">' + esc(o.dir) + '</div>';
+    if (o.files && o.files.length > 0) {
+      html += '<div class="file-list" style="max-height:130px;overflow-y:auto;background:#f8f9fa;border-radius:4px;padding:6px 10px;margin-top:4px;font-family:Courier New,monospace;font-size:11px;line-height:1.5;">';
+      o.files.forEach(function(f) { html += '<div>' + esc(f) + '</div>'; });
+      html += '</div>';
+    }
+  } else {
+    html += '<div class="resource-path">❌ 原声目录缺失</div>';
+  }
+  html += '</div>';
+
+  html += '<div class="mc-section">';
+  html += '<div class="mcs-title">🎓 老师带读 <span class="tag ' + (t.exists && t.file_count > 0 ? 'ok' : 'miss') + '">' + (t.exists ? t.file_count + ' 个文件' : '无') + '</span></div>';
+  if (t.exists) {
+    html += '<div class="resource-path">' + esc(t.dir) + '</div>';
+    if (t.files && t.files.length > 0) {
+      html += '<div class="file-list" style="max-height:130px;overflow-y:auto;background:#f8f9fa;border-radius:4px;padding:6px 10px;margin-top:4px;font-family:Courier New,monospace;font-size:11px;line-height:1.5;">';
+      t.files.forEach(function(f) { html += '<div>' + esc(f) + '</div>'; });
+      html += '</div>';
+    }
+  } else {
+    html += '<div class="resource-path">❌ 老师带读目录缺失</div>';
+  }
+  html += '</div>';
+
+  html += '</div>';
+  el('colMapping').innerHTML = html;
+}
+
+function esc(t) {
+  if (!t) return '';
+  return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// Keyboard navigation
+document.addEventListener('keydown', function(e) {
+  if (!contentData || !currentId) return;
+  var idx = filteredIds.indexOf(currentId);
+  if (e.key === 'ArrowDown' && idx < filteredIds.length - 1) {
+    e.preventDefault(); showLesson(filteredIds[idx + 1]);
+  } else if (e.key === 'ArrowUp' && idx > 0) {
+    e.preventDefault(); showLesson(filteredIds[idx - 1]);
+  }
+});
+
+// Close sidebar on mobile
+document.addEventListener('click', function(e) {
+  if (window.innerWidth <= 860 && e.target.closest('.lesson-item')) {
+    el('sidebar').classList.remove('open');
+  }
+});
+
+loadData();
+</script>
+</body>
+</html>

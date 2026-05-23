@@ -1,0 +1,4619 @@
+[TXT] 001课
+[TXT] 句型：
+[TXT] I am a...  /aɪæmə/  我是一个...
+[TXT] 练习句：
+[TXT] I am a student.
+[TXT] 我是一个学生。
+[TXT] I’m a boy.
+[TXT] 我是一个男孩。
+[TXT] I’m a cook.
+[TXT] 我是一个厨师。
+[TXT] 扩展句：
+[TXT] I am a teacher.
+[TXT] 我是一名老师
+[TXT] I’m a doctor.
+[TXT] 我是一名医生。
+[TXT] I’m a football palyer.
+[TXT] 我是一名足球运动员。
+[TXT] 002课
+[TXT] 句型：
+[TXT] She is a ... /ʃiɪzə/ 她是一个...
+[TXT] She’s a ... /ʃɪzə/ 她是一个...
+[TXT] 练习句：
+[TXT] She is a writer.
+[TXT] 她是个作家。
+[TXT] She is a driver.
+[TXT] 她是个司机。
+[TXT] She’s a good friend.
+[TXT] 她是个好朋友。
+[TXT] 扩展句：
+[TXT] She’s a nurse.
+[TXT] 她是一名护士。
+[TXT] She’s a mother.
+[TXT] 她是一位妈妈。
+[TXT] She is a swimmer.
+[TXT] 她是一名游泳运动员。
+[TXT] 003课
+[TXT] 句型：
+[TXT] It is a ... /ɪtɪzə/ 它是一个...
+[TXT] It’s a ... /ɪtsə/ 它是一个...
+[TXT] 练习句：
+[TXT] It is a book.
+[TXT] 它是一本书。
+[TXT] It is a table.
+[TXT] 它是一张桌子。
+[TXT] It’s a chair.
+[TXT] 它是一把椅子。
+[TXT] 扩展句：
+[TXT] It is a school.
+[TXT] 它是一个学校。
+[TXT] It’s a story.
+[TXT] 它是一个故事。
+[TXT] It is a bus.
+[TXT] 它是一辆公交车。
+[TXT] 004课 词汇发音练习
+[TXT] 练习词：
+[TXT] book
+[TXT] good
+[TXT] foot
+[TXT] table
+[TXT] face
+[TXT] make
+[TXT] 扩展词：
+[TXT] look
+[TXT] wood
+[TXT] take
+[TXT] name
+[TXT] 005课
+[TXT] 句型
+[TXT] They are ... /ðeɪər/ 他它们是...
+[TXT] They’re ... /ðeɪər/ 他它们是...
+[TXT] 练习句：
+[TXT] They are black cats.
+[TXT] 它们是黑猫。
+[TXT] They’re keys.
+[TXT] 它们是钥匙。
+[TXT] They are big cups.
+[TXT] 它们是大杯子。
+[TXT] 扩展句：
+[TXT] They are shoes.
+[TXT] 它们是鞋子。
+[TXT] They’re good boys.
+[TXT] 他们是好孩子。
+[TXT] They are cookies.
+[TXT] 它们是饼干。
+[TXT] 006课
+[TXT] 句型：
+[TXT] These are... /ði:za:r/ 这些是...
+[TXT] These're... /ði:zər/ 这些是...
+[TXT] 练习句：
+[TXT] These are red apples.
+[TXT] 这些是红苹果。
+[TXT] These're soft hats.
+[TXT] 这些是软帽子。
+[TXT] These are clean desks.
+[TXT] 这些是干净课桌。
+[TXT] 扩展句：
+[TXT] These are sweet cakes.
+[TXT] 这些是甜蛋糕。
+[TXT] These're thin books.
+[TXT] 这些是薄书本。
+[TXT] These are little children.
+[TXT] 这些是小孩子们。
+[TXT] 007课
+[TXT] 句型：
+[TXT] Those are... /ðoʊza:r/ 那些是...
+[TXT] Those're... /ðoʊzər/ 那些是...
+[TXT] 练习句：
+[TXT] Those are sweet oranges.
+[TXT] 那些是甜橙。
+[TXT] Those're black dogs.
+[TXT] 那些是黑色的狗。
+[TXT] Those're yellow leaves.
+[TXT] 那些是黄色的树叶。
+[TXT] 扩展句：
+[TXT] Those are long roads.
+[TXT] 那些是很长的路。
+[TXT] Those are old trees.
+[TXT] 那些是老树。
+[TXT] Those're clean windows.
+[TXT] 那些是干净窗户。
+[TXT] 008 课 词汇发音练习
+[TXT] 练习词：
+[TXT] bat
+[TXT] fat
+[TXT] sat
+[TXT] see
+[TXT] meet
+[TXT] feet
+[TXT] 扩展词：
+[TXT] pad
+[TXT] hat
+[TXT] bee
+[TXT] sleep
+[TXT] 009课
+[TXT] 句型：
+[TXT] Are you a...? /ɑrjuə/ 你是一个...吗？
+[TXT] 练习：
+[TXT] Are you a student?
+[TXT] 你是一个学生吗？
+[TXT] Are you a teacher?
+[TXT] 你是一个老师吗？
+[TXT] Are you a doctor?
+[TXT] 你是一个医生吗？
+[TXT] 扩展句：
+[TXT] Are you a painter?
+[TXT] 你是一个画家吗？
+[TXT] Are you a farmer?
+[TXT] 你是一个农民吗？
+[TXT] Are you a cook?
+[TXT] 你是一个厨师吗？
+[TXT] 010课
+[TXT] 句型：
+[TXT] Is he a...? /ɪzi: ə/ 他是一个...吗？
+[TXT] 练习句：
+[TXT] Is he a pilot?
+[TXT] 他是一个飞行员吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a barber?
+[TXT] 他是一个理发师吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a scientist?
+[TXT] 他是一个科学家吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] 扩展句：
+[TXT] Is he a dentist?
+[TXT] 他是一个牙医吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a waiter?
+[TXT] 他是一个服务员吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a nice worker?
+[TXT] 他是一个工人吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] 011课
+[TXT] 句型：
+[TXT] Is she a...? /ɪzʃi:ə/ 她是一个...吗？
+[TXT] 练习句：
+[TXT] Is she a dancer?
+[TXT] 她是一个舞者吗？
+[TXT] No, she isn’t.
+[TXT] 不是，她不是的。
+[TXT] Is she a baker?
+[TXT] 她是一个面包师吗？
+[TXT] No, she isn’t.
+[TXT] 不是，她不是的。
+[TXT] Is she an artist?
+[TXT] 她是一个艺术家吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是的。
+[TXT] 扩展句：
+[TXT] Is she a singer?
+[TXT] 她是一个歌手吗？
+[TXT] No, she isn’t
+[TXT] 不是，她不是的。
+[TXT] Is she a tailor?
+[TXT] 她是一个裁缝吗？
+[TXT] No, she isn’t
+[TXT] Is she a pianist?
+[TXT] 她是一个钢琴家吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是的。
+[TXT] 012课
+[TXT] 句型：
+[TXT] Is it a...? /ɪzɪtə/ 它是一个...吗？
+[TXT] 练习句：
+[TXT] Is it a cat?
+[TXT] 它是一只猫吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a bag?
+[TXT] 它是一个书包吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a pen?
+[TXT] 它是一支钢笔吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] 扩展句：
+[TXT] Is it a dog?
+[TXT] 它是一只狗吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a box?
+[TXT] 它是一个盒子吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a cup?
+[TXT] 它是一个杯子吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] 013 课
+[TXT] 句型：
+[TXT] Are they...? /arðeɪ/ 它们是...吗？
+[TXT] 练习句：
+[TXT] Are they apples?
+[TXT] 它们是苹果吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they pencils?
+[TXT] 它们是铅笔吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they birds?
+[TXT] 它们是鸟吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] 扩展：
+[TXT] Are they bananas?
+[TXT] 它们是香蕉吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they shoes?
+[TXT] 它们是鞋子吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they trees?
+[TXT] 它们是树吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] 014课
+[TXT] 句型：
+[TXT] Is this a...? /ɪzðɪsə/ 这是一个...吗？
+[TXT] 练习句：
+[TXT] Is this a magazine?
+[TXT] 这是一本杂志吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is this a wallet?
+[TXT] 这是一个钱包吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is this a mirror?
+[TXT] 这是一面镜子吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] 扩展句：
+[TXT] Is this a newspaper?
+[TXT] 这是一份报纸吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is this a backpack?
+[TXT] 这是一个背包吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is this a toothbrush?
+[TXT] 这是一把牙刷吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] 015课 词汇发音练习
+[TXT] 练习词：
+[TXT] doctor
+[TXT] hot
+[TXT] bottle
+[TXT] waitress
+[TXT] painter
+[TXT] rainbow
+[TXT] 扩展词：
+[TXT] problem
+[TXT] model
+[TXT] waiter
+[TXT] failure
+[TXT] 016课
+[TXT] 句型：
+[TXT] Is that a...? /ɪzðætə/ 那是一个...吗？
+[TXT] 练习句：
+[TXT] Is that a bicycle?
+[TXT] 那是一辆自行车吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is that a sandwich?
+[TXT] 那是一个三明治吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is that a camera?
+[TXT] 那是一台相机吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] 扩展句：
+[TXT] Is that a watermelon?
+[TXT] 那是一个西瓜吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is that a basketball?
+[TXT] 那是一个篮球吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is that a hamburger?
+[TXT] 那是一个汉堡吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] 017课
+[TXT] 句型：
+[TXT] Are these...  /a:rði:z/  这些是……吗？
+[TXT] Are those...  /a:rðoʊz/  那些是……吗？
+[TXT] 练习句：
+[TXT] Are these crayons?
+[TXT] 这些是蜡笔吗？
+[TXT] Yes, they are.
+[TXT] Are these warm coats?
+[TXT] 这些是暖和的外套吗？
+[TXT] No, they aren’t.
+[TXT] Are those old houses?
+[TXT] 那些是老房子吗？
+[TXT] No, they aren't.
+[TXT] 扩展句：
+[TXT] Are those flowers?
+[TXT] 那些是花吗？
+[TXT] Yes, they are.
+[TXT] Are these tall buildings?
+[TXT] 这些是高楼吗？
+[TXT] Yes, they are.
+[TXT] Are those new shoes?
+[TXT] 那些是新鞋吗？
+[TXT] No, they aren’t.
+[TXT] 018课
+[TXT] 句型：
+[TXT] My drink is a cup of...  /maɪdrɪŋkɪzəkʌpəv/  我的饮料是一杯……
+[TXT] 练习句：
+[TXT] My drink is a cup of coffee.
+[TXT] 我的饮料是一杯咖啡。
+[TXT] My drink is a cup of tea.
+[TXT] 我的饮料是一杯茶。
+[TXT] My drink is a cup of milk.
+[TXT] 我的饮料是一杯牛奶。
+[TXT] 扩展句：
+[TXT] My drink is a cup of juice.
+[TXT] 我的饮料是一杯果汁。
+[TXT] My drink is a cup of lemonade.
+[TXT] 我的饮料是一杯柠檬水。
+[TXT] My drink is a cup of hot chocolate.
+[TXT] 我的饮料是一杯热巧克力。
+[TXT] 019
+[TXT] 句型：
+[TXT] My sisters are...  /maɪsɪstərza:r/ 我的姐妹们……
+[TXT] My brothers are...  /maɪbrʌðər  za:r/ 我的兄弟们……
+[TXT] 练习句：
+[TXT] My sisters are clever.
+[TXT] 我的姐妹们很聪明
+[TXT] My sisters are talented.
+[TXT] 我的姐妹们很有天赋。
+[TXT] My brothers are confident.
+[TXT] 我的兄弟么很自信。
+[TXT] 扩展句：
+[TXT] My brothers are patient.
+[TXT] 我的兄弟们很耐心。
+[TXT] My brothers are hard-working.
+[TXT] 我的兄弟们很努力。
+[TXT] My sisters are warm-hearted.
+[TXT] 我的姐妹们很热心。
+[TXT] 020课
+[TXT] 句型：
+[TXT] His uncle is a/an...  /hɪzʌŋklɪzə(n)/  他的叔叔是一位……
+[TXT] Her uncle is a/an ...  /hə:rʌŋklɪzə/ən/  她的叔叔是一位……
+[TXT] 练习句：
+[TXT] His uncle is a policeman.
+[TXT] 他的叔叔是一位警察。
+[TXT] His uncle is an actor.
+[TXT] 他的叔叔是一位演员。
+[TXT] Her uncle is a farmer.
+[TXT] 他的叔叔是一位农夫。
+[TXT] 扩展句：
+[TXT] His uncle is an author.
+[TXT] 他的叔叔是一位作家。
+[TXT] Her uncle is a musician.
+[TXT] 他的叔叔是一位音乐家
+[TXT] Her uncle is an athlete.
+[TXT] 他的叔叔是一位运动员。
+[TXT] 021课
+[TXT] 句型：
+[TXT] His cousins are ...  /hɪzkʌznza:r/  他的表亲们……
+[TXT] Her cousins are...  /hə:rkʌznza:r/ 她的表亲们……
+[TXT] 练习句：
+[TXT] His cousins are funny.
+[TXT] 他的表亲们很有趣。
+[TXT] His cousins are cute.
+[TXT] 他的表亲们很可爱。
+[TXT] Her cousins are polite.
+[TXT] 她的表亲们很有礼貌。
+[TXT] 扩展句：
+[TXT] Her cousins are helpful.
+[TXT] 她的表亲们很乐于助人。
+[TXT] Her cousins are friendly.
+[TXT] 她的表亲们很友好。
+[TXT] His cousins are happy.
+[TXT] 他的表亲们很开心。
+[TXT] 022课
+[TXT] 句型：
+[TXT] Our father is a/an ...  /a:rfa:ðərɪzə/ən/  我们的爸爸是一位……
+[TXT] 练习句：
+[TXT] Our father is a chef.
+[TXT] 我的爸爸是一位厨师。
+[TXT] Our father is a fireman.
+[TXT] 我们的爸爸是一位消防员。
+[TXT] Our father is an English teacher.
+[TXT] 我们的爸爸是一位英语老师。
+[TXT] 扩展句：
+[TXT] Our father is a baker.
+[TXT] 我们的爸爸是一位面包师。
+[TXT] Our father is a bus driver
+[TXT] 我的爸爸是一位公交车司机。
+[TXT] Our father is an engineer.
+[TXT] 我们的爸爸是一位工程师。
+[TXT] 023课
+[TXT] 句型：
+[TXT] Our gifts are ...  /a:rgɪftsa:r/  我们的礼物是……
+[TXT] 练习句：
+[TXT] Our gifts are dolls.
+[TXT] 我们的礼物是洋娃娃。
+[TXT] Our gifts are watches.
+[TXT] 我们的礼物是手表。
+[TXT] Our gifts are dresses.
+[TXT] 我的礼物是裙子。
+[TXT] 扩展句：
+[TXT] Our gifts are jackets.
+[TXT] 我的礼物是夹克。
+[TXT] Our gifts are toy cars.
+[TXT] 我的礼物是玩具车。
+[TXT] Our gifts are puzzles.
+[TXT] 我的礼物是拼图。
+[TXT] 024课
+[TXT] 句型：
+[TXT] Its lunch is a...  /ɪtslʌntʃɪzə/ən/ 它的午餐是...
+[TXT] 练习句：
+[TXT] Its lunch is a tomato.
+[TXT] 它的午餐是一个西红柿。
+[TXT] Its lunch is a patato.
+[TXT] 它的午餐是一个土豆。
+[TXT] Its lunch is an egg.
+[TXT] 它的午餐是一个鸡蛋。
+[TXT] 扩展句：
+[TXT] Its lunch is a carrot.
+[TXT] 它的午餐是一个胡萝卜。
+[TXT] Its lunch is a peach.
+[TXT] 它的午餐是一个桃子。
+[TXT] Its lunch is an eggplant.
+[TXT] 它的午餐是一个茄子。
+[TXT] 025课
+[TXT] 句型：
+[TXT] Its leaves are... /ɪtsli:vza:r/ 它的叶子...
+[TXT] 练习句：
+[TXT] Its leaves are green.
+[TXT] 它的叶子是绿色的。
+[TXT] Its leaves are yellow.
+[TXT] 它的叶子是黄绿色的。
+[TXT] Its leaves are on the ground.
+[TXT] 它的叶子在地上。
+[TXT] 扩展句：
+[TXT] Its leaves are red.
+[TXT] 它的叶子是红色的。
+[TXT] Its leaves are colorful.
+[TXT] 它的叶子是多彩的。
+[TXT] Its leaves are in the soil.
+[TXT] 它的叶子在泥土里。
+[TXT] 026课 词汇训练课
+[TXT] 练习词：
+[TXT] tea  /ti:/
+[TXT] seat  /si:t/
+[TXT] beach  /bi:tʃ/
+[TXT] bread  /bred/
+[TXT] heavy  /’hevi/
+[TXT] sweater /’swetət/
+[TXT] 扩展词：
+[TXT] meat  /mi:t/
+[TXT] speak  /spi:k/
+[TXT] breakfast  /’brekfəst/
+[TXT] head  /hed/
+[TXT] 027
+[TXT] Is his aunt a ...?  /ɪzhɪzæntə/  他的阿姨/姑姑是一位...吗？
+[TXT] 练习句：
+[TXT] Is his aunt a coach?
+[TXT] 他的姑姑是一位教练吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is his aunt a runner?
+[TXT] 他的姑姑是一位长跑选手吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is his aunt an actress?
+[TXT] 他的姑姑是一位演员吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] 扩展句：
+[TXT] Is his aunt a guide?
+[TXT] 他的姑姑是一位导游吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is his aunt a banker?
+[TXT] 他的姑姑是一位银行家吗？
+[TXT] No, she isn’t.
+[TXT] 不，她不是。
+[TXT] Is his aunt a tennis player?
+[TXT] 他的姑姑是一位网球运动员吗？
+[TXT] No, she isn’t.
+[TXT] 不，她不是。
+[TXT] 028
+[TXT] Are his friends ...?  /a:rhɪzfrendz/  他的朋友们是...吗？
+[TXT] 练习句：
+[TXT] Are his friends tall?
+[TXT] 他的朋友们个子高吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends brave?
+[TXT] 他的朋友们勇敢吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends easy-going?
+[TXT] 他的朋友们为人随和吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Are his friends slim?
+[TXT] 他的朋友们身材苗条吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends active?
+[TXT] 他的朋友们活泼吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends out-going?
+[TXT] 他的朋友们性格活泼吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] 029
+[TXT] Is her pet a ...?  /ɪzhə:rpetə/  她的宠物是一只...吗
+[TXT] 练习句：
+[TXT] Is her pet a puppy?
+[TXT] 他的宠物是只小狗吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是。
+[TXT] Is her pet a kitten?
+[TXT] 他的宠物是只小猫吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] Is her pet a bunny?
+[TXT] 他的宠物是只小兔子吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] 扩展句：
+[TXT] Is her pet a piglet?
+[TXT] 他的宠物是只小猪吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] Is her pet a duckling?
+[TXT] 他的宠物是只小鸭子吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] Is her pet a chicken?
+[TXT] 他的宠物是只小鸡吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是。
+[TXT] 030
+[TXT] Are her shoes ...?  /a:rhə:rʃu:z/  她的鞋是...吗？
+[TXT] 练习句：
+[TXT] Are her shoes pink?
+[TXT] 她的鞋子是粉色的吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are her shoes black?
+[TXT] 她的鞋子是黑色的吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are her shoes brown?
+[TXT] 她的鞋子是棕色的吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Are her shoes purple?
+[TXT] 她的鞋子是紫色的吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] Are her shoes white?
+[TXT] 她的鞋子是白色的吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] Are her shoes grey?
+[TXT] 她的鞋子是灰色的吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] 031
+[TXT] Is your dad a ...?  /ɪzjʊrdædə/  你的爸爸是一位...？
+[TXT] 练习句：
+[TXT] Is your dad a busy worker?
+[TXT] 你的爸爸是一位忙碌的工人吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is your dad a good driver?
+[TXT] 你的爸爸是一位好司机吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is your dad a funny guy?
+[TXT] 你的爸爸是一位有趣的人吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] 扩展句：
+[TXT] Is your dad a fast runner?
+[TXT] 你的爸爸是一位跑得很快的人吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is your dad a great cook?
+[TXT] 你的爸爸是一位很棒的厨师吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is your dad a wise man?
+[TXT] 你的爸爸是一位睿智的人吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] 032
+[TXT] Are your parents ...?  /a:rjʊrperənts/ 你的父母...吗？
+[TXT] 练习句：
+[TXT] Are your parents lawyers?
+[TXT] 你的父母是律师吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] Are your parents managers?
+[TXT] 你的父母是经理吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] Are your parents strict with you?
+[TXT] 你的父母对你严格吗？
+[TXT] No, they aren't.
+[TXT] 不，他们对我不严格。
+[TXT] 扩展句：
+[TXT] Are your parents patient?
+[TXT] 你的父母有耐心吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们有耐心。
+[TXT] Are your parents vets?
+[TXT] 你的父母是兽医吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不是。
+[TXT] Are your parents shopkeepers?
+[TXT] 你的父母是店主吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不是。
+[TXT] 033
+[TXT] Is our grandmother a ...?  /ɪza:rɡrænmʌðərə/ 我们的奶奶是一位...吗？
+[TXT] 练习句：
+[TXT] Is our grandmother a baby-sitter?
+[TXT] 我们的奶奶是一位保姆吗？
+[TXT] No, she isn't.
+[TXT] 不，她不是。
+[TXT] Is our grandmother a tutor?
+[TXT] 我们的奶奶是一位家庭教师吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is our grandmother a good listener?
+[TXT] 我们的奶奶是一位好听众吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] 扩展句：
+[TXT] Is our grandmother a storyteller?
+[TXT] 我们的奶奶是一位故事作者吗？
+[TXT] No, she isn't.
+[TXT] 不，她不是。
+[TXT] Is our grandmother a music lover?
+[TXT] 我们的奶奶是一位音乐爱好者吗？
+[TXT] No, she isn't.
+[TXT] 不，她不是。
+[TXT] Is our grandmother a nice lady?
+[TXT] 我们的奶奶是一位和蔼的女士吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] 034
+[TXT] Are our sons...?  /a:ra:rsʌnz/ 我们的儿子...吗？
+[TXT] 练习句：
+[TXT] Are our sons sleepy?
+[TXT] 我们的儿子们困了吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们困了。
+[TXT] Are our sons hungry?
+[TXT] 我们的儿子们饿了吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们饿了。
+[TXT] Are our sons thirsty?
+[TXT] 我们的儿子们渴了吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不渴。
+[TXT] 扩展句：
+[TXT] Are our sons tired?
+[TXT] 我们的儿子们累吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们很累。
+[TXT] Are our sons awake?
+[TXT] 我们的儿子们醒了吗？
+[TXT] No, they aren't.
+[TXT] 不，他们没醒。
+[TXT] Are our sons scared?
+[TXT] 我们的儿子们害怕吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不害怕。
+[TXT] 035
+[TXT] Is their neighbour a...?  /ɪzðerneɪbərə/ 他们的邻居是一位...吗？
+[TXT] 练习句：
+[TXT] Is their neighbour a trainer?
+[TXT] 他们的邻居是一位教练吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is their neighbour a skater?
+[TXT] 他们的邻居是滑冰运动员吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is their neighbour a diver?
+[TXT] 他们的邻居是潜水员吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] 扩展句：
+[TXT] Is their neighbour a judge?
+[TXT] 他们的邻居是裁判吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is their neighbour a skier?
+[TXT] 他们的邻居是滑雪运动员吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is their neighbour a volleyball player?
+[TXT] 他们的邻居是排球运动员吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] 036
+[TXT] Are their daughters at...?  /a:rðerdɔ:tərzæt/ 他们的女儿们在...吗？
+[TXT] 练习句：
+[TXT] Are their daughters at home?
+[TXT] 他们的女儿们在家吗？
+[TXT] Yes, they are.
+[TXT] 是的，她们在。
+[TXT] Are their daughters at the zoo?
+[TXT] 他们的女儿们在动物园吗？
+[TXT] No, they aren’t.
+[TXT] 不，她们不在。
+[TXT] Are their daughters at the bus stop?
+[TXT] 他们的女儿们在公共汽车站吗？
+[TXT] No, they aren't.
+[TXT] 不，她们不在。
+[TXT] 扩展句：
+[TXT] Are their daughters at school?
+[TXT] 他们的女儿们在学校吗？
+[TXT] No, they aren't.
+[TXT] 不，她们不在。
+[TXT] Are their daughters at the cinema?
+[TXT] 他们的女儿们在电影院吗？
+[TXT] Yes, they are.
+[TXT] 是的，她们在。
+[TXT] Are their daughters at the playground?
+[TXT] 他们的女儿们在游乐场吗？
+[TXT] Yes, they are.
+[TXT] 是的，她们在。
+[TXT] L37
+[TXT] 词汇训练
+[TXT] 练习词：
+[TXT] bike  /baɪk/  自行车
+[TXT] kite  /kaɪt/  风筝
+[TXT] five  /faɪv/  五
+[TXT] rice  /raɪs/  米饭
+[TXT] monkey  /ˈmʌŋki/  猴子
+[TXT] honey  /ˈhʌni/  蜂蜜
+[TXT] 扩展词：
+[TXT] nine  /naɪn/  九
+[TXT] bite  /baɪt/  咬
+[TXT] money  /ˈmʌni/  钱
+[TXT] valley  /ˈvæli/  山谷
+[TXT] 038课
+[TXT] 句型：
+[TXT] What is his...?  /wətɪzɪz/  他的...是什么？
+[TXT] 练习句：
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is chess.
+[TXT] 他的爱好是国际象棋。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is drawing.
+[TXT] 他的爱好是画画。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is science.
+[TXT] 他的爱好是科学。
+[TXT] 扩展句：
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is yoga.
+[TXT] 他的爱好是瑜伽。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is climbing trees.
+[TXT] 他的爱好是爬树。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is music.
+[TXT] 他的爱好是音乐。
+[TXT] 039课【图片重新生成】
+[TXT] 句型：
+[TXT] What are his...?   /wəta:rɪz/  他的...是哪些？
+[TXT] 练习句：
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are teddy bears.
+[TXT] 他的玩具是泰迪熊。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are puzzles.
+[TXT] 他的玩具是拼图。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are kites.
+[TXT] 他的玩具是风筝。
+[TXT] 扩展句：
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are robots.
+[TXT] 他的玩具是机器人。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are water guns.
+[TXT] 他的玩具是水枪。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are puppets.
+[TXT] 他的玩具是木偶。
+[TXT] 040课
+[TXT] 句型：
+[TXT] What color is her ...?  /wəkʌlərɪzə:r/  她的...是什么颜色的？
+[TXT] 练习句：
+[TXT] What color is her blouse?
+[TXT] 她的衬衫是什么颜色的？
+[TXT] Her blouse is white.
+[TXT] 她的衬衫是白色的。
+[TXT] What color is her skirt?
+[TXT] 她的裙子是什么颜色的？
+[TXT] Her skirt is pink.
+[TXT] 她的裙子是粉色的。
+[TXT] What color is her cap?
+[TXT] 她的帽子是什么颜色的？
+[TXT] Her cap is black.
+[TXT] 她的帽子是黑色的。
+[TXT] 扩展句：
+[TXT] What color is her purse?
+[TXT] 她的钱包是什么颜色的？
+[TXT] Her purse is brown.
+[TXT] 她的钱包是棕色的。
+[TXT] What color is her T-shirt?
+[TXT] 她的T恤是什么颜色的？
+[TXT] Her T-shirt is yellow.
+[TXT] 她的T恤是黄色的。
+[TXT] What color is her scarf?
+[TXT] 她的围巾是什么颜色的？
+[TXT] Her scarf is red.
+[TXT] 她的围巾是红色的。
+[TXT] 041课
+[TXT] 句型：
+[TXT] Where are her ...?  /wera:rə:r/  她的...在哪里？
+[TXT] 练习句：
+[TXT] Where are her keys?
+[TXT] 她的钥匙在哪里？
+[TXT] Her keys are on the sofa.
+[TXT] 它们在沙发上。
+[TXT] Where are her cups?
+[TXT] 她的杯子在哪里？
+[TXT] Her cups are on the table.
+[TXT] 它们在桌子上。
+[TXT] Where are her shoes?
+[TXT] 她的鞋子在哪里？
+[TXT] Her shoes are on the ground.
+[TXT] 她的鞋子在地上。
+[TXT] 扩展句：
+[TXT] Where are her pens?
+[TXT] 她的钢笔在哪里？
+[TXT] Her pens are on the desk.
+[TXT] 它们在书桌上。
+[TXT] Where are her pictures?
+[TXT] 她的画在哪里？
+[TXT] Her pictures are on the wall.
+[TXT] 它们在墙上。
+[TXT] Where are her bags?
+[TXT] 她的包在哪里？
+[TXT] Her bags are on the floor.
+[TXT] 它们在地板上。
+[TXT] 042
+[TXT] 句型：
+[TXT] Which is your favorite...?  /wɪtʃɪzjʊrfeɪvərɪt/  你最喜欢的是...？
+[TXT] 练习句：
+[TXT] Which is your favorite drink?
+[TXT] 你最喜欢的饮料是什么？
+[TXT] My favorite drink is coke.
+[TXT] 我最喜欢的饮料是可乐。
+[TXT] Which is your favorite pet?
+[TXT] 你最喜欢的宠物是什么？
+[TXT] My favorite pet is my puppy.
+[TXT] 我最喜欢的宠物是我的小狗。
+[TXT] Which is your favorite season?
+[TXT] 你最喜欢的季节是什么？
+[TXT] My favorite season is winter.
+[TXT] 我最喜欢的季节是冬天。
+[TXT] 扩展句：
+[TXT] Which is your favorite sport?
+[TXT] 你最喜欢的运动是什么？
+[TXT] My favorite sport is football.
+[TXT] 我最喜欢的运动是足球。
+[TXT] Which is your favorite color?
+[TXT] 你最喜欢的颜色是什么？
+[TXT] My favorite color is blue.
+[TXT] 我最喜欢的颜色是蓝色。
+[TXT] Which is your favorite food?
+[TXT] 你最喜欢的食物是什么？
+[TXT] My favorite food is pizza.
+[TXT] 我最喜欢的食物是披萨。
+[TXT] 043 词汇发音训练
+[TXT] 练习词：
+[TXT] cut  /kʌt/  切割
+[TXT] lunch  /lʌntʃ/  午餐
+[TXT] club  /klʌb/  俱乐部；社团
+[TXT] ear  /ɪr/  耳朵
+[TXT] hear  /hɪr/  听到
+[TXT] fear  /fɪr/  恐惧
+[TXT] 扩展词：
+[TXT] jump  /dʒʌmp/  跳跃
+[TXT] luck  /lʌk/  运气
+[TXT] dear /dɪr/  亲爱的
+[TXT] year  /jɪr/  年
+[TXT] 044
+[TXT] I'm not a...  /aɪmna:tə/  我不是一个...
+[TXT] 练习句：
+[TXT] I’m not a scared child.
+[TXT] 我不是一个胆小的孩子。
+[TXT] I’m not a fast reader.
+[TXT] 我不是一个阅读速度快的人。
+[TXT] I’m not a slow runner.
+[TXT] 我不是一个跑得慢的人。
+[TXT] 扩展句：
+[TXT] I’m not a careless kid.
+[TXT] 我不是一个粗心的孩子。
+[TXT] I’m not a loud singer.
+[TXT] 我不是一个唱歌大声的人。
+[TXT] I’m not a lazy person.
+[TXT] 我不是一个懒惰的人。
+[TXT] 045
+[TXT] He isn’t very...  /hi:ɪznveri/  他不是很...
+[TXT] 练习句：
+[TXT] He isn’t very angry.
+[TXT] 他不是很生气。
+[TXT] He isn’t very sad.
+[TXT] 他不是很难过。
+[TXT] He isn’t very nervous.
+[TXT] 他不是很紧张。
+[TXT] 扩展句：
+[TXT] He isn’t very cold.
+[TXT] 他不是很冷。
+[TXT] He isn’t very sick.
+[TXT] 他不是很不舒服。
+[TXT] He isn’t very weak.
+[TXT] 他不是很虚弱。
+[TXT] 046
+[TXT] You are not on the...  /ju:a:rna:ta:nðə/  你不在...上面。
+[TXT] 练习句：
+[TXT] You are not on the bridge.
+[TXT] 你不在桥上面。
+[TXT] You are not on the swing.
+[TXT] 你不在秋千上面。
+[TXT] You are not on the ship.
+[TXT] 你不在船上面。
+[TXT] 扩展句：
+[TXT] You are not on the school bus.
+[TXT] 你不在校车上面。
+[TXT] You are not on the stage.
+[TXT] 你不在舞台上面。
+[TXT] You are not on the plane.
+[TXT] 你不在飞机上面。
+[TXT] 047
+[TXT] My bag isn’t under the...  /maɪbæɡɪzntʌndərðə/  我的包不在...下面。
+[TXT] 练习句：
+[TXT] My bag isn't under the map.
+[TXT] 我的书包不在地图下面。
+[TXT] My bag isn't under the box.
+[TXT] 我的书包不在盒子下面。
+[TXT] My bag isn't under the pillow.
+[TXT] 我的书包不在枕头下面。
+[TXT] 扩展句：
+[TXT] My bag isn't under the blanket.
+[TXT] 我的书包不在毯子下面。
+[TXT] My bag isn't under the umbrella.
+[TXT] 我的书包不在雨伞下面。
+[TXT] My bag isn't under the towel.
+[TXT] 我的书包不在毛巾下面。
+[TXT] 048
+[TXT] My keys aren’t in the...  /maɪki:za:ntɪnðə/  我的钥匙不在...里面。
+[TXT] 练习句：
+[TXT] My keys aren’t in the box.
+[TXT] 我的钥匙不在箱子里面。
+[TXT] My keys aren’t in the pocket.
+[TXT] 我的钥匙不在口袋里面。
+[TXT] My keys aren’t in the bedroom.
+[TXT] 我的钥匙不在卧室里面。
+[TXT] 扩展句：
+[TXT] My keys aren’t in the closet.
+[TXT] 我的钥匙不在衣柜里面。
+[TXT] My keys aren’t in the cupboard.
+[TXT] 我的钥匙不在橱柜里面。
+[TXT] My keys aren’t in the dining room.
+[TXT] 我的钥匙不在餐厅里面。
+[TXT] 049 词汇发音训练
+[TXT] 练习词：
+[TXT] coke  /koʊk/ 可口可乐
+[TXT] rose  /roʊz/  玫瑰
+[TXT] hope  /hoʊp/  希望
+[TXT] boot  /bu:t/  靴子
+[TXT] food  /fu:d/  食物
+[TXT] moon  /mu:n/  月亮
+[TXT] 扩展词：
+[TXT] nose  /noʊz/  鼻子
+[TXT] home  /hoʊm/  家
+[TXT] spoon  /spu:n/  勺子
+[TXT] pool  /pu:l/  水池
+[TXT] 050
+[TXT] I make a lot of...  /aɪmeɪkəla:təv/  我...很多...
+[TXT] 练习句：
+[TXT] I make a lot of plans.
+[TXT] 我制定很多计划。
+[TXT] I make a lot of mistakes.
+[TXT] 我犯很多错误。
+[TXT] I make a lot of friends.
+[TXT] 我交很多朋友。
+[TXT] 扩展句：
+[TXT] I make a lot of noise.
+[TXT] 我制造很多噪音。
+[TXT] I make a lot of cakes.
+[TXT] 我烤很多蛋糕。
+[TXT] I make a lot of dishes.
+[TXT] 我做很多菜。
+[TXT] 051
+[TXT] You drink a cup of ...  /judrɪŋkəkʌpəv/  你喝一杯...
+[TXT] 练习句：
+[TXT] You drink a cup of coffee.
+[TXT] 你喝一杯咖啡。
+[TXT] You drink a cup of green tea.
+[TXT] 你喝一杯绿茶。
+[TXT] You drink a cup of warm milk.
+[TXT] 你喝一杯温牛奶。
+[TXT] 扩展句：
+[TXT] You drink a cup of orange juice.
+[TXT] 你喝一杯橙汁。
+[TXT] You drink a cup of hot chocolate.
+[TXT] 你喝一杯热巧克力。
+[TXT] You drink a cup of hot honey water.
+[TXT] 你喝一杯热蜂蜜水。
+[TXT] 052
+[TXT] We live in... /wi:lɪvɪn/ 我们住在...
+[TXT] 练习句：
+[TXT] We live in China.
+[TXT] 我们住在中国。
+[TXT] We live in Canada.
+[TXT] 我们住在加拿大。
+[TXT] We live in France.
+[TXT] 我们住在法国。
+[TXT] 扩展句：
+[TXT] We live in America.
+[TXT] 我们住在美国。
+[TXT] We live in Britain.
+[TXT] 我们住在英国。
+[TXT] We live in Japan.
+[TXT] 我们住在日本。
+[TXT] 053
+[TXT] They play...on...  /ðeɪpleɪ ... a:n/  他们在... ...
+[TXT] 练习句：
+[TXT] They play basketball on Sunday.
+[TXT] 他们在星期天打篮球。
+[TXT] They play tennis on Monday.
+[TXT] 他们在星期一打网球。
+[TXT] They play chess on Tuesday.
+[TXT] 他们在星期二下棋。
+[TXT] 扩展句：
+[TXT] They play puzzles on Wednesday.
+[TXT] 他们在星期三玩拼图。
+[TXT] They play the piano on Thursday.
+[TXT] 他们在星期四弹钢琴。
+[TXT] They play the violin on Friday.
+[TXT] 他们在星期五拉小提琴。
+[TXT] 054
+[TXT] The boys have a...  /ðəbɔɪzævə/  男孩们有一...
+[TXT] 练习句：
+[TXT] The boys have a fast car.
+[TXT] 男孩们有一辆快车。
+[TXT] The boys have a black cat.
+[TXT] 男孩们有一只黑猫。
+[TXT] The boys have a blue boat.
+[TXT] 男孩们有一条蓝船。
+[TXT] 扩展句：
+[TXT] The boys have a heavy box.
+[TXT] 男孩们有一个重箱子。
+[TXT] The boys have a little house.
+[TXT] 男孩们有一间小房子。
+[TXT] The boys have a small dog.
+[TXT] 男孩们有一只小狗。
+[TXT] 055
+[TXT] The girls want ...  /ðəɡə:rlzwa:nt/  女孩们想要...
+[TXT] 练习句：
+[TXT] The girls want balloons.
+[TXT] 女孩们想要气球。
+[TXT] The girls want pink dolls.
+[TXT] 女孩们想要粉色娃娃。
+[TXT] The girls want big ice-creams.
+[TXT] 女孩们想要大冰淇淋。
+[TXT] 扩展句：
+[TXT] The girls want pretty flowers.
+[TXT] 女孩们想要漂亮的花。
+[TXT] The girls want long holidays.
+[TXT] 女孩们想要长假。
+[TXT] The girls want new blouses.
+[TXT] 女孩们想要新衬衫。
+[TXT] 056
+[TXT] He always likes to...  /hi:ˈɔ:lweɪzlaɪkstə/  他总是喜欢...
+[TXT] 练习句：
+[TXT] He always likes to watch birds.
+[TXT] 他总是喜欢观察小鸟。
+[TXT] He always likes to ride bikes.
+[TXT] 他总是喜欢骑自行车。
+[TXT] He always likes to run fast.
+[TXT] 他总是喜欢跑得快。
+[TXT] 扩展句：
+[TXT] He always likes to ask questions.
+[TXT] 他总是喜欢提问。
+[TXT] He always likes to climb trees.
+[TXT] 他总是喜欢爬树。
+[TXT] He always likes to sing loudly.
+[TXT] 他总是喜欢大声唱歌。
+[TXT] 057
+[TXT] She usually goes to...  /ʃi:ˈju:ʒu:əliɡoʊztə/  她通常去...
+[TXT] 练习句：
+[TXT] She usually goes to school on foot.
+[TXT] 她通常走路去上学。
+[TXT] She usually goes to the lake by boat.
+[TXT] 她通常乘船去湖边。
+[TXT] She usually goes to the pool by bike.
+[TXT] 她通常骑自行车去游泳池。
+[TXT] 扩展句：
+[TXT] She usually goes to town by taxi.
+[TXT] 她通常乘出租车去镇上。
+[TXT] She usually goes to the farm by truck.
+[TXT] 她通常坐卡车去农场。
+[TXT] She usually goes to the city by train.
+[TXT] 她通常坐火车去城市。
+[TXT] 058 词汇发音训练
+[TXT] 练习词：
+[TXT] age /eɪdʒ/ 年龄
+[TXT] snake /sneɪk/ 蛇
+[TXT] grape /ɡreɪp/ 葡萄
+[TXT] answer /ˈænsər/ 答案
+[TXT] plan /plæn/ 计划
+[TXT] hand /hænd/ 手
+[TXT] 扩展词：
+[TXT] plate /pleɪt/ 盘子
+[TXT] vase /veɪz/ 花瓶
+[TXT] animal /ˈænɪməl/ 动物
+[TXT] pan /pæn/ 平底锅
+[TXT] 059
+[TXT] Do you have a...?  /du:ju:hævə/  你有……吗？
+[TXT] 练习句：
+[TXT] Do you have a lamp?
+[TXT] 你有台灯吗？
+[TXT] Yes, I do.
+[TXT] 是的，我有。
+[TXT] Do you have a ruler?
+[TXT] 你有尺子吗？
+[TXT] No, I don’t.
+[TXT] 不，我没有。
+[TXT] Do you have a pencil case?
+[TXT] 你有铅笔盒吗？
+[TXT] No, I don’t.
+[TXT] 不，我没有。
+[TXT] 扩展句：
+[TXT] Do you have a study?
+[TXT] 你有书房吗？
+[TXT] Yes, I do.
+[TXT] 是的，我有。
+[TXT] Do you have a computer?
+[TXT] 你有电脑吗？
+[TXT] Yes, I do.
+[TXT] 是的，我有。
+[TXT] Do you have a suitcase?
+[TXT] 你有行李箱吗？
+[TXT] No, I don’t.
+[TXT] 不，我没有。
+[TXT] 060
+[TXT] Do the teachers walk to...?  /du:ðəˈti:ʧərzwɔ:ktu:/  老师们步行去……吗？
+[TXT] 练习句：
+[TXT] Do the teachers walk to the cafe?
+[TXT] 老师们步行去咖啡馆吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们是。
+[TXT] Do the teachers walk to the museum?
+[TXT] 老师们步行去博物馆吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们是。
+[TXT] Do the teachers walk to the concert?
+[TXT] 老师们步行去音乐会吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Do the teachers walk to the bank?
+[TXT] 老师们步行去银行吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不是。
+[TXT] Do the teachers walk to the sports field?
+[TXT] 老师们步行去运动场吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不是。
+[TXT] Do the teachers walk to the city center?
+[TXT] 老师们步行去市中心吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们是。
+[TXT] 061
+[TXT] Do the boys like to read...?  /du:ðəbɔɪzlaɪktu:ri:d/  男孩们喜欢读……吗？
+[TXT] 练习句：
+[TXT] Do the boys like to read stories?
+[TXT] 男孩们喜欢读故事书吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们喜欢。
+[TXT] Do the boys like to read comics?
+[TXT] 男孩们喜欢看漫画书吗？
+[TXT] Yes they do.
+[TXT] 是的，他们喜欢。
+[TXT] Do the boys like to read newspaper?
+[TXT] 男孩们喜欢看报纸吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不喜欢。
+[TXT] 扩展句：
+[TXT] Do the boys like to read jokes?
+[TXT] 男孩们喜欢读笑话吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们喜欢。
+[TXT] Do the boys like to read magazines?
+[TXT] 男孩们喜欢看杂志吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不喜欢。
+[TXT] Do the boys like to read science books?
+[TXT] 男孩们喜欢读科学书籍吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不喜欢。
+[TXT] 062
+[TXT] Does he always enjoy...?  /dʌzi:ˈɔ:lweɪzɪnˈʤɔɪ/  他总是享受……吗？
+[TXT] 练习句：
+[TXT] Does he always enjoy the weekend?
+[TXT] 他总是享受周末吗？
+[TXT] Yes, he does.
+[TXT] 是的，他是。
+[TXT] Does he always enjoy fishing?
+[TXT] 他总是享受钓鱼吗？
+[TXT] Yes, he does.
+[TXT] 是的，他是。
+[TXT] Does he always enjoy listening to music?
+[TXT] 他总是享受听音乐吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不是。
+[TXT] 扩展句：
+[TXT] Does he always enjoy a sunny day?
+[TXT] 他总是享受晴天吗？
+[TXT] Yes, he does.
+[TXT] 是的，他是。
+[TXT] Does he always enjoy jogging?
+[TXT] 他总是享受慢跑吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不是。
+[TXT] Does he always enjoy watching cartoons?
+[TXT] 他总是享受看卡通片吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不是。
+[TXT] 063
+[TXT] Does she often visit her...?  /dʌzʃi:ˈɔ:fənˈvɪzɪtər/  她经常拜访她的……吗？
+[TXT] 练习句：
+[TXT] Does she often visit her niece?
+[TXT] 她经常看望她的侄女吗？
+[TXT] Yes, she does.
+[TXT] 是的，她是。
+[TXT] Does she often visit her best friend?
+[TXT] 她经常拜访她最好的朋友吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不是。
+[TXT] Does she often visit her old school?
+[TXT] 她经常回访她的母校吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不是。
+[TXT] 扩展句：
+[TXT] Does she often visit her nephew?
+[TXT] 她经常看望她的侄子吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不是。
+[TXT] Does she often visit her grandmother?
+[TXT] 她经常看望她的祖母吗？
+[TXT] Yes, she does.
+[TXT] 是的，她是。
+[TXT] Does she often visit her art club?
+[TXT] 她经常去她的艺术俱乐部吗？
+[TXT] Yes, she does.
+[TXT] 是的，她是。
+[TXT] 064
+[TXT] Does it bark at...?  /dʌzɪtba:rkæt/  它会对着……叫吗？
+[TXT] 练习句：
+[TXT] Does it bark at the tree?
+[TXT] 它对着树叫吗？
+[TXT] No, it doesn’t.
+[TXT] 不，它不会。
+[TXT] Does it bark at the big truck?
+[TXT] 它对着大卡车叫吗？
+[TXT] Yes, it does.
+[TXT] 是的，它会。
+[TXT] Does it bark at the mail man?
+[TXT] 它对着邮递员叫吗？
+[TXT] Yes, it does.
+[TXT] 是的，它会。
+[TXT] 扩展句：
+[TXT] Does it bark at the car?
+[TXT] 它对着汽车叫吗？
+[TXT] No, it doesn’t.
+[TXT] 不，它不会。
+[TXT] Does it bark at the mouses?
+[TXT] 它对着老鼠叫吗？
+[TXT] No, it doesn’t.
+[TXT] 不，它不会。
+[TXT] Does it bark at the neighbor's cat?
+[TXT] 它对着邻居的猫叫吗？
+[TXT] Yes, it does.
+[TXT] 是的，它会。
+[TXT] 065
+[TXT] Does your father watch...?  /dʌzjɔ:rˈfa:ðərwa:ʧ/  你的父亲看……吗？
+[TXT] 练习句：
+[TXT] Does your father watch the news?
+[TXT] 你的父亲看新闻吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] Does your father watch old movies?
+[TXT] 你的父亲看老电影吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] Does your father watch the sunrise?
+[TXT] 你的父亲看日出吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不看。
+[TXT] 扩展句：
+[TXT] Does your father watch TV shows?
+[TXT] 你的父亲看电视节目吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不看。
+[TXT] Does your father watch football games?
+[TXT] 你的父亲看足球比赛吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不看。
+[TXT] Does your father watch the sunset?
+[TXT] 你的父亲看日落吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] 所有内容对照课件，音标不要分开标注，结构要统一
+[TXT] 001课
+[TXT] 句型：
+[TXT] I am a...  /aɪæmə/  我是一个...
+[TXT] 练习句：
+[TXT] I am a student.
+[TXT] 我是一个学生。
+[TXT] I’m a boy.
+[TXT] 我是一个男孩。
+[TXT] I’m a cook.
+[TXT] 我是一个厨师。
+[TXT] 扩展句：
+[TXT] I am a teacher.
+[TXT] 我是一名老师
+[TXT] I’m a doctor.
+[TXT] 我是一名医生。
+[TXT] I’m a football palyer.
+[TXT] 我是一名足球运动员。
+[TXT] 002课
+[TXT] 句型：
+[TXT] She is a ... /ʃiɪzə/ 她是一个...
+[TXT] She’s a ... /ʃɪzə/ 她是一个...
+[TXT] 练习句：
+[TXT] She is a writer.
+[TXT] 她是个作家。
+[TXT] She is a driver.
+[TXT] 她是个司机。
+[TXT] She’s a good friend.
+[TXT] 她是个好朋友。
+[TXT] 扩展句：
+[TXT] She’s a nurse.
+[TXT] 她是一名护士。
+[TXT] She’s a mother.
+[TXT] 她是一位妈妈。
+[TXT] She is a swimmer.
+[TXT] 她是一名游泳运动员。
+[TXT] 003课
+[TXT] 句型：
+[TXT] It is a ... /ɪtɪzə/ 它是一个...
+[TXT] It’s a ... /ɪtsə/ 它是一个...
+[TXT] 练习句：
+[TXT] It is a book.
+[TXT] 它是一本书。
+[TXT] It is a table.
+[TXT] 它是一张桌子。
+[TXT] It’s a chair.
+[TXT] 它是一把椅子。
+[TXT] 扩展句：
+[TXT] It is a school.
+[TXT] 它是一个学校。
+[TXT] It’s a story.
+[TXT] 它是一个故事。
+[TXT] It is a bus.
+[TXT] 它是一辆公交车。
+[TXT] 004课 词汇发音练习
+[TXT] 练习词：
+[TXT] book
+[TXT] good
+[TXT] foot
+[TXT] table
+[TXT] face
+[TXT] make
+[TXT] 扩展词：
+[TXT] look
+[TXT] wood
+[TXT] take
+[TXT] name
+[TXT] 005课
+[TXT] 句型
+[TXT] They are ... /ðeɪər/ 他它们是...
+[TXT] They’re ... /ðeɪər/ 他它们是...
+[TXT] 练习句：
+[TXT] They are black cats.
+[TXT] 它们是黑猫。
+[TXT] They’re keys.
+[TXT] 它们是钥匙。
+[TXT] They are big cups.
+[TXT] 它们是大杯子。
+[TXT] 扩展句：
+[TXT] They are shoes.
+[TXT] 它们是鞋子。
+[TXT] They’re good boys.
+[TXT] 他们是好孩子。
+[TXT] They are cookies.
+[TXT] 它们是饼干。
+[TXT] 006课
+[TXT] 句型：
+[TXT] These are... /ði:za:r/ 这些是...
+[TXT] These're... /ði:zər/ 这些是...
+[TXT] 练习句：
+[TXT] These are red apples.
+[TXT] 这些是红苹果。
+[TXT] These're soft hats.
+[TXT] 这些是软帽子。
+[TXT] These are clean desks.
+[TXT] 这些是干净课桌。
+[TXT] 扩展句：
+[TXT] These are sweet cakes.
+[TXT] 这些是甜蛋糕。
+[TXT] These're thin books.
+[TXT] 这些是薄书本。
+[TXT] These are little children.
+[TXT] 这些是小孩子们。
+[TXT] 007课
+[TXT] 句型：
+[TXT] Those are... /ðoʊza:r/ 那些是...
+[TXT] Those're... /ðoʊzər/ 那些是...
+[TXT] 练习句：
+[TXT] Those are sweet oranges.
+[TXT] 那些是甜橙。
+[TXT] Those're black dogs.
+[TXT] 那些是黑色的狗。
+[TXT] Those're yellow leaves.
+[TXT] 那些是黄色的树叶。
+[TXT] 扩展句：
+[TXT] Those are long roads.
+[TXT] 那些是很长的路。
+[TXT] Those are old trees.
+[TXT] 那些是老树。
+[TXT] Those're clean windows.
+[TXT] 那些是干净窗户。
+[TXT] 008 课 词汇发音练习
+[TXT] 练习词：
+[TXT] bat
+[TXT] fat
+[TXT] sat
+[TXT] see
+[TXT] meet
+[TXT] feet
+[TXT] 扩展词：
+[TXT] pad
+[TXT] hat
+[TXT] bee
+[TXT] sleep
+[TXT] 009课
+[TXT] 句型：
+[TXT] Are you a...? /ɑrjuə/ 你是一个...吗？
+[TXT] 练习：
+[TXT] Are you a student?
+[TXT] 你是一个学生吗？
+[TXT] Are you a teacher?
+[TXT] 你是一个老师吗？
+[TXT] Are you a doctor?
+[TXT] 你是一个医生吗？
+[TXT] 扩展句：
+[TXT] Are you a painter?
+[TXT] 你是一个画家吗？
+[TXT] Are you a farmer?
+[TXT] 你是一个农民吗？
+[TXT] Are you a cook?
+[TXT] 你是一个厨师吗？
+[TXT] 010课
+[TXT] 句型：
+[TXT] Is he a...? /ɪzi: ə/ 他是一个...吗？
+[TXT] 练习句：
+[TXT] Is he a pilot?
+[TXT] 他是一个飞行员吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a barber?
+[TXT] 他是一个理发师吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a scientist?
+[TXT] 他是一个科学家吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] 扩展句：
+[TXT] Is he a dentist?
+[TXT] 他是一个牙医吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a waiter?
+[TXT] 他是一个服务员吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] Is he a nice worker?
+[TXT] 他是一个工人吗？
+[TXT] Yes, he is.
+[TXT] 对，他是的。
+[TXT] 011课
+[TXT] 句型：
+[TXT] Is she a...? /ɪzʃi:ə/ 她是一个...吗？
+[TXT] 练习句：
+[TXT] Is she a dancer?
+[TXT] 她是一个舞者吗？
+[TXT] No, she isn’t.
+[TXT] 不是，她不是的。
+[TXT] Is she a baker?
+[TXT] 她是一个面包师吗？
+[TXT] No, she isn’t.
+[TXT] 不是，她不是的。
+[TXT] Is she an artist?
+[TXT] 她是一个艺术家吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是的。
+[TXT] 扩展句：
+[TXT] Is she a singer?
+[TXT] 她是一个歌手吗？
+[TXT] No, she isn’t
+[TXT] 不是，她不是的。
+[TXT] Is she a tailor?
+[TXT] 她是一个裁缝吗？
+[TXT] No, she isn’t
+[TXT] Is she a pianist?
+[TXT] 她是一个钢琴家吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是的。
+[TXT] 012课
+[TXT] 句型：
+[TXT] Is it a...? /ɪzɪtə/ 它是一个...吗？
+[TXT] 练习句：
+[TXT] Is it a cat?
+[TXT] 它是一只猫吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a bag?
+[TXT] 它是一个书包吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a pen?
+[TXT] 它是一支钢笔吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] 扩展句：
+[TXT] Is it a dog?
+[TXT] 它是一只狗吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a box?
+[TXT] 它是一个盒子吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] Is it a cup?
+[TXT] 它是一个杯子吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是的。
+[TXT] 013 课
+[TXT] 句型：
+[TXT] Are they...? /arðeɪ/ 它们是...吗？
+[TXT] 练习句：
+[TXT] Are they apples?
+[TXT] 它们是苹果吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they pencils?
+[TXT] 它们是铅笔吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they birds?
+[TXT] 它们是鸟吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] 扩展：
+[TXT] Are they bananas?
+[TXT] 它们是香蕉吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they shoes?
+[TXT] 它们是鞋子吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are they trees?
+[TXT] 它们是树吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] 014课
+[TXT] 句型：
+[TXT] Is this a...? /ɪzðɪsə/ 这是一个...吗？
+[TXT] 练习句：
+[TXT] Is this a magazine?
+[TXT] 这是一本杂志吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is this a wallet?
+[TXT] 这是一个钱包吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is this a mirror?
+[TXT] 这是一面镜子吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] 扩展句：
+[TXT] Is this a newspaper?
+[TXT] 这是一份报纸吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is this a backpack?
+[TXT] 这是一个背包吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is this a toothbrush?
+[TXT] 这是一把牙刷吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] 015课 词汇发音练习
+[TXT] 练习词：
+[TXT] doctor
+[TXT] hot
+[TXT] bottle
+[TXT] waitress
+[TXT] painter
+[TXT] rainbow
+[TXT] 扩展词：
+[TXT] problem
+[TXT] model
+[TXT] waiter
+[TXT] failure
+[TXT] 016课
+[TXT] 句型：
+[TXT] Is that a...? /ɪzðætə/ 那是一个...吗？
+[TXT] 练习句：
+[TXT] Is that a bicycle?
+[TXT] 那是一辆自行车吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is that a sandwich?
+[TXT] 那是一个三明治吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] Is that a camera?
+[TXT] 那是一台相机吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] 扩展句：
+[TXT] Is that a watermelon?
+[TXT] 那是一个西瓜吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is that a basketball?
+[TXT] 那是一个篮球吗？
+[TXT] No, it isn’t
+[TXT] 不，它不是的。
+[TXT] Is that a hamburger?
+[TXT] 那是一个汉堡吗？
+[TXT] Yes, it is.
+[TXT] 对，它是的。
+[TXT] 017课
+[TXT] 句型：
+[TXT] Are these...  /a:rði:z/  这些是……吗？
+[TXT] Are those...  /a:rðoʊz/  那些是……吗？
+[TXT] 练习句：
+[TXT] Are these crayons?
+[TXT] 这些是蜡笔吗？
+[TXT] Yes, they are.
+[TXT] Are these warm coats?
+[TXT] 这些是暖和的外套吗？
+[TXT] No, they aren’t.
+[TXT] Are those old houses?
+[TXT] 那些是老房子吗？
+[TXT] No, they aren't.
+[TXT] 扩展句：
+[TXT] Are those flowers?
+[TXT] 那些是花吗？
+[TXT] Yes, they are.
+[TXT] Are these tall buildings?
+[TXT] 这些是高楼吗？
+[TXT] Yes, they are.
+[TXT] Are those new shoes?
+[TXT] 那些是新鞋吗？
+[TXT] No, they aren’t.
+[TXT] 018课
+[TXT] 句型：
+[TXT] My drink is a cup of...  /maɪdrɪŋkɪzəkʌpəv/  我的饮料是一杯……
+[TXT] 练习句：
+[TXT] My drink is a cup of coffee.
+[TXT] 我的饮料是一杯咖啡。
+[TXT] My drink is a cup of tea.
+[TXT] 我的饮料是一杯茶。
+[TXT] My drink is a cup of milk.
+[TXT] 我的饮料是一杯牛奶。
+[TXT] 扩展句：
+[TXT] My drink is a cup of juice.
+[TXT] 我的饮料是一杯果汁。
+[TXT] My drink is a cup of lemonade.
+[TXT] 我的饮料是一杯柠檬水。
+[TXT] My drink is a cup of hot chocolate.
+[TXT] 我的饮料是一杯热巧克力。
+[TXT] 019
+[TXT] 句型：
+[TXT] My sisters are...  /maɪsɪstərza:r/ 我的姐妹们……
+[TXT] My brothers are...  /maɪbrʌðər  za:r/ 我的兄弟们……
+[TXT] 练习句：
+[TXT] My sisters are clever.
+[TXT] 我的姐妹们很聪明
+[TXT] My sisters are talented.
+[TXT] 我的姐妹们很有天赋。
+[TXT] My brothers are confident.
+[TXT] 我的兄弟么很自信。
+[TXT] 扩展句：
+[TXT] My brothers are patient.
+[TXT] 我的兄弟们很耐心。
+[TXT] My brothers are hard-working.
+[TXT] 我的兄弟们很努力。
+[TXT] My sisters are warm-hearted.
+[TXT] 我的姐妹们很热心。
+[TXT] 020课
+[TXT] 句型：
+[TXT] His uncle is a/an...  /hɪzʌŋklɪzə(n)/  他的叔叔是一位……
+[TXT] Her uncle is a/an ...  /hə:rʌŋklɪzə/ən/  她的叔叔是一位……
+[TXT] 练习句：
+[TXT] His uncle is a policeman.
+[TXT] 他的叔叔是一位警察。
+[TXT] His uncle is an actor.
+[TXT] 他的叔叔是一位演员。
+[TXT] Her uncle is a farmer.
+[TXT] 他的叔叔是一位农夫。
+[TXT] 扩展句：
+[TXT] His uncle is an author.
+[TXT] 他的叔叔是一位作家。
+[TXT] Her uncle is a musician.
+[TXT] 他的叔叔是一位音乐家
+[TXT] Her uncle is an athlete.
+[TXT] 他的叔叔是一位运动员。
+[TXT] 021课
+[TXT] 句型：
+[TXT] His cousins are ...  /hɪzkʌznza:r/  他的表亲们……
+[TXT] Her cousins are...  /hə:rkʌznza:r/ 她的表亲们……
+[TXT] 练习句：
+[TXT] His cousins are funny.
+[TXT] 他的表亲们很有趣。
+[TXT] His cousins are cute.
+[TXT] 他的表亲们很可爱。
+[TXT] Her cousins are polite.
+[TXT] 她的表亲们很有礼貌。
+[TXT] 扩展句：
+[TXT] Her cousins are helpful.
+[TXT] 她的表亲们很乐于助人。
+[TXT] Her cousins are friendly.
+[TXT] 她的表亲们很友好。
+[TXT] His cousins are happy.
+[TXT] 他的表亲们很开心。
+[TXT] 022课
+[TXT] 句型：
+[TXT] Our father is a/an ...  /a:rfa:ðərɪzə/ən/  我们的爸爸是一位……
+[TXT] 练习句：
+[TXT] Our father is a chef.
+[TXT] 我的爸爸是一位厨师。
+[TXT] Our father is a fireman.
+[TXT] 我们的爸爸是一位消防员。
+[TXT] Our father is an English teacher.
+[TXT] 我们的爸爸是一位英语老师。
+[TXT] 扩展句：
+[TXT] Our father is a baker.
+[TXT] 我们的爸爸是一位面包师。
+[TXT] Our father is a bus driver
+[TXT] 我的爸爸是一位公交车司机。
+[TXT] Our father is an engineer.
+[TXT] 我们的爸爸是一位工程师。
+[TXT] 023课
+[TXT] 句型：
+[TXT] Our gifts are ...  /a:rgɪftsa:r/  我们的礼物是……
+[TXT] 练习句：
+[TXT] Our gifts are dolls.
+[TXT] 我们的礼物是洋娃娃。
+[TXT] Our gifts are watches.
+[TXT] 我们的礼物是手表。
+[TXT] Our gifts are dresses.
+[TXT] 我的礼物是裙子。
+[TXT] 扩展句：
+[TXT] Our gifts are jackets.
+[TXT] 我的礼物是夹克。
+[TXT] Our gifts are toy cars.
+[TXT] 我的礼物是玩具车。
+[TXT] Our gifts are puzzles.
+[TXT] 我的礼物是拼图。
+[TXT] 024课
+[TXT] 句型：
+[TXT] Its lunch is a...  /ɪtslʌntʃɪzə/ən/ 它的午餐是...
+[TXT] 练习句：
+[TXT] Its lunch is a tomato.
+[TXT] 它的午餐是一个西红柿。
+[TXT] Its lunch is a patato.
+[TXT] 它的午餐是一个土豆。
+[TXT] Its lunch is an egg.
+[TXT] 它的午餐是一个鸡蛋。
+[TXT] 扩展句：
+[TXT] Its lunch is a carrot.
+[TXT] 它的午餐是一个胡萝卜。
+[TXT] Its lunch is a peach.
+[TXT] 它的午餐是一个桃子。
+[TXT] Its lunch is an eggplant.
+[TXT] 它的午餐是一个茄子。
+[TXT] 025课
+[TXT] 句型：
+[TXT] Its leaves are... /ɪtsli:vza:r/ 它的叶子...
+[TXT] 练习句：
+[TXT] Its leaves are green.
+[TXT] 它的叶子是绿色的。
+[TXT] Its leaves are yellow.
+[TXT] 它的叶子是黄绿色的。
+[TXT] Its leaves are on the ground.
+[TXT] 它的叶子在地上。
+[TXT] 扩展句：
+[TXT] Its leaves are red.
+[TXT] 它的叶子是红色的。
+[TXT] Its leaves are colorful.
+[TXT] 它的叶子是多彩的。
+[TXT] Its leaves are in the soil.
+[TXT] 它的叶子在泥土里。
+[TXT] 026课 词汇训练课
+[TXT] 练习词：
+[TXT] tea  /ti:/
+[TXT] seat  /si:t/
+[TXT] beach  /bi:tʃ/
+[TXT] bread  /bred/
+[TXT] heavy  /’hevi/
+[TXT] sweater /’swetət/
+[TXT] 扩展词：
+[TXT] meat  /mi:t/
+[TXT] speak  /spi:k/
+[TXT] breakfast  /’brekfəst/
+[TXT] head  /hed/
+[TXT] 027
+[TXT] Is his aunt a ...?  /ɪzhɪzæntə/  他的阿姨/姑姑是一位...吗？
+[TXT] 练习句：
+[TXT] Is his aunt a coach?
+[TXT] 他的姑姑是一位教练吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is his aunt a runner?
+[TXT] 他的姑姑是一位长跑选手吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is his aunt an actress?
+[TXT] 他的姑姑是一位演员吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] 扩展句：
+[TXT] Is his aunt a guide?
+[TXT] 他的姑姑是一位导游吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is his aunt a banker?
+[TXT] 他的姑姑是一位银行家吗？
+[TXT] No, she isn’t.
+[TXT] 不，她不是。
+[TXT] Is his aunt a tennis player?
+[TXT] 他的姑姑是一位网球运动员吗？
+[TXT] No, she isn’t.
+[TXT] 不，她不是。
+[TXT] 028
+[TXT] Are his friends ...?  /a:rhɪzfrendz/  他的朋友们是...吗？
+[TXT] 练习句：
+[TXT] Are his friends tall?
+[TXT] 他的朋友们个子高吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends brave?
+[TXT] 他的朋友们勇敢吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends easy-going?
+[TXT] 他的朋友们为人随和吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Are his friends slim?
+[TXT] 他的朋友们身材苗条吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends active?
+[TXT] 他的朋友们活泼吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] Are his friends out-going?
+[TXT] 他的朋友们性格活泼吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是的。
+[TXT] 029
+[TXT] Is her pet a ...?  /ɪzhə:rpetə/  她的宠物是一只...吗
+[TXT] 练习句：
+[TXT] Is her pet a puppy?
+[TXT] 他的宠物是只小狗吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是。
+[TXT] Is her pet a kitten?
+[TXT] 他的宠物是只小猫吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] Is her pet a bunny?
+[TXT] 他的宠物是只小兔子吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] 扩展句：
+[TXT] Is her pet a piglet?
+[TXT] 他的宠物是只小猪吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] Is her pet a duckling?
+[TXT] 他的宠物是只小鸭子吗？
+[TXT] No, it isn’t.
+[TXT] 不，它不是的。
+[TXT] Is her pet a chicken?
+[TXT] 他的宠物是只小鸡吗？
+[TXT] Yes, it is.
+[TXT] 是的，它是。
+[TXT] 030
+[TXT] Are her shoes ...?  /a:rhə:rʃu:z/  她的鞋是...吗？
+[TXT] 练习句：
+[TXT] Are her shoes pink?
+[TXT] 她的鞋子是粉色的吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are her shoes black?
+[TXT] 她的鞋子是黑色的吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] Are her shoes brown?
+[TXT] 她的鞋子是棕色的吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Are her shoes purple?
+[TXT] 她的鞋子是紫色的吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] Are her shoes white?
+[TXT] 她的鞋子是白色的吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] Are her shoes grey?
+[TXT] 她的鞋子是灰色的吗？
+[TXT] Yes, they are.
+[TXT] 是的，它们是。
+[TXT] 031
+[TXT] Is your dad a ...?  /ɪzjʊrdædə/  你的爸爸是一位...？
+[TXT] 练习句：
+[TXT] Is your dad a busy worker?
+[TXT] 你的爸爸是一位忙碌的工人吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is your dad a good driver?
+[TXT] 你的爸爸是一位好司机吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is your dad a funny guy?
+[TXT] 你的爸爸是一位有趣的人吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] 扩展句：
+[TXT] Is your dad a fast runner?
+[TXT] 你的爸爸是一位跑得很快的人吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is your dad a great cook?
+[TXT] 你的爸爸是一位很棒的厨师吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is your dad a wise man?
+[TXT] 你的爸爸是一位睿智的人吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] 032
+[TXT] Are your parents ...?  /a:rjʊrperənts/ 你的父母...吗？
+[TXT] 练习句：
+[TXT] Are your parents lawyers?
+[TXT] 你的父母是律师吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] Are your parents managers?
+[TXT] 你的父母是经理吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] Are your parents strict with you?
+[TXT] 你的父母对你严格吗？
+[TXT] No, they aren't.
+[TXT] 不，他们对我不严格。
+[TXT] 扩展句：
+[TXT] Are your parents patient?
+[TXT] 你的父母有耐心吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们有耐心。
+[TXT] Are your parents vets?
+[TXT] 你的父母是兽医吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不是。
+[TXT] Are your parents shopkeepers?
+[TXT] 你的父母是店主吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不是。
+[TXT] 033
+[TXT] Is our grandmother a ...?  /ɪza:rɡrænmʌðərə/ 我们的奶奶是一位...吗？
+[TXT] 练习句：
+[TXT] Is our grandmother a baby-sitter?
+[TXT] 我们的奶奶是一位保姆吗？
+[TXT] No, she isn't.
+[TXT] 不，她不是。
+[TXT] Is our grandmother a tutor?
+[TXT] 我们的奶奶是一位家庭教师吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] Is our grandmother a good listener?
+[TXT] 我们的奶奶是一位好听众吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] 扩展句：
+[TXT] Is our grandmother a storyteller?
+[TXT] 我们的奶奶是一位故事作者吗？
+[TXT] No, she isn't.
+[TXT] 不，她不是。
+[TXT] Is our grandmother a music lover?
+[TXT] 我们的奶奶是一位音乐爱好者吗？
+[TXT] No, she isn't.
+[TXT] 不，她不是。
+[TXT] Is our grandmother a nice lady?
+[TXT] 我们的奶奶是一位和蔼的女士吗？
+[TXT] Yes, she is.
+[TXT] 是的，她是。
+[TXT] 034
+[TXT] Are our sons...?  /a:ra:rsʌnz/ 我们的儿子...吗？
+[TXT] 练习句：
+[TXT] Are our sons sleepy?
+[TXT] 我们的儿子们困了吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们困了。
+[TXT] Are our sons hungry?
+[TXT] 我们的儿子们饿了吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们饿了。
+[TXT] Are our sons thirsty?
+[TXT] 我们的儿子们渴了吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不渴。
+[TXT] 扩展句：
+[TXT] Are our sons tired?
+[TXT] 我们的儿子们累吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们很累。
+[TXT] Are our sons awake?
+[TXT] 我们的儿子们醒了吗？
+[TXT] No, they aren't.
+[TXT] 不，他们没醒。
+[TXT] Are our sons scared?
+[TXT] 我们的儿子们害怕吗？
+[TXT] No, they aren't.
+[TXT] 不，他们不害怕。
+[TXT] 035
+[TXT] Is their neighbour a...?  /ɪzðerneɪbərə/ 他们的邻居是一位...吗？
+[TXT] 练习句：
+[TXT] Is their neighbour a trainer?
+[TXT] 他们的邻居是一位教练吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is their neighbour a skater?
+[TXT] 他们的邻居是滑冰运动员吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] Is their neighbour a diver?
+[TXT] 他们的邻居是潜水员吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] 扩展句：
+[TXT] Is their neighbour a judge?
+[TXT] 他们的邻居是裁判吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is their neighbour a skier?
+[TXT] 他们的邻居是滑雪运动员吗？
+[TXT] No, he isn’t.
+[TXT] 不，他不是。
+[TXT] Is their neighbour a volleyball player?
+[TXT] 他们的邻居是排球运动员吗？
+[TXT] Yes, he is.
+[TXT] 是的，他是。
+[TXT] 036
+[TXT] Are their daughters at...?  /a:rðerdɔ:tərzæt/ 他们的女儿们在...吗？
+[TXT] 练习句：
+[TXT] Are their daughters at home?
+[TXT] 他们的女儿们在家吗？
+[TXT] Yes, they are.
+[TXT] 是的，她们在。
+[TXT] Are their daughters at the zoo?
+[TXT] 他们的女儿们在动物园吗？
+[TXT] No, they aren’t.
+[TXT] 不，她们不在。
+[TXT] Are their daughters at the bus stop?
+[TXT] 他们的女儿们在公共汽车站吗？
+[TXT] No, they aren't.
+[TXT] 不，她们不在。
+[TXT] 扩展句：
+[TXT] Are their daughters at school?
+[TXT] 他们的女儿们在学校吗？
+[TXT] No, they aren't.
+[TXT] 不，她们不在。
+[TXT] Are their daughters at the cinema?
+[TXT] 他们的女儿们在电影院吗？
+[TXT] Yes, they are.
+[TXT] 是的，她们在。
+[TXT] Are their daughters at the playground?
+[TXT] 他们的女儿们在游乐场吗？
+[TXT] Yes, they are.
+[TXT] 是的，她们在。
+[TXT] L37
+[TXT] 词汇训练
+[TXT] 练习词：
+[TXT] bike  /baɪk/  自行车
+[TXT] kite  /kaɪt/  风筝
+[TXT] five  /faɪv/  五
+[TXT] rice  /raɪs/  米饭
+[TXT] monkey  /ˈmʌŋki/  猴子
+[TXT] honey  /ˈhʌni/  蜂蜜
+[TXT] 扩展词：
+[TXT] nine  /naɪn/  九
+[TXT] bite  /baɪt/  咬
+[TXT] money  /ˈmʌni/  钱
+[TXT] valley  /ˈvæli/  山谷
+[TXT] 038课
+[TXT] 句型：
+[TXT] What is his...?  /wətɪzɪz/  他的...是什么？
+[TXT] 练习句：
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is chess.
+[TXT] 他的爱好是国际象棋。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is drawing.
+[TXT] 他的爱好是画画。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is science.
+[TXT] 他的爱好是科学。
+[TXT] 扩展句：
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is yoga.
+[TXT] 他的爱好是瑜伽。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is climbing trees.
+[TXT] 他的爱好是爬树。
+[TXT] What is his hobby?
+[TXT] 他的爱好是什么？
+[TXT] His hobby is music.
+[TXT] 他的爱好是音乐。
+[TXT] 039课【图片重新生成】
+[TXT] 句型：
+[TXT] What are his...?   /wəta:rɪz/  他的...是哪些？
+[TXT] 练习句：
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are teddy bears.
+[TXT] 他的玩具是泰迪熊。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are puzzles.
+[TXT] 他的玩具是拼图。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are kites.
+[TXT] 他的玩具是风筝。
+[TXT] 扩展句：
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are robots.
+[TXT] 他的玩具是机器人。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are water guns.
+[TXT] 他的玩具是水枪。
+[TXT] What are his toys?
+[TXT] 他的玩具是哪些？
+[TXT] His toys are puppets.
+[TXT] 他的玩具是木偶。
+[TXT] 040课
+[TXT] 句型：
+[TXT] What color is her ...?  /wəkʌlərɪzə:r/  她的...是什么颜色的？
+[TXT] 练习句：
+[TXT] What color is her blouse?
+[TXT] 她的衬衫是什么颜色的？
+[TXT] Her blouse is white.
+[TXT] 她的衬衫是白色的。
+[TXT] What color is her skirt?
+[TXT] 她的裙子是什么颜色的？
+[TXT] Her skirt is pink.
+[TXT] 她的裙子是粉色的。
+[TXT] What color is her cap?
+[TXT] 她的帽子是什么颜色的？
+[TXT] Her cap is black.
+[TXT] 她的帽子是黑色的。
+[TXT] 扩展句：
+[TXT] What color is her purse?
+[TXT] 她的钱包是什么颜色的？
+[TXT] Her purse is brown.
+[TXT] 她的钱包是棕色的。
+[TXT] What color is her T-shirt?
+[TXT] 她的T恤是什么颜色的？
+[TXT] Her T-shirt is yellow.
+[TXT] 她的T恤是黄色的。
+[TXT] What color is her scarf?
+[TXT] 她的围巾是什么颜色的？
+[TXT] Her scarf is red.
+[TXT] 她的围巾是红色的。
+[TXT] 041课
+[TXT] 句型：
+[TXT] Where are her ...?  /wera:rə:r/  她的...在哪里？
+[TXT] 练习句：
+[TXT] Where are her keys?
+[TXT] 她的钥匙在哪里？
+[TXT] Her keys are on the sofa.
+[TXT] 它们在沙发上。
+[TXT] Where are her cups?
+[TXT] 她的杯子在哪里？
+[TXT] Her cups are on the table.
+[TXT] 它们在桌子上。
+[TXT] Where are her shoes?
+[TXT] 她的鞋子在哪里？
+[TXT] Her shoes are on the ground.
+[TXT] 她的鞋子在地上。
+[TXT] 扩展句：
+[TXT] Where are her pens?
+[TXT] 她的钢笔在哪里？
+[TXT] Her pens are on the desk.
+[TXT] 它们在书桌上。
+[TXT] Where are her pictures?
+[TXT] 她的画在哪里？
+[TXT] Her pictures are on the wall.
+[TXT] 它们在墙上。
+[TXT] Where are her bags?
+[TXT] 她的包在哪里？
+[TXT] Her bags are on the floor.
+[TXT] 它们在地板上。
+[TXT] 042
+[TXT] 句型：
+[TXT] Which is your favorite...?  /wɪtʃɪzjʊrfeɪvərɪt/  你最喜欢的是...？
+[TXT] 练习句：
+[TXT] Which is your favorite drink?
+[TXT] 你最喜欢的饮料是什么？
+[TXT] My favorite drink is coke.
+[TXT] 我最喜欢的饮料是可乐。
+[TXT] Which is your favorite pet?
+[TXT] 你最喜欢的宠物是什么？
+[TXT] My favorite pet is my puppy.
+[TXT] 我最喜欢的宠物是我的小狗。
+[TXT] Which is your favorite season?
+[TXT] 你最喜欢的季节是什么？
+[TXT] My favorite season is winter.
+[TXT] 我最喜欢的季节是冬天。
+[TXT] 扩展句：
+[TXT] Which is your favorite sport?
+[TXT] 你最喜欢的运动是什么？
+[TXT] My favorite sport is football.
+[TXT] 我最喜欢的运动是足球。
+[TXT] Which is your favorite color?
+[TXT] 你最喜欢的颜色是什么？
+[TXT] My favorite color is blue.
+[TXT] 我最喜欢的颜色是蓝色。
+[TXT] Which is your favorite food?
+[TXT] 你最喜欢的食物是什么？
+[TXT] My favorite food is pizza.
+[TXT] 我最喜欢的食物是披萨。
+[TXT] 043 词汇发音训练
+[TXT] 练习词：
+[TXT] cut  /kʌt/  切割
+[TXT] lunch  /lʌntʃ/  午餐
+[TXT] club  /klʌb/  俱乐部；社团
+[TXT] ear  /ɪr/  耳朵
+[TXT] hear  /hɪr/  听到
+[TXT] fear  /fɪr/  恐惧
+[TXT] 扩展词：
+[TXT] jump  /dʒʌmp/  跳跃
+[TXT] luck  /lʌk/  运气
+[TXT] dear /dɪr/  亲爱的
+[TXT] year  /jɪr/  年
+[TXT] 044
+[TXT] I'm not a...  /aɪmna:tə/  我不是一个...
+[TXT] 练习句：
+[TXT] I’m not a scared child.
+[TXT] 我不是一个胆小的孩子。
+[TXT] I’m not a fast reader.
+[TXT] 我不是一个阅读速度快的人。
+[TXT] I’m not a slow runner.
+[TXT] 我不是一个跑得慢的人。
+[TXT] 扩展句：
+[TXT] I’m not a careless kid.
+[TXT] 我不是一个粗心的孩子。
+[TXT] I’m not a loud singer.
+[TXT] 我不是一个唱歌大声的人。
+[TXT] I’m not a lazy person.
+[TXT] 我不是一个懒惰的人。
+[TXT] 045
+[TXT] He isn’t very...  /hi:ɪznveri/  他不是很...
+[TXT] 练习句：
+[TXT] He isn’t very angry.
+[TXT] 他不是很生气。
+[TXT] He isn’t very sad.
+[TXT] 他不是很难过。
+[TXT] He isn’t very nervous.
+[TXT] 他不是很紧张。
+[TXT] 扩展句：
+[TXT] He isn’t very cold.
+[TXT] 他不是很冷。
+[TXT] He isn’t very sick.
+[TXT] 他不是很不舒服。
+[TXT] He isn’t very weak.
+[TXT] 他不是很虚弱。
+[TXT] 046
+[TXT] You are not on the...  /ju:a:rna:ta:nðə/  你不在...上面。
+[TXT] 练习句：
+[TXT] You are not on the bridge.
+[TXT] 你不在桥上面。
+[TXT] You are not on the swing.
+[TXT] 你不在秋千上面。
+[TXT] You are not on the ship.
+[TXT] 你不在船上面。
+[TXT] 扩展句：
+[TXT] You are not on the school bus.
+[TXT] 你不在校车上面。
+[TXT] You are not on the stage.
+[TXT] 你不在舞台上面。
+[TXT] You are not on the plane.
+[TXT] 你不在飞机上面。
+[TXT] 047
+[TXT] My bag isn’t under the...  /maɪbæɡɪzntʌndərðə/  我的包不在...下面。
+[TXT] 练习句：
+[TXT] My bag isn't under the map.
+[TXT] 我的书包不在地图下面。
+[TXT] My bag isn't under the box.
+[TXT] 我的书包不在盒子下面。
+[TXT] My bag isn't under the pillow.
+[TXT] 我的书包不在枕头下面。
+[TXT] 扩展句：
+[TXT] My bag isn't under the blanket.
+[TXT] 我的书包不在毯子下面。
+[TXT] My bag isn't under the umbrella.
+[TXT] 我的书包不在雨伞下面。
+[TXT] My bag isn't under the towel.
+[TXT] 我的书包不在毛巾下面。
+[TXT] 048
+[TXT] My keys aren’t in the...  /maɪki:za:ntɪnðə/  我的钥匙不在...里面。
+[TXT] 练习句：
+[TXT] My keys aren’t in the box.
+[TXT] 我的钥匙不在箱子里面。
+[TXT] My keys aren’t in the pocket.
+[TXT] 我的钥匙不在口袋里面。
+[TXT] My keys aren’t in the bedroom.
+[TXT] 我的钥匙不在卧室里面。
+[TXT] 扩展句：
+[TXT] My keys aren’t in the closet.
+[TXT] 我的钥匙不在衣柜里面。
+[TXT] My keys aren’t in the cupboard.
+[TXT] 我的钥匙不在橱柜里面。
+[TXT] My keys aren’t in the dining room.
+[TXT] 我的钥匙不在餐厅里面。
+[TXT] 049 词汇发音训练
+[TXT] 练习词：
+[TXT] coke  /koʊk/ 可口可乐
+[TXT] rose  /roʊz/  玫瑰
+[TXT] hope  /hoʊp/  希望
+[TXT] boot  /bu:t/  靴子
+[TXT] food  /fu:d/  食物
+[TXT] moon  /mu:n/  月亮
+[TXT] 扩展词：
+[TXT] nose  /noʊz/  鼻子
+[TXT] home  /hoʊm/  家
+[TXT] spoon  /spu:n/  勺子
+[TXT] pool  /pu:l/  水池
+[TXT] 050
+[TXT] I make a lot of...  /aɪmeɪkəla:təv/  我...很多...
+[TXT] 练习句：
+[TXT] I make a lot of plans.
+[TXT] 我制定很多计划。
+[TXT] I make a lot of mistakes.
+[TXT] 我犯很多错误。
+[TXT] I make a lot of friends.
+[TXT] 我交很多朋友。
+[TXT] 扩展句：
+[TXT] I make a lot of noise.
+[TXT] 我制造很多噪音。
+[TXT] I make a lot of cakes.
+[TXT] 我烤很多蛋糕。
+[TXT] I make a lot of dishes.
+[TXT] 我做很多菜。
+[TXT] 051
+[TXT] You drink a cup of ...  /judrɪŋkəkʌpəv/  你喝一杯...
+[TXT] 练习句：
+[TXT] You drink a cup of coffee.
+[TXT] 你喝一杯咖啡。
+[TXT] You drink a cup of green tea.
+[TXT] 你喝一杯绿茶。
+[TXT] You drink a cup of warm milk.
+[TXT] 你喝一杯温牛奶。
+[TXT] 扩展句：
+[TXT] You drink a cup of orange juice.
+[TXT] 你喝一杯橙汁。
+[TXT] You drink a cup of hot chocolate.
+[TXT] 你喝一杯热巧克力。
+[TXT] You drink a cup of hot honey water.
+[TXT] 你喝一杯热蜂蜜水。
+[TXT] 052
+[TXT] We live in... /wi:lɪvɪn/ 我们住在...
+[TXT] 练习句：
+[TXT] We live in China.
+[TXT] 我们住在中国。
+[TXT] We live in Canada.
+[TXT] 我们住在加拿大。
+[TXT] We live in France.
+[TXT] 我们住在法国。
+[TXT] 扩展句：
+[TXT] We live in America.
+[TXT] 我们住在美国。
+[TXT] We live in Britain.
+[TXT] 我们住在英国。
+[TXT] We live in Japan.
+[TXT] 我们住在日本。
+[TXT] 053
+[TXT] They play...on...  /ðeɪpleɪ ... a:n/  他们在... ...
+[TXT] 练习句：
+[TXT] They play basketball on Sunday.
+[TXT] 他们在星期天打篮球。
+[TXT] They play tennis on Monday.
+[TXT] 他们在星期一打网球。
+[TXT] They play chess on Tuesday.
+[TXT] 他们在星期二下棋。
+[TXT] 扩展句：
+[TXT] They play puzzles on Wednesday.
+[TXT] 他们在星期三玩拼图。
+[TXT] They play the piano on Thursday.
+[TXT] 他们在星期四弹钢琴。
+[TXT] They play the violin on Friday.
+[TXT] 他们在星期五拉小提琴。
+[TXT] 054
+[TXT] The boys have a...  /ðəbɔɪzævə/  男孩们有一...
+[TXT] 练习句：
+[TXT] The boys have a fast car.
+[TXT] 男孩们有一辆快车。
+[TXT] The boys have a black cat.
+[TXT] 男孩们有一只黑猫。
+[TXT] The boys have a blue boat.
+[TXT] 男孩们有一条蓝船。
+[TXT] 扩展句：
+[TXT] The boys have a heavy box.
+[TXT] 男孩们有一个重箱子。
+[TXT] The boys have a little house.
+[TXT] 男孩们有一间小房子。
+[TXT] The boys have a small dog.
+[TXT] 男孩们有一只小狗。
+[TXT] 055
+[TXT] The girls want ...  /ðəɡə:rlzwa:nt/  女孩们想要...
+[TXT] 练习句：
+[TXT] The girls want balloons.
+[TXT] 女孩们想要气球。
+[TXT] The girls want pink dolls.
+[TXT] 女孩们想要粉色娃娃。
+[TXT] The girls want big ice-creams.
+[TXT] 女孩们想要大冰淇淋。
+[TXT] 扩展句：
+[TXT] The girls want pretty flowers.
+[TXT] 女孩们想要漂亮的花。
+[TXT] The girls want long holidays.
+[TXT] 女孩们想要长假。
+[TXT] The girls want new blouses.
+[TXT] 女孩们想要新衬衫。
+[TXT] 056
+[TXT] He always likes to...  /hi:ˈɔ:lweɪzlaɪkstə/  他总是喜欢...
+[TXT] 练习句：
+[TXT] He always likes to watch birds.
+[TXT] 他总是喜欢观察小鸟。
+[TXT] He always likes to ride bikes.
+[TXT] 他总是喜欢骑自行车。
+[TXT] He always likes to run fast.
+[TXT] 他总是喜欢跑得快。
+[TXT] 扩展句：
+[TXT] He always likes to ask questions.
+[TXT] 他总是喜欢提问。
+[TXT] He always likes to climb trees.
+[TXT] 他总是喜欢爬树。
+[TXT] He always likes to sing loudly.
+[TXT] 他总是喜欢大声唱歌。
+[TXT] 057
+[TXT] She usually goes to...  /ʃi:ˈju:ʒu:əliɡoʊztə/  她通常去...
+[TXT] 练习句：
+[TXT] She usually goes to school on foot.
+[TXT] 她通常走路去上学。
+[TXT] She usually goes to the lake by boat.
+[TXT] 她通常乘船去湖边。
+[TXT] She usually goes to the pool by bike.
+[TXT] 她通常骑自行车去游泳池。
+[TXT] 扩展句：
+[TXT] She usually goes to town by taxi.
+[TXT] 她通常乘出租车去镇上。
+[TXT] She usually goes to the farm by truck.
+[TXT] 她通常坐卡车去农场。
+[TXT] She usually goes to the city by train.
+[TXT] 她通常坐火车去城市。
+[TXT] 058 词汇发音训练
+[TXT] 练习词：
+[TXT] age /eɪdʒ/ 年龄
+[TXT] snake /sneɪk/ 蛇
+[TXT] grape /ɡreɪp/ 葡萄
+[TXT] answer /ˈænsər/ 答案
+[TXT] plan /plæn/ 计划
+[TXT] hand /hænd/ 手
+[TXT] 扩展词：
+[TXT] plate /pleɪt/ 盘子
+[TXT] vase /veɪz/ 花瓶
+[TXT] animal /ˈænɪməl/ 动物
+[TXT] pan /pæn/ 平底锅
+[TXT] 059
+[TXT] Do you have a...?  /du:ju:hævə/  你有……吗？
+[TXT] 练习句：
+[TXT] Do you have a lamp?
+[TXT] 你有台灯吗？
+[TXT] Yes, I do.
+[TXT] 是的，我有。
+[TXT] Do you have a ruler?
+[TXT] 你有尺子吗？
+[TXT] No, I don’t.
+[TXT] 不，我没有。
+[TXT] Do you have a pencil case?
+[TXT] 你有铅笔盒吗？
+[TXT] No, I don’t.
+[TXT] 不，我没有。
+[TXT] 扩展句：
+[TXT] Do you have a study?
+[TXT] 你有书房吗？
+[TXT] Yes, I do.
+[TXT] 是的，我有。
+[TXT] Do you have a computer?
+[TXT] 你有电脑吗？
+[TXT] Yes, I do.
+[TXT] 是的，我有。
+[TXT] Do you have a suitcase?
+[TXT] 你有行李箱吗？
+[TXT] No, I don’t.
+[TXT] 不，我没有。
+[TXT] 060
+[TXT] Do the teachers walk to...?  /du:ðəˈti:ʧərzwɔ:ktu:/  老师们步行去……吗？
+[TXT] 练习句：
+[TXT] Do the teachers walk to the cafe?
+[TXT] 老师们步行去咖啡馆吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们是。
+[TXT] Do the teachers walk to the museum?
+[TXT] 老师们步行去博物馆吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们是。
+[TXT] Do the teachers walk to the concert?
+[TXT] 老师们步行去音乐会吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Do the teachers walk to the bank?
+[TXT] 老师们步行去银行吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不是。
+[TXT] Do the teachers walk to the sports field?
+[TXT] 老师们步行去运动场吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不是。
+[TXT] Do the teachers walk to the city center?
+[TXT] 老师们步行去市中心吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们是。
+[TXT] 061
+[TXT] Do the boys like to read...?  /du:ðəbɔɪzlaɪktu:ri:d/  男孩们喜欢读……吗？
+[TXT] 练习句：
+[TXT] Do the boys like to read stories?
+[TXT] 男孩们喜欢读故事书吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们喜欢。
+[TXT] Do the boys like to read comics?
+[TXT] 男孩们喜欢看漫画书吗？
+[TXT] Yes they do.
+[TXT] 是的，他们喜欢。
+[TXT] Do the boys like to read newspaper?
+[TXT] 男孩们喜欢看报纸吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不喜欢。
+[TXT] 扩展句：
+[TXT] Do the boys like to read jokes?
+[TXT] 男孩们喜欢读笑话吗？
+[TXT] Yes, they do.
+[TXT] 是的，他们喜欢。
+[TXT] Do the boys like to read magazines?
+[TXT] 男孩们喜欢看杂志吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不喜欢。
+[TXT] Do the boys like to read science books?
+[TXT] 男孩们喜欢读科学书籍吗？
+[TXT] No, they don’t.
+[TXT] 不，他们不喜欢。
+[TXT] 062
+[TXT] Does he always enjoy...?  /dʌzi:ˈɔ:lweɪzɪnˈʤɔɪ/  他总是享受……吗？
+[TXT] 练习句：
+[TXT] Does he always enjoy the weekend?
+[TXT] 他总是享受周末吗？
+[TXT] Yes, he does.
+[TXT] 是的，他是。
+[TXT] Does he always enjoy fishing?
+[TXT] 他总是享受钓鱼吗？
+[TXT] Yes, he does.
+[TXT] 是的，他是。
+[TXT] Does he always enjoy listening to music?
+[TXT] 他总是享受听音乐吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不是。
+[TXT] 扩展句：
+[TXT] Does he always enjoy a sunny day?
+[TXT] 他总是享受晴天吗？
+[TXT] Yes, he does.
+[TXT] 是的，他是。
+[TXT] Does he always enjoy jogging?
+[TXT] 他总是享受慢跑吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不是。
+[TXT] Does he always enjoy watching cartoons?
+[TXT] 他总是享受看卡通片吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不是。
+[TXT] 063
+[TXT] Does she often visit her...?  /dʌzʃi:ˈɔ:fənˈvɪzɪtər/  她经常拜访她的……吗？
+[TXT] 练习句：
+[TXT] Does she often visit her niece?
+[TXT] 她经常看望她的侄女吗？
+[TXT] Yes, she does.
+[TXT] 是的，她是。
+[TXT] Does she often visit her best friend?
+[TXT] 她经常拜访她最好的朋友吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不是。
+[TXT] Does she often visit her old school?
+[TXT] 她经常回访她的母校吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不是。
+[TXT] 扩展句：
+[TXT] Does she often visit her nephew?
+[TXT] 她经常看望她的侄子吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不是。
+[TXT] Does she often visit her grandmother?
+[TXT] 她经常看望她的祖母吗？
+[TXT] Yes, she does.
+[TXT] 是的，她是。
+[TXT] Does she often visit her art club?
+[TXT] 她经常去她的艺术俱乐部吗？
+[TXT] Yes, she does.
+[TXT] 是的，她是。
+[TXT] 064
+[TXT] Does it bark at...?  /dʌzɪtba:rkæt/  它会对着……叫吗？
+[TXT] 练习句：
+[TXT] Does it bark at the tree?
+[TXT] 它对着树叫吗？
+[TXT] No, it doesn’t.
+[TXT] 不，它不会。
+[TXT] Does it bark at the big truck?
+[TXT] 它对着大卡车叫吗？
+[TXT] Yes, it does.
+[TXT] 是的，它会。
+[TXT] Does it bark at the mail man?
+[TXT] 它对着邮递员叫吗？
+[TXT] Yes, it does.
+[TXT] 是的，它会。
+[TXT] 扩展句：
+[TXT] Does it bark at the car?
+[TXT] 它对着汽车叫吗？
+[TXT] No, it doesn’t.
+[TXT] 不，它不会。
+[TXT] Does it bark at the mouses?
+[TXT] 它对着老鼠叫吗？
+[TXT] No, it doesn’t.
+[TXT] 不，它不会。
+[TXT] Does it bark at the neighbor's cat?
+[TXT] 它对着邻居的猫叫吗？
+[TXT] Yes, it does.
+[TXT] 是的，它会。
+[TXT] 065
+[TXT] Does your father watch...?  /dʌzjɔ:rˈfa:ðərwa:ʧ/  你的父亲看……吗？
+[TXT] 练习句：
+[TXT] Does your father watch the news?
+[TXT] 你的父亲看新闻吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] Does your father watch old movies?
+[TXT] 你的父亲看老电影吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] Does your father watch the sunrise?
+[TXT] 你的父亲看日出吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不看。
+[TXT] 扩展句：
+[TXT] Does your father watch TV shows?
+[TXT] 你的父亲看电视节目吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不看。
+[TXT] Does your father watch football games?
+[TXT] 你的父亲看足球比赛吗？
+[TXT] No, he doesn’t.
+[TXT] 不，他不看。
+[TXT] Does your father watch the sunset?
+[TXT] 你的父亲看日落吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] 066
+[TXT] Does his sister sit on the...?  /dʌzɪzˈsɪstərsɪta:nðə/  他的妹妹坐在……上吗？
+[TXT] 练习句：
+[TXT] Does his sister sit on the grass?
+[TXT] 他的妹妹坐在草地上吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不坐。
+[TXT] Does his sister sit on the rock?
+[TXT] 他的妹妹坐在岩石上吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不坐。
+[TXT] Does his sister sit on the seesaw?
+[TXT] 他的妹妹坐在跷跷板上吗？
+[TXT] Yes, she does.
+[TXT] 是的，她坐。
+[TXT] 扩展句：
+[TXT] Does his sister sit on the step?
+[TXT] 他的妹妹坐在台阶上吗？
+[TXT] No, she doesn’t.
+[TXT] 不，她不坐。
+[TXT] Does his sister sit on the bench?
+[TXT] 他的妹妹坐在长椅上吗？
+[TXT] Yes, she does.
+[TXT] 是的，她坐。
+[TXT] Does his sister sit on the ground?
+[TXT] 他的妹妹坐在地上吗？
+[TXT] Yes, she does.
+[TXT] 是的，她坐。
+[TXT] 067 词汇发音训练
+[TXT] 练习词：
+[TXT] ten  /ten/  十
+[TXT] enter  /ˈentər/  进入
+[TXT] send  /send/  发送
+[TXT] ill  /ɪl/  生病的
+[TXT] pill  /pɪl/  药丸
+[TXT] bill  /bɪl/  账单
+[TXT] 扩展词：
+[TXT] end  /end/  结束
+[TXT] French  /frentʃ/  法国人；法国的
+[TXT] skill  /skɪl/  技能
+[TXT] fill  /fɪl/  填满
+[TXT] 068
+[TXT] What do you usually have for ...?  /wə  du:  ju: ˈju:  ʒuə  li  hæv  fɔ:r/ 你通常...吃什么？
+[TXT] 练习词：
+[TXT] What do you usually have for breakfast?
+[TXT] 你早餐通常吃什么？
+[TXT] I usually have yogurt.
+[TXT] 我通常吃酸奶。
+[TXT] What do you usually have for breakfast?
+[TXT] 你早餐通常吃什么？
+[TXT] I usually have toast.
+[TXT] 我通常吃吐司。
+[TXT] What do you usually have for breakfast?
+[TXT] 你早餐通常吃什么？
+[TXT] I usually have cookies.
+[TXT] 我通常吃饼干。
+[TXT] 扩展词：
+[TXT] What do you usually have for breakfast?
+[TXT] 你早餐通常吃什么？
+[TXT] I usually have bagel.
+[TXT] 我通常吃面包。
+[TXT] What do you usually have for breakfast?
+[TXT] 你早餐通常吃什么？
+[TXT] I usually have pancakes.
+[TXT] 我通常吃煎饼。
+[TXT] What do you usually have for breakfast?
+[TXT] 你早餐通常吃什么？
+[TXT] I usually have sandwiches.
+[TXT] 我通常吃三明治。
+[TXT] 069
+[TXT] What do you often eat for...?  /wə  du:  ju: ˈɔfə  ni:t  fɔ:r/ 你经常...吃什么？
+[TXT] 练习句：
+[TXT] What do you often eat for dinner?
+[TXT] 你晚餐经常吃什么？
+[TXT] I often eat pizzas or cakes.
+[TXT] 我经常吃披萨或者蛋糕。
+[TXT] What do you often eat for dinner?
+[TXT] 你晚餐经常吃什么？
+[TXT] I often eat beef or chicken.
+[TXT] 我经常吃牛肉或者鸡肉。
+[TXT] What do you often eat for dinner?
+[TXT] 你晚餐经常吃什么？
+[TXT] I often eat fish or steak.
+[TXT] 我经常吃鱼或者牛排。
+[TXT] 扩展句：
+[TXT] What do you often eat for dinner?
+[TXT] 你晚餐经常吃什么？
+[TXT] I often eat noodles or rice.
+[TXT] 我经常吃面条或者米饭。
+[TXT] What do you often eat for dinner?
+[TXT] 你晚餐经常吃什么？
+[TXT] I often eat pork or mutton.
+[TXT] 我经常吃猪肉或者羊肉。
+[TXT] What do you often eat for dinner?
+[TXT] 你晚餐经常吃什么？
+[TXT] I often eat salad or corn.
+[TXT] 我经常吃沙拉或者玉米。
+[TXT] 070
+[TXT] Where do we play after ...?  /wer  du:  wi:  pleɪ ˈa:f  tər/ 我们在...后在哪里玩？
+[TXT] 练习句：
+[TXT] Where do we play after school?
+[TXT] 我们放学后在哪里玩？
+[TXT] We play at the juice shop.
+[TXT] 我们在果汁店玩。
+[TXT] Where do we play after school?
+[TXT] 我们放学后在哪里玩？
+[TXT] We play in the backyard.
+[TXT] 我们在后院里玩。
+[TXT] Where do we play after school?
+[TXT] 我们放学后在哪里玩？
+[TXT] We play near the post office.
+[TXT] 我们在邮局附近玩。
+[TXT] 扩展句：
+[TXT] Where do we play after school?
+[TXT] 我们放学后在哪里玩？
+[TXT] We play at the science museum.
+[TXT] 我们在科技馆玩。
+[TXT] Where do we play after school?
+[TXT] 我们放学后在哪里玩？
+[TXT] We play in the treehouse.
+[TXT] 我们在树屋里玩。
+[TXT] Where do we play after school?
+[TXT] 我们放学后在哪里玩？
+[TXT] We play near the bridge.
+[TXT] 我们在桥附近玩。
+[TXT] 071
+[TXT] When do they go to ...?  /wen  du:  ðeɪ  ɡoʊ  tu:/  他们什么时候...？
+[TXT] 练习句：
+[TXT] When do they go to bed?
+[TXT] 他们什么时候睡觉？
+[TXT] They go to bed at nine p.m..
+[TXT] 他们晚上九点睡觉。
+[TXT] When do they go to the farm?
+[TXT] 他们什么时候去农场？
+[TXT] They go to the farm at six a.m..
+[TXT] 他们早上六点去农场。
+[TXT] When do they go to the hair salon?
+[TXT] 他们什么时候去理发店？
+[TXT] They go to the hair salon at eight p.m..
+[TXT] 他们晚上八点去理发店。
+[TXT] 扩展句：
+[TXT] When do they go to the riverbank?
+[TXT] 他们什么时候去河边？
+[TXT] They go to the riverbank at six p.m..
+[TXT] 他们晚上六点去河边。
+[TXT] When do they go to the train station?
+[TXT] 他们什么时候去火车站？
+[TXT] They go to the train station at seven a.m..
+[TXT] 他们早上七点去火车站。
+[TXT] When do they go to the grocery store?
+[TXT] 他们什么时候去杂货店？
+[TXT] They go to the grocery store at eight a.m..
+[TXT] 他们早上八点去杂货店。
+[TXT] 072
+[TXT] What weather does he like best?  /wə ˈwe  ðər  dʌ  zi:  laɪk  best/ 他最喜欢什么天气？
+[TXT] 练习句：
+[TXT] What weather does he like best?
+[TXT] 他最喜欢什么天气？
+[TXT] He likes sunny days best.
+[TXT] 他最喜欢晴天。
+[TXT] What weather does he like best?
+[TXT] 他最喜欢什么天气？
+[TXT] He likes rainy days best.
+[TXT] 他最喜欢雨天。
+[TXT] What weather does he like best?
+[TXT] 他最喜欢什么天气？
+[TXT] He likes windy days best.
+[TXT] 他最喜欢刮风天。
+[TXT] 扩展句：
+[TXT] What weather does he like best?
+[TXT] 他最喜欢什么天气？
+[TXT] He likes snowy days best.
+[TXT] 他最喜欢下雪天。
+[TXT] What weather does he like best?
+[TXT] 他最喜欢什么天气？
+[TXT] He likes cloudy days best.
+[TXT] 他最喜欢多云天气。
+[TXT] What weather does he like best?
+[TXT] 他最喜欢什么天气？
+[TXT] He likes foggy days best.
+[TXT] 他最喜欢有雾的天气。
+[TXT] 073
+[TXT] I don’t want to get ...  /aɪ  doʊnt  wa:n  tu:  ɡet/ 我不想...
+[TXT] 练习句：
+[TXT] I don't want to get sick.
+[TXT] 我不想生病。
+[TXT] I don't want to get hurt.
+[TXT] 我不想受伤。
+[TXT] I don't want to get wet in the rain.
+[TXT] 我不想被雨淋湿。
+[TXT] 扩展句：
+[TXT] I don't want to get lost.
+[TXT] 我不想迷路。
+[TXT] I don't want to get dirty.
+[TXT] 我不想把身上弄脏。
+[TXT] I don't want to get late for school.
+[TXT] 我不想上学迟到。
+[TXT] 074
+[TXT] We don’t speak...  /wi:  doʊnt  spi:k/ 我们不说...
+[TXT] 练习句：
+[TXT] We don’t speak English.
+[TXT] 我们不说英语。
+[TXT] We don’t speak German.
+[TXT] 我们不说德语。
+[TXT] We don’t speak Korean.
+[TXT] 我们不说韩语。
+[TXT] 扩展句：
+[TXT] We don’t speak Italian.
+[TXT] 我们不说意大利语。
+[TXT] We don’t speak Spanish.
+[TXT] 我们不说西班牙语。
+[TXT] We don’t speak Russian.
+[TXT] 我们不说俄语。
+[TXT] 075
+[TXT] It doesn’t have any...  /ɪ  ˈdʌ  zn  tæ  vˈe  ni/ 它没有任何...
+[TXT] 练习句：
+[TXT] It doesn't have any water.
+[TXT] 它没有任何水。
+[TXT] It doesn't have any sugar.
+[TXT] 它没有任何糖。
+[TXT] It doesn't have any salt.
+[TXT] 它没有任何盐。
+[TXT] 扩展句：
+[TXT] It doesn't have any butter.
+[TXT] 它没有任何黄油。
+[TXT] It doesn't have any cheese.
+[TXT] 它没有任何奶酪。
+[TXT] It doesn't have any chocolate.
+[TXT] 它没有任何巧克力。
+[TXT] 076
+[TXT] He doesn’t get much...  /hi: ˈdʌ  znt ɡet  mʌtʃ/ 他得不到很多...
+[TXT] 练习句：
+[TXT] He doesn’t get much help.
+[TXT] 他在学习上得不到太多帮助。
+[TXT] He doesn’t get much homework.
+[TXT] 他没有很多家庭作业。
+[TXT] He doesn’t get much pocket money.
+[TXT] 他拿到的零花钱不多。
+[TXT] 扩展句：
+[TXT] He doesn’t get much exercise.
+[TXT] 他运动量不多。
+[TXT] He doesn’t get much practice.
+[TXT] 他的练习量不多。
+[TXT] He doesn’t get much fresh air.
+[TXT] 他呼吸不到太多新鲜空气。
+[TXT] 077
+[TXT] The cat doesn't sleep...  /ðə  kæt ˈdʌ  znt sli:p/  这只猫不睡在...
+[TXT] 练习句：
+[TXT] The cat doesn't sleep in a box.
+[TXT] 这只猫不在盒子里睡觉。
+[TXT] The cat doesn't sleep in the basket.
+[TXT] 这只猫不在篮子里睡觉。
+[TXT] The cat doesn't sleep on the mat.
+[TXT] 这只猫不在垫子上睡觉。
+[TXT] 扩展句：
+[TXT] The cat doesn't sleep in the house.
+[TXT] 这只猫不在这个房子里睡觉。
+[TXT] The cat doesn't sleep on the blanket.
+[TXT] 这只猫不在红毯子上睡觉。
+[TXT] The cat doesn't sleep on the pillow.
+[TXT] 这只猫不在枕头上睡觉。
+[TXT] 078
+[TXT] I will be a...  /aɪ  wɪl  bi:  ə/  我将会成为一名...
+[TXT] I’ll be a...  /aɪl bi: ə/  我将会成为一名...
+[TXT] 练习句：
+[TXT] I will be a tailor.
+[TXT] 我将会成为一名裁缝。
+[TXT] I’ll be a zookeeper.
+[TXT] 我将会成为一名动物园管理员。
+[TXT] I’ll be a tour guide.
+[TXT] 我将会成为一名导游。
+[TXT] 扩展句：
+[TXT] I will be a florist.
+[TXT] 我将会成为一名花匠。
+[TXT] I will be a reporter.
+[TXT] 我将会成为一名记者。
+[TXT] I'll be a film director.
+[TXT] 我将会成为一名电影导演。
+[TXT] 079
+[TXT] I'll be one of the... /aɪlbi:wʌnəvðə/ 我将成为...之一
+[TXT] 练习句：
+[TXT] I'll be one of the winners.
+[TXT] 我将成为获胜者之一。
+[TXT] I'll be one of the story writers.
+[TXT] 我将成为故事创作者之一。
+[TXT] I'll be one of the future leaders.
+[TXT] 我将成为未来的领导者之一。
+[TXT] 扩展句：
+[TXT] I will be one of the brave explorers.
+[TXT] 我将成为勇敢的探险家之一。
+[TXT] I will be one of the smart scientists.
+[TXT] 我将成为聪明的科学家之一。
+[TXT] I will be one of the helpful volunteers.
+[TXT] 我将成为乐于助人的志愿者之一。
+[TXT] 080
+[TXT] I’ll buy a...  /aɪlbaɪə/  我要买一个...
+[TXT] 练习句：
+[TXT] I’ll buy a yellow umbrella.
+[TXT] 我要买一把黄色的雨伞。
+[TXT] I'll buy a shiny bell.
+[TXT] 我要买一个闪亮的铃铛。
+[TXT] I'll buy a ball pen.
+[TXT] 我要买一支圆珠笔。
+[TXT] 扩展句：
+[TXT] I'll buy a beautiful flower.
+[TXT] 我要买一枝漂亮的花。
+[TXT] I’ll buy a comic book.
+[TXT] 我要买一本漫画书。
+[TXT] I’ll buy a new toothbrush.
+[TXT] 我要买一把新牙刷。
+[TXT] 081
+[TXT] She'll open the...  /ʃi:loʊpənðə/  她会打开...
+[TXT] 练习句：
+[TXT] She'll open the window.
+[TXT] 她会打开窗户。
+[TXT] She'll open the curtains.
+[TXT] 她会拉开窗帘。
+[TXT] She'll open the paper bag.
+[TXT] 她会打开那个纸袋。
+[TXT] 扩展句：
+[TXT] She'll open the lunchbox.
+[TXT] 她会打开饭盒。
+[TXT] She'll open the storybook.
+[TXT] 她会翻开故事书。
+[TXT] She'll open the birthday present.
+[TXT] 她会打开生日礼物。
+[TXT] 082
+[TXT] He'll find a way to...  /hi:lfaɪndəweɪtə/  他会找到...的办法
+[TXT] 练习句：
+[TXT] He'll find a way to fix the toy.
+[TXT] 他会找到办法修好这个玩具。
+[TXT] He'll find a way to win the game.
+[TXT] 他会找到办法赢得比赛。
+[TXT] He'll find a way to help his friend.
+[TXT] 他会找到办法帮助他的朋友。
+[TXT] 扩展句：
+[TXT] He'll find a way to build a treehouse.
+[TXT] 他会找到办法建一个树屋。
+[TXT] He'll find a way to save his money.
+[TXT] 他会找到办法存钱。
+[TXT] He'll find a way to cross the river.
+[TXT] 他会找到办法过河。
+[TXT] 083
+[TXT] They'll play with a...  /ðeɪlpleɪwɪθə/  他们将会和一个...玩耍
+[TXT] 练习句：
+[TXT] They'll play with a blue boat.
+[TXT] 他们会玩一艘蓝色的小船。
+[TXT] They'll play with a cool robot.
+[TXT] 他们会玩一个很酷的机器人。
+[TXT] They'll play with a friendly dog.
+[TXT] 他们会和一只友好的狗玩。
+[TXT] 扩展句：
+[TXT] They'll play with a toy train.
+[TXT] 他们会玩一辆玩具火车。
+[TXT] They'll play with a funny puppet.
+[TXT] 他们会玩一个有趣的手偶。
+[TXT] They'll play with a round frisbee.
+[TXT] 他们会玩一个圆圆的飞盘。
+[TXT] 084
+[TXT] It'll catch the...  /ˈɪtlkætʃðə/  它将会捉住...
+[TXT] 练习句：
+[TXT] It'll catch the butterfly in a second.
+[TXT] 它眨眼之间就会捉住那只蝴蝶。
+[TXT] It'll catch the mouse in a minute.
+[TXT] 它马上就会捉住那只老鼠。
+[TXT] It'll catch the spider in a moment.
+[TXT] 它片刻之后就会捉住那只蜘蛛。
+[TXT] 扩展句：
+[TXT] It'll catch the lizard in a second.
+[TXT] 它眨眼之间就会捉住那只蜥蜴。
+[TXT] It'll catch the beetle in a minute.
+[TXT] 它马上就会会捉住那只甲虫。
+[TXT] It'll catch the firefly in a moment.
+[TXT] 它片刻之后就会捉住那只萤火虫。
+[TXT] 085
+[TXT] Will you learn...?  /wɪlju:lə:rn/ 你会学习...吗？
+[TXT] 练习句：
+[TXT] Will you learn this song tomorrow?
+[TXT] 明天你会学习这首歌吗？
+[TXT] Will you learn English next year?
+[TXT] 明年你会学习英语吗？
+[TXT] Will you learn the new words next week?
+[TXT] 下周你会学习这些新单词吗？
+[TXT] 扩展句：
+[TXT] Will you learn German next term?
+[TXT] 下学期你会学习德语吗？
+[TXT] Will you learn computer skills next Monday?
+[TXT] 下周一你会学习电脑技能吗？
+[TXT] Will you learn the rules tomorrow morning ?
+[TXT] 明天早上你会学习这些规则吗？
+[TXT] 086
+[TXT] Will he move to...?  /wɪli:mu:vtə/  他会搬到...吗？
+[TXT] 练习句：
+[TXT] Will he move to the south soon?
+[TXT] 他很快就会搬到南方去吗？
+[TXT] Will he move to another town in a week?
+[TXT] 他一周后会搬到另一个小镇去吗？
+[TXT] Will he move to the beach in a year?
+[TXT] 他一年后会搬到海边去吗？
+[TXT] 扩展句：
+[TXT] Will he move to the north right away?
+[TXT] 他会立刻搬到北方去吗？
+[TXT] Will he move to a busy street in two days?
+[TXT] 他两天后会搬到一条热闹的街道吗？
+[TXT] Will he move to the countryside in a month?
+[TXT] 他一个月后会搬到乡下去吗？
+[TXT] 087
+[TXT] Will his sister share the...with him?  /wɪlɪzˈsɪstərʃerði: ... wɪðɪm/ 他的姐姐会和他
+[TXT] 练习句：
+[TXT] Will his sister share the apple pie with him?
+[TXT] 他妹妹会和他分享这个苹果派吗？
+[TXT] Will his sister share the umbrella with him?
+[TXT] 他妹妹会和他分享这把雨伞吗？
+[TXT] Will his sister share the ice pop with him?
+[TXT] 他妹妹会和他分享这根冰棒吗？
+[TXT] 扩展句：
+[TXT] Will his sister share the old toy with him?
+[TXT] 他妹妹会和他分享这个旧玩具吗？
+[TXT] Will his sister share the egg sandwich with him?
+[TXT] 他妹妹会和他分享这个鸡蛋三明治吗？
+[TXT] Will his sister share the interesting book with him?
+[TXT] 他妹妹会和他分享这本有趣的书吗？
+[TXT] 088
+[TXT] Will her son put...?  /wɪlərsʌnpʊt/ 她的儿子会把...放...吗？
+[TXT] 练习句：
+[TXT] Will her son put the milk in the fridge?
+[TXT] 她儿子会把牛奶放进冰箱吗？
+[TXT] Will her son put the picture on the wall?
+[TXT] 她儿子会把画挂在墙上吗？
+[TXT] Will her son put the ball under the couch?
+[TXT] 她儿子会把球放在沙发下面吗？
+[TXT] 扩展句：
+[TXT] Will her son put the gloves on the bed?
+[TXT] 她儿子会把手套放在床上吗？
+[TXT] Will her son put the map in the drawer?
+[TXT] 她儿子会把地图放进抽屉里吗？
+[TXT] Will her son put the blanket over the chair?
+[TXT] 她儿子会把毯子盖在椅子上吗？
+[TXT] 089
+[TXT] What will he ... /wəwɪli:/ 他将...什么？
+[TXT] 练习句：
+[TXT] What will he order at the coffee shop?
+[TXT] 他会在咖啡店点什么？
+[TXT] He’ll order a cup of coffee.
+[TXT] 他会点一杯咖啡
+[TXT] What will he order at the bakery?
+[TXT] 他会在面包店点什么？
+[TXT] He’ll order a cupcake.
+[TXT] 他会点一个纸杯蛋糕。
+[TXT] What will he order at the restaurant?
+[TXT] 他会在餐馆点什么？
+[TXT] He’ll order a piece of steak.
+[TXT] 他会点一块牛排。
+[TXT] 扩展句：
+[TXT] What will he order at the dessert shop?
+[TXT] 他会在甜品店点什么？
+[TXT] He’ll order a bar of chocolate.
+[TXT] 他会点一块巧克力。
+[TXT] What will he order at the snack bar?
+[TXT] 他会在小吃店点什么？
+[TXT] He’ll order a pack of fries.
+[TXT] 他会点一包薯条。
+[TXT] What will he order at the food court?
+[TXT] 他会在美食广场点什么？
+[TXT] He’ll order a plate of dumplings.
+[TXT] 他会点一盘饺子。
+[TXT] ‌
+[TXT] 090
+[TXT] What'll you ...‌ /wətlju:/ 你将...什么？
+[TXT] 练习句：
+[TXT] ‌What'll you plant in the balcony garden?‌
+[TXT] 你会在阳台花园种什么植物？
+[TXT] I’ll plant some flowers.
+[TXT] 我会种些花。
+[TXT] What'll you plant in the flowerpot?
+[TXT] 你会在花盆里种什么？
+[TXT] I’ll plant some violets.
+[TXT] 我会种些紫罗兰。
+[TXT] What'll you plant in the little bucket?
+[TXT] 你会在小水桶里种什么？
+[TXT] I’ll plant some roses.
+[TXT] 我会种些玫瑰。
+[TXT] 扩展句：
+[TXT] What'll you plant in the schoolyard?
+[TXT] 你会在校园里种什么？
+[TXT] I’ll plant some bamboos.
+[TXT] 我会种些竹子。
+[TXT] What'll you plant in the science lab?
+[TXT] I’ll plant some beans.
+[TXT] 我会种些豆子。
+[TXT] What'll you plant in the space station?
+[TXT] 你会在太空站里种什么？
+[TXT] I’ll plant some vegetables.
+[TXT] 我会种些蔬菜。
+[TXT] 091
+[TXT] Where will it ...  /werwɪlɪt/  它将在哪里...？
+[TXT] 练习句：
+[TXT] ‌Where will it enter the building tomorrow?‌
+[TXT] 它明天会从哪里进入大楼？
+[TXT] It'll enter by the main gate.
+[TXT] 它会从大门进入。
+[TXT] Where will it enter the tunnel in a minute?
+[TXT] 一分钟后它会从哪里进入隧道？
+[TXT] It'll enter by the south end.
+[TXT] 它会从南边入口进入。
+[TXT] Where will it enter the cave this evening?
+[TXT] 今晚它会从哪里进入洞穴？
+[TXT] It’ll enter by this entrance.
+[TXT] 它会从这个入口进入。
+[TXT] 扩展句：
+[TXT] Where will it enter the forest tomorrow morning?
+[TXT] 明天早上它会从哪里进入森林？
+[TXT] It'll enter by the old path.
+[TXT] 它会从旧的小路进入。
+[TXT] Where will it enter the castle this weekend?
+[TXT] 这周末它会从哪里进入城堡？
+[TXT] It'll enter by the bridge.
+[TXT] 它会从这座桥进入。
+[TXT] Where will it enter the village tonight?
+[TXT] It'll enter by the back road.
+[TXT] 它会从后面的路进入。
+[TXT] 092
+[TXT] How much ... will her ... need?  /haʊmʌtʃwɪlərni:d/ 她的..需要多少...？
+[TXT] 练习句：
+[TXT] How much honey will her latte need?
+[TXT] 她的拿铁需要多少蜂蜜？
+[TXT] It’ ll need just a little.
+[TXT] 她只需要一点。
+[TXT] How much honey will her milkshake need?
+[TXT] 她的奶昔需要多少蜂蜜？
+[TXT] It’ll need just a drop.
+[TXT] 她只需要一滴。
+[TXT] How much honey will her smoothie need?
+[TXT] 她的冰沙需要多少蜂蜜？
+[TXT] It’ll need just a spoon.
+[TXT] 她只需要一勺。
+[TXT] 扩展句：
+[TXT] How much time will her father need?
+[TXT] 她的爸爸需要多少时间？
+[TXT] He'll need half an hour.
+[TXT] 他需要半小时。
+[TXT] How much time will her mother need?
+[TXT] 她的妈妈需要多少时间？
+[TXT] He'll need twenty minutes.
+[TXT] 她需要二十分钟。
+[TXT] How much time will her brother need?
+[TXT] 她的哥哥需要多少时间？
+[TXT] He'll need eight days.
+[TXT] 他需要八天。
+[TXT] 093
+[TXT] I won't have to wear a...  /aɪwoʊntævtəwerə/ 我就不用穿 ...
+[TXT] 练习句：
+[TXT] I won't have to wear a life jacket tomorrow.
+[TXT] 明天我就不用穿救生衣了。
+[TXT] I won't have to wear a bow tie next party.
+[TXT] 下次聚会我就不用戴领结了。
+[TXT] I won't have to wear a helmet this evening.
+[TXT] 今天晚上我就不用戴头盔了。
+[TXT] 扩展句：
+[TXT] I won't have to wear a costume next year.
+[TXT] 明年我就不用穿戏服了。
+[TXT] I won't have to wear a uniform next month.
+[TXT] 我下个月就不用穿校服了。
+[TXT] I won't have to wear a raincoat this afternoon.
+[TXT] 今天下午我就不用穿雨衣了。
+[TXT] 094
+[TXT] He won't have any...  /hi:woʊntæveni/  他不会有任何...
+[TXT] 练习句：
+[TXT] He won't have any duties this Sunday.
+[TXT] 他这周日不会有任何任务。
+[TXT] He won't have any vacation time this summer.
+[TXT] 今年夏天他将没有任何假期。
+[TXT] He won't have any mistakes in my homework tonight.
+[TXT] 今晚他的作业中不会有任何错误。
+[TXT] 扩展句：
+[TXT] He won't have any cheese on my pizza next time.
+[TXT] 他下次吃披萨不会加任何奶酪。
+[TXT] He won't have any patience soon.
+[TXT] 他很快就不会有任何耐心。
+[TXT] He won't have any stress this weekend.
+[TXT] 他这个周末不会有什么压力。
+[TXT] 095
+[TXT] You won't always hear...  /ju:woʊntɔ:lweɪzɪr/  你不会总是听到...
+[TXT] 练习句
+[TXT] You won't always hear the baby crying next door.
+[TXT] 你不会总是听到隔壁的宝宝在哭。
+[TXT] You won't always hear your neighbor playing the piano.
+[TXT] 你不会总是听到你的邻居在弹钢琴。
+[TXT] You won't always hear the kettle boiling in the morning.
+[TXT] 你不会总是在早上听到水壶烧开的声音。
+[TXT] 扩展句：
+[TXT] You won't always hear the elevator moving in the building.
+[TXT] 你不会总是听到大楼里的电梯在运行。
+[TXT] You won't always hear the keys typing in the computer lab.
+[TXT] 你不会总是听到电脑室里键盘的敲击声。
+[TXT] You won't always hear the rope skipping on the playground.
+[TXT] 你不会总是听到操场上跳绳的声音。
+[TXT] 096
+[TXT] They won't actually worry about the...  /ðeɪwoʊntæʧu:əliwə:riəbaʊðə/ 他们其实不会担心...
+[TXT] 练习句：
+[TXT] They won't actually worry about the price.
+[TXT] 他们其实不会担心价格。
+[TXT] They won't actually worry about the speed.
+[TXT] 他们其实不会担心速度。
+[TXT] They won't actually worry about the changes.
+[TXT] 他们其实不会担心变化。
+[TXT] 扩展句：
+[TXT] They won't actually worry about the future.
+[TXT] 他们其实不会担心未来。
+[TXT] They won't actually worry about the distance.
+[TXT] 他们其实不会担心距离。
+[TXT] They won't actually worry about the mistakes.
+[TXT] 他们其实不会担心有错误。
+[TXT] 097
+[TXT] One of them won't join the...  /wʌnəvðəmwoʊnʤɔɪnðə/  他们中有一个不会参加...
+[TXT] 练习句：
+[TXT] One of them won’t join the picnic.
+[TXT] 他们中有一个人不会参加这次野餐。
+[TXT] One of them won’t join the camp.
+[TXT] 他们中有一个人不会参加这次夏令营。
+[TXT] One of them won’t join the practice.
+[TXT] 他们中有一个人不会参加这次练习。
+[TXT] 扩展句：
+[TXT] One of them won’t join the science project.
+[TXT] 他们中有一个人不会参加这个科学项目。
+[TXT] One of them won’t join the contest.
+[TXT] 他们中有一个人不会参加这次比赛。
+[TXT] One of them won’t join the celebration.
+[TXT] 他们中有一个人不会参加这次庆祝活动。
+[TXT] 098
+[TXT] Won't you clean your... after...?  /woʊntju:kli:njɔ:r ... æftər/  你难道不在...之后清理你的...吗？
+[TXT] 练习句：
+[TXT] Won't you clean your teeth after breakfast?
+[TXT] 你吃完早饭不刷牙吗？
+[TXT] Won't you clean your raincoat after the rain?
+[TXT] 雨后你不清理雨衣吗？
+[TXT] Won't you clean your art apron after art class?
+[TXT] 美术课后你不清洗围裙吗？
+[TXT] 扩展句：
+[TXT] Won't you clean your scissors after cutting?
+[TXT] 剪完东西你不清理剪刀吗？
+[TXT] Won't you clean your nails after gardening?
+[TXT] 你种完花不清理指甲吗？
+[TXT] Won't you clean your markers after drawing?
+[TXT] 画完画你不清理马克笔吗？
+[TXT] 099
+[TXT] Won't anyone have to turn off...?  /woʊnteniwʌnævtətə:rnɔ:f/  没有人需要关掉...吗？
+[TXT] 练习句：
+[TXT] Won't anyone have to turn off the fan in the gym?
+[TXT] 没有人需要关掉体育馆的风扇吗？
+[TXT] Won't anyone have to turn off the oven in the kitchen?
+[TXT] 没有人需要关掉厨房的烤箱吗？
+[TXT] Won't anyone have to turn off the video in the meeting room?
+[TXT] 没有人需要关掉会议室的视频吗？
+[TXT] 扩展句：
+[TXT] Won't anyone have to turn off the heater in the bedroom?
+[TXT] 没有人需要关掉卧室的暖气吗？
+[TXT] Won't anyone have to turn off the blender in the cafe?
+[TXT] 没有人需要关掉咖啡店的搅拌机吗？
+[TXT] Won't anyone have to turn off the machine in the factory?
+[TXT] 没有人需要关掉工厂的机器吗？
+[TXT] 100
+[TXT] Won't another... make you...?  /woʊntənʌðər ... meɪkju/  再一个...不会让你...吗？
+[TXT] 练习句：
+[TXT] Won't another hug make you feel better?
+[TXT] 再一个拥抱不会让你感觉好些吗？
+[TXT] Won't another prize make you proud?
+[TXT] 再得一个奖品不会让你自豪吗？
+[TXT] Won't another game make you excited?
+[TXT] 再玩一场游戏不会让你兴奋吗？
+[TXT] 扩展句：
+[TXT] Won't another puzzle make you think harder?
+[TXT] 再来一个谜题不会让你更努力思考吗？
+[TXT] Won't another sports day make you energetic?
+[TXT] 再举办一次运动会不会让你充满活力吗？
+[TXT] Won't another magic trick make you surprised?
+[TXT] 再看一个魔术不会让你惊讶吗？
+[TXT] 101
+[TXT] Won’t all of you ...? /woʊnɔ:ləvju:/ 难道你们不会全都...吗？
+[TXT] 练习句：
+[TXT] Won't all of you come to my party?
+[TXT] 难道你们不会全都来我的派对吗？
+[TXT] No, we won't.
+[TXT] 是的，我们不是都会来。
+[TXT] Won't all of you have a good time?
+[TXT] 难道你们不会全都玩得开心吗？
+[TXT] Yes, we will.
+[TXT] 不，我们全都会的。
+[TXT] Won't all of you help each other?
+[TXT] 难道你们不会全都互相帮助吗？
+[TXT] Yes, we will.
+[TXT] 不，我们全都会的。
+[TXT] 扩展句：
+[TXT] Won't all of you sing together?
+[TXT] 难道你们不会全都一起唱歌吗？
+[TXT] No, we won't.
+[TXT] 是的，我们不是都会一起唱。
+[TXT] Won't all of you clean your hands?
+[TXT] 难道你们不会全都把手洗干净吗？
+[TXT] Yes, we will.
+[TXT] 不，我们全都会的。
+[TXT] Won't all of you follow the rules?
+[TXT] 难道你们不会全都遵守规则吗？
+[TXT] Yes, we will.
+[TXT] 不，我们全都会的。
+[TXT] 102
+[TXT] Won’t either of them...?  /woʊni:ðərəvðem/  难道他们俩都不会...吗？
+[TXT] 练习句：
+[TXT] Won’t either of them say hello?
+[TXT] 难道他们俩都不会打招呼吗？
+[TXT] No, they won’t.
+[TXT] 是的，他们不会。
+[TXT] Won’t either of them play with us?
+[TXT] 难道他们俩都不会和我们玩吗？
+[TXT] Yes, one of them will.
+[TXT] 不，其中一个会。
+[TXT] Won’t either of them turn off the light?
+[TXT] 难道他们俩都不会关灯吗？
+[TXT] Yes, one of them will.
+[TXT] 不，其中一个会。
+[TXT] 扩展句：
+[TXT] Won’t either of them help their mother?
+[TXT] 难道他们俩都不会帮助他们的妈妈吗？
+[TXT] Yes, one of them will.
+[TXT] 不，其中一个会。
+[TXT] Won’t either of them finish the race?
+[TXT] 难道他们俩都不会完成比赛吗？
+[TXT] No, they won’t.
+[TXT] 是的，他们不会。
+[TXT] Won’t either of them eat their vegetables?
+[TXT] 难道他们俩都不会吃他们的蔬菜吗？
+[TXT] No, they won’t.
+[TXT] 是的，他们不会。
+[TXT] 103
+[TXT] Some of them will ...  /sʌməvðəmwɪl/  他们中的一些人会...
+[TXT] 练习句：
+[TXT] Some of them will read books.
+[TXT] 他们中的一些人会读书。
+[TXT] Some of them will sing a song.
+[TXT] 他们中的一些人会唱首歌。
+[TXT] Some of them will draw a picture.
+[TXT] 他们中的一些人会画一幅画。
+[TXT] 扩展句：
+[TXT] Some of them will fly kites.
+[TXT] 他们中的一些人会放风筝。
+[TXT] Some of them will visit the zoo.
+[TXT] 他们中的一些人会参观动物园。
+[TXT] Some of them will write stories.
+[TXT] 他们中的一些人会写故事。
+[TXT] 104
+[TXT] I will only...  /aɪwɪloʊnli/  我将只...
+[TXT] 练习句：
+[TXT] I will only drink water.
+[TXT] 我只喝水。
+[TXT] I will only buy one toy.
+[TXT] 我只买一个玩具。
+[TXT] I will only wear this hat.
+[TXT] 我只戴这顶帽子。
+[TXT] 扩展句：
+[TXT] I will only plant flowers.
+[TXT] 我只种花。
+[TXT] I will only say it once.
+[TXT] 我只说一次。
+[TXT] I will only listen to quiet music.
+[TXT] 我只听安静的音乐。
+[TXT] 105
+[TXT] I’ll have a ...  /aɪlævə/  我将...
+[TXT] 练习句：
+[TXT] I'll have a glass of milk.
+[TXT] 我会喝一杯牛奶。
+[TXT] I'll have a good time.
+[TXT] 我会玩得很开心。
+[TXT] I'll have a long holiday.
+[TXT] 我会有一个长假。
+[TXT] 扩展句：
+[TXT] I'll have a pet hamster.
+[TXT] 我会养一只仓鼠宠物。
+[TXT] I'll have a new pencil case.
+[TXT] 我会有一个新铅笔盒。
+[TXT] I'll have a birthday party.
+[TXT] 我会举办一个生日派对。
+[TXT] 106
+[TXT] I’ll have to...  /aɪlævtə/  将必须/我得...
+[TXT] 练习句：
+[TXT] I'll have to sleep early.
+[TXT] 我得早点睡了。
+[TXT] I'll have to visit my cousin.
+[TXT] 我得去看看我表弟/表妹。
+[TXT] I'll have to watch the video.
+[TXT] 我得看下那个视频。
+[TXT] 扩展句：
+[TXT] I'll have to feed the birds.
+[TXT] 我得去喂鸟了。
+[TXT] I'll have to take the medicine.
+[TXT] 我得吃药了。
+[TXT] I'll have to see the dentist.
+[TXT] 我得去看牙医了。
+[TXT] 107
+[TXT] This’ll be a ...  /ðɪslbi: ə/  这将是一个...
+[TXT] 练习句：
+[TXT] This'll be a fast race.
+[TXT] 这将是一场快速的比赛。
+[TXT] This'll be a short story.
+[TXT] 这将是个短篇故事。
+[TXT] This'll be a yummy lunch.
+[TXT] 这将是一顿美味的午餐。
+[TXT] 扩展句：
+[TXT] This'll be a long walk.
+[TXT] 这将是一段很长的步行。
+[TXT] This'll be a loud concert.
+[TXT] 这将是一场吵闹的音乐会。
+[TXT] This'll be a big surprise.
+[TXT] 这将是个大惊喜。
+[TXT] 108
+[TXT] That’ll be a ...  /ˈðætlbi:ə/  那将是一个...
+[TXT] 练习句：
+[TXT] That'll be a good idea.
+[TXT] 那会是个好主意。
+[TXT] That'll be a heavy box.
+[TXT] 那会是个很重的盒子。
+[TXT] That'll be a tall building.
+[TXT] 那会是一座很高的楼。
+[TXT] 扩展句：
+[TXT] That'll be a scary movie.
+[TXT] 那会是部恐怖电影。
+[TXT] That'll be a silly mistake.
+[TXT] 那会是个愚蠢的错误。
+[TXT] That'll be a happy ending.
+[TXT] 那会是个幸福的结局。
+[TXT] 109
+[TXT] Will either of her parents ...? /wɪli:ðərəvərperənts/ 她的父母中会有人...吗？
+[TXT] 练习句：
+[TXT] Will either of her parents drive us?
+[TXT] 她的父母中会有人开车送我们吗
+[TXT] Yes, they will.
+[TXT] 是的，他们会来。
+[TXT] Will either of her parents fix the bike?
+[TXT] 她的父母中会有人修自行车吗？
+[TXT] Yes, they will.
+[TXT] 是的，他们会修。
+[TXT] Will either of her parents buy the tickets?
+[TXT] 她的父母中会有人买票吗？
+[TXT] No, they won't.
+[TXT] 不，他们不会买。
+[TXT] 扩展句：
+[TXT] Will either of her parents pick her up?
+[TXT] 她的父母中会有人来接她吗？
+[TXT] No, they won't.
+[TXT] 不，他们不会来。
+[TXT] Will either of her parents answer the phone?
+[TXT] 她的父母中会有人接电话吗？
+[TXT] No, they won't.
+[TXT] 不，他们不会接。
+[TXT] Will either of her parents join the meeting?
+[TXT] 她的父母中会有人参加会议吗？
+[TXT] Yes, they will.
+[TXT] 是的，他们会参加。
+[TXT] 110
+[TXT] Will each one of the boys ... ? /wɪli:tʃwʌnəvðəbɔɪz/ 这些男孩中的每一个都会...吗？
+[TXT] 练习句：
+[TXT] Will each one of the boys make a wish?
+[TXT] 这些男孩中的每一个都会许一个愿吗？
+[TXT] No, they won't.
+[TXT] 不，他们不会。
+[TXT] Will each one of the boys finish his milk?
+[TXT] 这些男孩中的每一个都会喝完自己的牛奶吗？
+[TXT] No, they won't.
+[TXT] 不，他们不会。
+[TXT] Will each one of the boys stand in line?
+[TXT] 这些男孩中的每一个都会排队吗？
+[TXT] Yes, they will.
+[TXT] 是的，他们会。
+[TXT] 扩展句：
+[TXT] Will each one of the boys get a prize?
+[TXT] 这些男孩中的每一个都会得到奖品吗？
+[TXT] Yes, they will.
+[TXT] 是的，他们会。
+[TXT] Will each one of the boys read one page?
+[TXT] 这些男孩中的每一个都会读一页书吗？
+[TXT] Yes, they will.
+[TXT] 是的，他们会。
+[TXT] Will each one of the boys hold a balloon?
+[TXT] 这些男孩中的每一个都会拿一个气球吗？
+[TXT] No, they won't.
+[TXT] 不，他们不会。
+[TXT] 111
+[TXT] Will anybody stay at ...？ /wɪleniba:disteɪət/ 会有人待在...吗？
+[TXT] 练习句：
+[TXT] Will anybody stay at the hotel?
+[TXT] 会有人留在酒店吗？
+[TXT] Yes, someone will.
+[TXT] 是的，有人会。
+[TXT] Will anybody stay at the party?
+[TXT] 会有人留在派对上吗？
+[TXT] Yes, someone will.
+[TXT] 是的，有人会。
+[TXT] Will anybody stay at the bus stop?
+[TXT] 会有人等在公交车站吗？
+[TXT] No, no one will.
+[TXT] 不，没人会。
+[TXT] 扩展句：
+[TXT] Will anybody stay at the museum?
+[TXT] 会有人留在博物馆吗？
+[TXT] No, no one will.
+[TXT] 不，没人会。
+[TXT] Will anybody stay at the playground?
+[TXT] 会有人留在游乐场吗？
+[TXT] No, no one will.
+[TXT] 不，没人会。
+[TXT] Will anybody stay at the restaurant?
+[TXT] 会有人留在餐厅吗？
+[TXT] Yes, someone will.
+[TXT] 是的，有人会。
+[TXT] 112
+[TXT] Will most of us ...? /wɪlmoʊstəvəs/ 我们中的大多数人会...吗？
+[TXT] 练习句：
+[TXT] Will most of us go on the trip?
+[TXT] 我们中的大多数人会去旅行吗？
+[TXT] Yes, we will.
+[TXT] 是的，我们会。
+[TXT] Will most of us pass the test?
+[TXT] 我们中的大多数人会通过考试吗？
+[TXT] Yes, we will.
+[TXT] 是的，我们会。
+[TXT] Will most of us watch the show?
+[TXT] 我们中的大多数人会看演出吗？
+[TXT] No, we won‘t.
+[TXT] 不，我们不会。
+[TXT] 扩展句：
+[TXT] Will most of us wear costumes?
+[TXT] 我们中的大多数人会穿戏服吗？
+[TXT] No, we won‘t.
+[TXT] 不，我们不会。
+[TXT] Will most of us get a sticker?
+[TXT] 我们中的大多数人会得到贴纸吗？
+[TXT] No, we won‘t.
+[TXT] 不，我们不会。
+[TXT] Will most of us remember the song?
+[TXT] 我们中的大多数人会记得这首歌吗？
+[TXT] Yes, we will.
+[TXT] 是的，我们会。
+[TXT] 113
+[TXT] Will any of you ...? /wɪleniəvju:/ 你们中有人会...吗？
+[TXT] 练习句：
+[TXT] Will any of you tell a story?
+[TXT] 你们中有人会讲一个故事吗？
+[TXT] No, we won't.
+[TXT] 不，我们不会。
+[TXT] Will any of you try this food?
+[TXT] 你们中有人会试试这个食物吗？
+[TXT] No, we won't.
+[TXT] 不，我们不会。
+[TXT] Will any of you sing for us?
+[TXT] 你们中有人会为我们唱歌吗？
+[TXT] Yes, we will.
+[TXT] 是的，我们会。
+[TXT] 扩展句：
+[TXT] Will any of you stay here after class?
+[TXT] 你们中有人会课后留在这吗？
+[TXT] Yes, we will.
+[TXT] 是的，我们会。
+[TXT] Will any of you share your pencil?
+[TXT] 你们中有人会分享你的铅笔吗？
+[TXT] Yes, we will.
+[TXT] 是的，我们会。
+[TXT] Will any of you draw on the board?
+[TXT] 你们中有人会在黑板上画画吗？
+[TXT] No, we won't.
+[TXT] 不，我们不会。
+[TXT] 114
+[TXT] How much will it ...?  /haʊmʌtʃwɪlɪt/  这会...多少？
+[TXT] 练习句：
+[TXT] How much will it cost?
+[TXT] 这个要多少钱？
+[TXT] Five dollars.
+[TXT] 5元。
+[TXT] How much will it change?
+[TXT] 这会有多大改变？
+[TXT] Not much.
+[TXT] 不会太大。
+[TXT] How much will it last?
+[TXT] 这个能用多久？
+[TXT] Ten minutes.
+[TXT] 10分钟。
+[TXT] 扩展句：
+[TXT] How much will it grow?
+[TXT] 它会生长多少？
+[TXT] A lot.
+[TXT] 很多。
+[TXT] How much will it hurt?
+[TXT] 这会有多疼？
+[TXT] Very badly.
+[TXT] 非常疼。
+[TXT] How much will it snow tonight?
+[TXT] 今晚会下多少雪？
+[TXT] A little.
+[TXT] 一点点。
+[TXT] 115
+[TXT] Where will your sister...? /werwɪljɔ:rsɪstər/ 你的妹妹将在哪里...？
+[TXT] 练习句：
+[TXT] Where will your sister study tomorrow?
+[TXT] 你的妹妹明天将在哪里学习
+[TXT] In the library.
+[TXT] 在图书馆里。
+[TXT] Where will your sister put her bag?
+[TXT] 你的妹妹会把她的包放在哪里？
+[TXT] Under the desk.
+[TXT] 在书桌下面。
+[TXT] Where will your sister wait for us?
+[TXT] 你的妹妹会在哪里等我们？
+[TXT] At the bus stop.
+[TXT] 在公共汽车站。
+[TXT] 扩展句：
+[TXT] Where will your sister meet her friend?
+[TXT] 你的妹妹将在哪里见她的朋友？
+[TXT] At the park gate.
+[TXT] 在公园门口。
+[TXT] Where will your sister plant the seeds?
+[TXT] 你的妹妹将在哪里播种？
+[TXT] In the garden.
+[TXT] 在花园里。
+[TXT] Where will your sister keep her diary?
+[TXT] 你的妹妹会把日记本放在哪里？
+[TXT] In the drawer.
+[TXT] 在抽屉里。
+[TXT] 116
+[TXT] Who will he...with? /hu:wɪli: ... wɪθ/ 他将和谁一起...？
+[TXT] 练习句：
+[TXT] Who will he play chess with?
+[TXT] 他将和谁下棋？
+[TXT] With his brother.
+[TXT] 和他的哥哥。
+[TXT] Who will he go fishing with?
+[TXT] 他将和谁一起去钓鱼？
+[TXT] With his grandpa.
+[TXT] 和他的爷爷。
+[TXT] Who will he watch the stars with?
+[TXT] 他将和谁一起看星星？
+[TXT] With his best friend.
+[TXT] 和他最好的朋友。
+[TXT] 扩展句：
+[TXT] Who will he write the story with?
+[TXT] 他将和谁一起写故事？
+[TXT] With his classmate.
+[TXT] 和他的同学。
+[TXT] Who will he walk the dog with?
+[TXT] 他将和谁一起遛狗？
+[TXT] With his sister.
+[TXT] 和他的姐姐。
+[TXT] Who will he practice soccer with?
+[TXT] 他将和谁一起练习足球？
+[TXT] With his teammates.
+[TXT] 和他的队友们。
+[TXT] 117
+[TXT] I won’t be a ... /aɪwoʊnbi:ə/ 我不会成为一个...
+[TXT] 练习句：
+[TXT] I won’t be a pirate.
+[TXT] 我不会成为一名海盗。
+[TXT] I won't be a builder.
+[TXT] 我不会成为一个建筑工人。
+[TXT] I won't be a liar.
+[TXT] 我不会成为一个说谎的人。
+[TXT] 扩展句：
+[TXT] I won't be a judge.
+[TXT] 我不会成为一名法官。
+[TXT] I won't be a scientist.
+[TXT] 我不会成为一名科学家。
+[TXT] I won't be a superhero.
+[TXT] 我不会成为一名超级英雄。
+[TXT] 118
+[TXT] Nobody will... /noʊba:diwɪl/ 没有人会...
+[TXT] 练习句：
+[TXT] Nobody will know the secret.
+[TXT] 没有人会知道这个秘密。
+[TXT] Nobody will touch the hot stove.
+[TXT] 没有人会去摸热炉子。
+[TXT] Nobody will buy that old toy.
+[TXT] 没有人会买那个旧玩具。
+[TXT] 扩展句：
+[TXT] Nobody will win every game.
+[TXT] 没有人会赢得每一场比赛。
+[TXT] Nobody will climb that mountain.
+[TXT] 没有人会爬上那座高山。
+[TXT] Nobody will eat the last cookie.
+[TXT] 没有人会吃最后一块饼干。
+[TXT] 119
+[TXT] Neither of the two girls will be at the ... /ni:ðərəvðətu:ɡə:rlzwɪlbi:əðə/ 这两个女孩都不会在...
+[TXT] 练习句：
+[TXT] Neither of the two girls will be at the beach.
+[TXT] 这两个女孩都不会在海滩。
+[TXT] Neither of the two girls will be at the concert.
+[TXT] 这两个女孩都不会在音乐会上。
+[TXT] Neither of the two girls will be at the pet store.
+[TXT] 这两个女孩都不会在宠物店。
+[TXT] 扩展句：
+[TXT] Neither of the two girls will be at the talent show.
+[TXT] 这两个女孩都不会在才艺表演上。
+[TXT] Neither of the two girls will be at the swimming pool.
+[TXT] 这两个女孩都不会在游泳池。
+[TXT] Neither of the two girls will be at the movie theater.
+[TXT] 这两个女孩都不会在电影院。
+[TXT] 120
+[TXT] Is anyone at the ...? /ɪzeniwʌnæðə/ ...有人在...吗？
+[TXT] 练习句：
+[TXT] Is anyone at the door?
+[TXT] 有人在门口吗？
+[TXT] Yes, there is.
+[TXT] 是的，有的。
+[TXT] Is anyone at the desk?
+[TXT] 有人在书桌前吗？
+[TXT] Yes, there is.
+[TXT] 是的，有的。
+[TXT] Is anyone at the window?
+[TXT] 有人在窗户旁边吗？
+[TXT] No, there isn’t.
+[TXT] 不，没有。
+[TXT] 扩展句：
+[TXT] Is anyone at the party?
+[TXT] 有人在派对上吗？
+[TXT] No, there isn’t.
+[TXT] 不，没有。
+[TXT] Is anyone at the beach?
+[TXT] 有人在海滩吗？
+[TXT] No, there isn’t.
+[TXT] 不，没有。
+[TXT] Is anyone at the cinema?
+[TXT] 有人在电影院吗？
+[TXT] Yes, there is.
+[TXT] 是的，有的。
+[TXT] 121
+[TXT] Is there anything in the ...? /ɪzðəreniθɪŋɪnðə/ ...里面有东西吗？
+[TXT] 练习句：
+[TXT] Is there anything in the sky?
+[TXT] 天空中有东西吗？
+[TXT] No, there isn’t.
+[TXT] 不，没有。
+[TXT] Is there anything in the picture?
+[TXT] 图片里有东西吗？
+[TXT] No, there isn’t.
+[TXT] 不，没有。
+[TXT] Is there anything in the water?
+[TXT] 水里有东西吗？
+[TXT] Yes, there is.
+[TXT] 是的，有的。
+[TXT] 扩展句：
+[TXT] Is there anything in the room?
+[TXT] 房间里有东西吗？
+[TXT] Yes, there is.
+[TXT] 是的，有的。
+[TXT] Is there anything in the soup?
+[TXT] 汤里有东西吗？
+[TXT] Yes, there is.
+[TXT] 是的，有的。
+[TXT] Is there anything in the news?
+[TXT] 新闻里有什么消息吗？
+[TXT] No, there isn’t.
+[TXT] 不，没有。
+[TXT] 122
+[TXT] Is everyone happy with the...? /ɪzevriwʌnæpiwɪðə/ 大家都对...满意吗？
+[TXT] 练习句：
+[TXT] Is everyone happy with the weather?
+[TXT] 大家都对天气满意吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们很满意。
+[TXT] Is everyone happy with the movie?
+[TXT] 大家都对电影满意吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们很满意。
+[TXT] Is everyone happy with the trip?
+[TXT] 大家都对旅行满意吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不满意。
+[TXT] 扩展句：
+[TXT] Is everyone happy with the plan?
+[TXT] 大家都对计划满意吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不满意。
+[TXT] Is everyone happy with the food?
+[TXT] 大家都对食物满意吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们很满意。
+[TXT] Is everyone happy with the dessert?
+[TXT] 大家都对甜点满意吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们很满意。
+[TXT] 123
+[TXT] Are all the toys ...?  /a:rɔ:lðətɔɪz/ 所有的玩具都...吗？
+[TXT] 练习句：
+[TXT] Are all the toys old?
+[TXT] 这些玩具都旧了吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不旧。
+[TXT] Are all the toys dirty?
+[TXT] 这些玩具都脏了吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不脏。
+[TXT] Are all the toys interesting?
+[TXT] 这些玩具都好玩吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们都好玩。
+[TXT] 扩展句：
+[TXT] Are all the toys new?
+[TXT] 这些玩具都是新的吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们都是新的。
+[TXT] Are all the toys clean?
+[TXT] 这些玩具都干净吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们都是干净的。
+[TXT] Are all the toys boring?
+[TXT] 这些玩具都没意思吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们有意思。
+[TXT] 124
+[TXT] Aren't you afraid of the ...?  /a:rntju:əfreɪdəvðə/  难道你不害怕...吗？
+[TXT] 练习句：
+[TXT] Aren't you afraid of the dark room?
+[TXT] 你难道不怕黑屋子吗？
+[TXT] No, I'm not.
+[TXT] 不，我不怕。
+[TXT] Aren't you afraid of the scary movie?
+[TXT] 你难道不怕恐怖片吗？
+[TXT] No, I'm not.
+[TXT] 不，我不怕。
+[TXT] Aren't you afraid of the little spider?
+[TXT] 你难道不怕小蜘蛛吗？
+[TXT] Yes, I am.
+[TXT] 是的，我怕。
+[TXT] 扩展句：
+[TXT] Aren't you afraid of the ghost?
+[TXT] 你难道不怕鬼吗？
+[TXT] Yes, I am.
+[TXT] 是的，我怕。
+[TXT] Aren't you afraid of the loud thunder?
+[TXT] 你难道不怕响雷吗？
+[TXT] Yes, I am.
+[TXT] 是的，我怕。
+[TXT] Aren't you afraid of the deep water?
+[TXT] 你难道不怕深水吗？
+[TXT] No, I'm not.
+[TXT] 不，我不怕。
+[TXT] 125
+[TXT] Isn't it time to make a ...?  /ɪzənɪtaɪmtəmeɪkə / 该做...了吗？
+[TXT] 练习句：
+[TXT] Isn't it time to make a card?
+[TXT] 该做张卡片了吗？
+[TXT] Yes, it is.
+[TXT] 是的，该做了。
+[TXT] Isn't it time to make a wish?
+[TXT] 该许愿了吗？
+[TXT] Yes, it is.
+[TXT] 是的，该做了。
+[TXT] Isn't it time to make a snowman?
+[TXT] 该堆个雪人了吗？
+[TXT] No, it isn't.
+[TXT] 不，还不用。
+[TXT] 扩展句：
+[TXT] Isn't it time to make a puppet?
+[TXT] 该做个木偶了吗？
+[TXT] No, it isn't.
+[TXT] 不，还不用。
+[TXT] Isn't it time to make a phone call?
+[TXT] 该打个电话了吗？
+[TXT] No, it isn't.
+[TXT] 不，还不用。
+[TXT] Isn't it time to make a paper plane?
+[TXT] 该折个纸飞机了吗？
+[TXT] Yes, it is.
+[TXT] 是的，该做了。
+[TXT] 126
+[TXT] Isn't that her...?  /ˈɪzənðætər/  那不是她的...吗？
+[TXT] 练习句：
+[TXT] Isn't that her house?
+[TXT] 那不是她的房子吗？
+[TXT] No, it isn’t.
+[TXT] 不，那不是。
+[TXT] Isn't that her seat?
+[TXT] 那不是她的座位吗？
+[TXT] No, it isn’t.
+[TXT] 不，那不是。
+[TXT] Isn't that her voice?
+[TXT] 那不是她的声音吗？
+[TXT] Yes, it is.
+[TXT] 是的，那是。
+[TXT] 扩展句：
+[TXT] Isn't that her umbrella?
+[TXT] 那不是她的雨伞吗？
+[TXT] Yes, it is.
+[TXT] 是的，那是。
+[TXT] Isn't that her lunch box?
+[TXT] 那不是她的午餐盒吗？
+[TXT] Yes, it is.
+[TXT] 是的，那是。
+[TXT] Isn't that her drawing?
+[TXT] 那不是她的画吗？
+[TXT] No, it isn’t.
+[TXT] 不，那不是。
+[TXT] 127
+[TXT] Isn't anyone at the ...?  /ɪzəneniwʌnæðə/  没有人在...吗？
+[TXT] 练习句：
+[TXT] Isn't anyone at the store?
+[TXT] 没有人在商店吗？
+[TXT] No, there isn’t.
+[TXT] 是的，没有人。
+[TXT] Isn't anyone at the station?
+[TXT] 没有人在车站吗？
+[TXT] No, there isn’t.
+[TXT] 是的，没有人。
+[TXT] Isn't anyone at the office?
+[TXT] 没有人在办公室吗？
+[TXT] Yes, there is.
+[TXT] 不，有人在。
+[TXT] 扩展句：
+[TXT] Isn't anyone at the pool?
+[TXT] 没有人在游泳池吗？
+[TXT] Yes, there is.
+[TXT] 不，有人在。
+[TXT] Isn't anyone at the museum?
+[TXT] 没有人在博物馆吗？
+[TXT] Yes, there is.
+[TXT] 不，有人在。
+[TXT] Isn't anyone at the library?
+[TXT] 没有人在图书馆吗？
+[TXT] No, there isn’t.
+[TXT] 是的，没有人。
+[TXT] 128
+[TXT] Aren't both of your friends...? /a:rnboʊθəvjɔ:rfrendz/ 难道你的两个朋友不都...吗？
+[TXT] 练习句：
+[TXT] Aren't both of your friends smart?
+[TXT] 难道你的两个朋友不都很聪明吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] Aren't both of your friends careful?
+[TXT] 难道你的两个朋友不都很细心吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] Aren't both of your friends active?
+[TXT] 难道你的两个朋友不都很活泼吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] 扩展句：
+[TXT] Aren't both of your friends brave?
+[TXT] 难道你的两个朋友不都很勇敢吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] Aren't both of your friends honest?
+[TXT] 难道你的两个朋友不都很诚实吗？
+[TXT] No, they aren’t.
+[TXT] 不，他们不是。
+[TXT] Aren't both of your friends cheerful?
+[TXT] 难道你的两个朋友不都很开朗吗？
+[TXT] Yes, they are.
+[TXT] 是的，他们是。
+[TXT] 129
+[TXT] Is no one in the...?  /ɪznoʊwʌnɪnðə/  没有人在...里面吗？
+[TXT] 练习句：
+[TXT] Is no one in the tent?
+[TXT] 没有人在帐篷里吗？
+[TXT] Yes, there's no one.
+[TXT] 是的，没人。
+[TXT] Is no one in the kitchen?
+[TXT] 没有人在厨房里吗？
+[TXT] Yes, there's no one.
+[TXT] 是的，没人。
+[TXT] Is no one in the building?
+[TXT] 没有人在大楼里吗？
+[TXT] No, there is someone.
+[TXT] 不，有人。
+[TXT] 扩展句：
+[TXT] Is no one in the cave?
+[TXT] 没有人在山洞里吗？
+[TXT] No, there is someone.
+[TXT] 不，有人。
+[TXT] Is no one in the castle?
+[TXT] 没有人在城堡里吗？
+[TXT] No, there is someone.
+[TXT] 不，有人。
+[TXT] Is no one in the spaceship?
+[TXT] 没有人在宇宙飞船里吗？
+[TXT] Yes, there's no one.
+[TXT] 是的，没人。
+[TXT] 130
+[TXT] How old is your...?  /haʊoʊldɪzjɔ:r/  你的...多大了？
+[TXT] 练习句：
+[TXT] How old is your pet cat?
+[TXT] 你的宠物猫多大了？
+[TXT] It is three months old.
+[TXT] 它三个月大。
+[TXT] How old is your baby?
+[TXT] 你的宝宝多大了？
+[TXT] He is half a year old.
+[TXT] 他半岁了。
+[TXT] How old is your grandmother?
+[TXT] 你的奶奶/外婆多大了？
+[TXT] She is seventy five years old.
+[TXT] 她75岁了。
+[TXT] 扩展句：
+[TXT] How old is your best friend?
+[TXT] 你最好的朋友多大了？
+[TXT] He is twelve years old.
+[TXT] 他12岁了。
+[TXT] How old is your neighbor?
+[TXT] 你的邻居多大了？
+[TXT] He is twenty four years old.
+[TXT] 他24岁了。
+[TXT] How old is your Chinese
+[TXT] teacher?
+[TXT] 你的语文老师多大了？
+[TXT] She is forty years old.
+[TXT] 她40岁了。
+[TXT] 131
+[TXT] What is on the...?  /wətɪza:nðə/  ...上面有什么？
+[TXT] 练习句：
+[TXT] What is on the roof?
+[TXT] 屋顶上有什么？
+[TXT] There is a bird.
+[TXT] 有只鸟。
+[TXT] What is on the plate?
+[TXT] 盘子上有什么？
+[TXT] There is a fork.
+[TXT] 有把叉子。
+[TXT] What is on the grass?
+[TXT] 草地上有什么？
+[TXT] There is a bunny.
+[TXT] 有只兔子。
+[TXT] 扩展句：
+[TXT] What is on the paper?
+[TXT] 纸上有什么？
+[TXT] There is a rubber.
+[TXT] 有块橡皮。
+[TXT] What is on the menu?
+[TXT] 菜单上有什么？
+[TXT] There is a list.
+[TXT] 有一个菜品清单。
+[TXT] What is on the screen?
+[TXT] 屏幕上有什么？
+[TXT] There is a fly.
+[TXT] 有只苍蝇。
+[TXT] 132
+[TXT] Does anyone live in either of the ... ?   /dʌzˈeniˌwʌnˈlɪvɪnˈi:ðərəðə/   那两个 ... 里有人住吗？
+[TXT] 练习句：
+[TXT] Does anyone live in either of the houses?
+[TXT] 那两栋房子里有人住吗？
+[TXT] Yes, someone does.
+[TXT] 是的，有人住。
+[TXT] Does anyone live in either of the apartments?
+[TXT] 那两套公寓里有人住吗？
+[TXT] No, nobody lives in either one.
+[TXT] 不，两套都没人住。
+[TXT] Does anyone live in either of the rooms?
+[TXT] 那两个房间里有人住吗？
+[TXT] No, nobody lives in either one.
+[TXT] 不，两个都没人住。
+[TXT] 扩展句
+[TXT] Does anyone live in either of the villas?
+[TXT] 那两栋别墅里有人住吗？
+[TXT] Yes, someone does.
+[TXT] 是的，有人住。
+[TXT] Does anyone live in either of the dormitories?
+[TXT] 那两个宿舍里有人住吗？
+[TXT] No, nobody lives in either one.
+[TXT] 不，两个都没人住。
+[TXT] Does anyone live in either of the cabins?
+[TXT] 那两个小木屋里有人住吗？
+[TXT] Yes, someone does.
+[TXT] 是的，有人住。
+[TXT] 133
+[TXT] Does he have any ...?  /dʌzi:æveni/  他有...吗？
+[TXT] 练习句：
+[TXT] Does he have any ideas?
+[TXT] 他有想法吗？
+[TXT] Yes, he does.
+[TXT] 是的，他有。
+[TXT] Does he have any money?
+[TXT] 他有钱吗？
+[TXT] Yes, he does.
+[TXT] 是的，他有。
+[TXT] Does he have any questions?
+[TXT] 他有问题吗？
+[TXT] No, he doesn't.
+[TXT] 不，他没有。
+[TXT] 扩展句：
+[TXT] Does he have any paper?
+[TXT] 他有纸吗？
+[TXT] No, he doesn't.
+[TXT] 不，他没有。
+[TXT] Does he have any crayons?
+[TXT] 他有蜡笔吗？
+[TXT] Yes, he does.
+[TXT] 是的，他有。
+[TXT] Does he have any balloons?
+[TXT] 他有气球吗？
+[TXT] Yes, he does.
+[TXT] 是的，他有。
+[TXT] 134
+[TXT] Does another boy  ...?  /dʌzənʌðərbɔɪ/  另一个男孩...吗？
+[TXT] 练习句：
+[TXT] Does another boy play basketball?
+[TXT] 另一个男孩打篮球吗？
+[TXT] No, he doesn't.
+[TXT] 不，他不打。
+[TXT] Does another boy stay at home?
+[TXT] 另一个男孩呆在家吗？
+[TXT] No, he doesn't.
+[TXT] 不，他不在。
+[TXT] Does another boy watch TV?
+[TXT] 另一个男孩看电视吗？
+[TXT] Yes, he does.
+[TXT] 是的，他看。
+[TXT] 扩展句：
+[TXT] Does another boy ride the bike?
+[TXT] 另一个男孩骑自行车吗？
+[TXT] Yes, he does.
+[TXT] 是的，他骑。
+[TXT] Does another boy read the book?
+[TXT] 另一个男孩读这本书吗？
+[TXT] Yes, he does.
+[TXT] 是的，他读的。
+[TXT] Does another boy climb the tree?
+[TXT] 另一个男孩爬树吗？
+[TXT] No, he doesn't.
+[TXT] 不，他不爬。
+[TXT] 135
+[TXT] Don't you have to ...?  /doʊntju:ævtə/  难道你不需要...吗？
+[TXT] 练习句：
+[TXT] Don't you have to call the police?
+[TXT] 你不需要报警吗？
+[TXT] Yes, I do.
+[TXT] 不，我需要。
+[TXT] Don't you have to go to school?
+[TXT] 你不需要上学吗？
+[TXT] Yes, I do.
+[TXT] 不，我需要。
+[TXT] Don't you have to see the dentist?
+[TXT] 你不需要看牙医吗？
+[TXT] No, I don’t.
+[TXT] 是的，我不需要。
+[TXT] 扩展句：
+[TXT] Don't you have to clean the table?
+[TXT] 你不需要清理桌子吗？
+[TXT] No, I don’t.
+[TXT] 是的，我不需要。
+[TXT] Don't you have to wash clothes?
+[TXT] 你不需要洗衣服吗？
+[TXT] No, I don’t.
+[TXT] 是的，我不需要。
+[TXT] Don't you have to cook dinner?
+[TXT] 你不需要做晚饭吗？
+[TXT] Yes, I do.
+[TXT] 不，我需要。
+[TXT] 136
+[TXT] Doesn't he want to be ...?  /ˈdʌzəni:wa:nəbi:/ 他不想成为..吗？
+[TXT] 练习句：
+[TXT] Doesn't he want to be a pilot?
+[TXT] 他不想当飞行员吗？
+[TXT] No, he doesn't.
+[TXT] 是的，他不想。
+[TXT] Doesn't he want to be a singer?
+[TXT] 他不想当歌手吗？
+[TXT] No, he doesn't.
+[TXT] 是的，他不想。
+[TXT] Doesn't he want to be a driver?
+[TXT] 他不想当司机吗？
+[TXT] Yes, he does.
+[TXT] 不，他想。
+[TXT] 扩展句：
+[TXT] Doesn't he want to be a policeman?
+[TXT] 他不想当警察吗？
+[TXT] Yes, he does.
+[TXT] 不，他想。
+[TXT] Doesn't he want to be a soldier?
+[TXT] 他不想当军人吗？
+[TXT] Yes, he does.
+[TXT] 不，他想。
+[TXT] Doesn't he want to be a firefighter?
+[TXT] 他不想当消防员吗？
+[TXT] No, he doesn't.
+[TXT] 是的，他不想。
+[TXT] 137
+[TXT] Doesn't his friend have a...?  /dʌzntɪzfrendævə/  他的朋友没有...吗？
+[TXT] 练习句：
+[TXT] Doesn't his friend have a ticket?
+[TXT] 他的朋友没有票吗？
+[TXT] Yes, he does.
+[TXT] 不，他有。
+[TXT] Doesn't his friend have a guitar?
+[TXT] 他的朋友没有吉他吗？
+[TXT] Yes, he does.
+[TXT] 不，他有。
+[TXT] Doesn't his friend have a passport?
+[TXT] 他的朋友没有护照吗？
+[TXT] No, he doesn't.
+[TXT] 是的，他没有。
+[TXT] 扩展句：
+[TXT] Doesn't his friend have a camera?
+[TXT] 他的朋友没有相机吗？
+[TXT] No, he doesn't.
+[TXT] 是的，他没有。
+[TXT] Doesn't his friend have a dictionary?
+[TXT] 他的朋友没有字典吗？
+[TXT] No, he doesn't.
+[TXT] 是的，他没有。
+[TXT] Doesn't his friend have a computer?
+[TXT] 他的朋友没有电脑吗？
+[TXT] Yes, he does.
+[TXT] 不，他有。
+[TXT] 138
+[TXT] Doesn't anyone find the ... ? /dʌzəneniwʌnfaɪnðə/ 没有人发现...吗？
+[TXT] 练习句：
+[TXT] Doesn't anyone find the exit?
+[TXT] 没有人找到出口吗？
+[TXT] No, they don't.
+[TXT] 是的，没人找到。
+[TXT] Doesn't anyone find the old photo?
+[TXT] 没有人找到旧照片吗？
+[TXT] No, they don't.
+[TXT] 是的，没人找到。
+[TXT] Doesn't anyone find the correct answer?
+[TXT] 没有人找到正确答案吗？
+[TXT] Yes, they do.
+[TXT] 不，有人找到了。
+[TXT] 扩展句：
+[TXT] Doesn't anyone find the secret door?
+[TXT] 没有人找到秘密的门吗？
+[TXT] Yes, they do.
+[TXT] 不，有人找到了。
+[TXT] Doesn't anyone find the remote control?
+[TXT] 没有人找到遥控器吗？
+[TXT] Yes, they do.
+[TXT] 不，有人找到了。
+[TXT] Doesn't anyone find the main street?
+[TXT] 没有人找到主街吗？
+[TXT] No, they don't.
+[TXT] 是的，没人找到。
+[TXT] 139
+[TXT] Doesn't either of them ... ?  /dʌzəni:ðərəvðem/  他们中没有人...吗？
+[TXT] 练习句：
+[TXT] Doesn't either of them drink the tea?
+[TXT] 他们俩都没喝茶吗？
+[TXT] No, they don't.
+[TXT] 是的，没人喝。
+[TXT] Doesn't either of them see the dog?
+[TXT] 他们俩都没看见狗吗？
+[TXT] No, they don't.
+[TXT] 是的，没人看见。
+[TXT] Doesn't either of them take bus?
+[TXT] 他们俩都没坐公交车吗？
+[TXT] Yes, they do.
+[TXT] 不，有人坐的。
+[TXT] 扩展句：
+[TXT] Doesn't either of them do homework?
+[TXT] 他们俩都没写作业吗？
+[TXT] Yes, they do.
+[TXT] 不，有人写了。
+[TXT] Doesn't either of them have lunch?
+[TXT] 他们俩都没吃午饭吗？
+[TXT] Yes, they do.
+[TXT] 不，有人吃了。
+[TXT] Doesn't either of them play computer games?
+[TXT] 他们俩都没电脑游戏吗？
+[TXT] No, they don't.
+[TXT] 是的，没人玩。
+[TXT] 140
+[TXT] When does his class ...?  /wendʌzɪzklæs/  他的课什么时候...？
+[TXT] 练习句：
+[TXT] When does his class go outside?
+[TXT] 他的班级什么时候去室外？
+[TXT] They go outside at eight a.m..
+[TXT] 他们上午8点去室外。
+[TXT] When does his class play games?
+[TXT] 他的班级什么时候做游戏？
+[TXT] They play games at nine a.m..
+[TXT] 他们上午9点做游戏。
+[TXT] When does his class hand in homework?
+[TXT] 他的班级什么时候交作业？
+[TXT] They hand in homework at four p.m..
+[TXT] 他们下午4点交作业。
+[TXT] 扩展句：
+[TXT] When does his class review lessons?
+[TXT] 他的班级什么时候复习功课？
+[TXT] They review lessons at six p.m..
+[TXT] 他们下午六点复习功课。
+[TXT] When does his class have group work?
+[TXT] 他的班级什么时候进行小组活动？
+[TXT] They have group work at three p.m..
+[TXT] 他们下午三点进行小组活动。
+[TXT] When does his class practice speaking?
+[TXT] 他的班级什么时候练习口语？
+[TXT] They practice speaking at eleven a.m..
+[TXT] 他们上午十一点练习口语。
+[TXT] 141
+[TXT] How many ... does he have?  /haʊmeni ... dʌzi:æv/ 他有多少...？
+[TXT] 练习句：
+[TXT] How many horses does he have?
+[TXT] 他有多少匹马？
+[TXT] He has five.
+[TXT] 他有五匹。
+[TXT] How many knives does he have?
+[TXT] 他有多少把刀？
+[TXT] He has two.
+[TXT] 他有两把。
+[TXT] How many brushes does he have?
+[TXT] 他有多少把刷子？
+[TXT] He has seven.
+[TXT] 他有七把。
+[TXT] 扩展句：
+[TXT] How many coins does he have?
+[TXT] 他有多少枚硬币？
+[TXT] He has a hundred.
+[TXT] 他有一百枚。
+[TXT] How many bowls does he have?
+[TXT] 他有多少个碗？
+[TXT] He has twenty one.
+[TXT] 他有二十一个。
+[TXT] How many shelves does he have?
+[TXT] 他有多少个架子？
+[TXT] He has fifteen。
+[TXT] 他有15个。
+[TXT] 142
+[TXT] How much .... does your mother want?  /haʊmʌtʃ ... dʌzjɔ:rmʌðərwa:nt/  你的妈妈想要多少...？
+[TXT] 练习句：
+[TXT] How much flour does your mother want?
+[TXT] 你的妈妈需要多少面粉？
+[TXT] She wants one cups.
+[TXT] 她想要一杯面粉。
+[TXT] How much sugar does your mother want?
+[TXT] 你的妈妈需要多少糖？
+[TXT] She wants one spoon.
+[TXT] 她想要一勺糖。
+[TXT] How much salt does your mother want?
+[TXT] 你的妈妈需要多少盐？
+[TXT] She wants one bag.
+[TXT] 她想要一包盐。
+[TXT] 扩展句：
+[TXT] How much rice does your mother want?
+[TXT] 你的妈妈需要多少米饭？
+[TXT] She wants one bowl.
+[TXT] 她想要一碗米。
+[TXT] How much meat does your mother want?
+[TXT] 你的妈妈想要多少肉？
+[TXT] She wants one slice.
+[TXT] 她想要一片肉。
+[TXT] How much pepper does your mother want?
+[TXT] 你的妈妈需要多少胡椒粉？
+[TXT] She wants one pinch.
+[TXT] 她想要一撮胡椒粉。
+[TXT] 143
+[TXT] How much does she spend on...?  /haʊmʌtʃdʌzʃi:spenda:n/  她在...上花多少钱？
+[TXT] 练习句：
+[TXT] How much does she spend on gifts?
+[TXT] 她在礼物上花多少钱？
+[TXT] She spends thirteen dollars.
+[TXT] 她花了13元。
+[TXT] How much does she spend on hobbies?
+[TXT] 她在爱好上花多少钱？
+[TXT] She spends two hundred dollars.
+[TXT] 她花了200元。
+[TXT] How much does she spend on clothes?
+[TXT] 她在衣服上花多少钱？
+[TXT] She spends a thousand dollars.
+[TXT] 她花了1000元。
+[TXT] 扩展句：
+[TXT] How much does she spend on movies?
+[TXT] 她在电影上花多少钱？
+[TXT] She spend seventy dollars.
+[TXT] 她花了70元。
+[TXT] How much does she spend on snacks?
+[TXT] 她在零食上花多少钱？
+[TXT] She spent fifty dollars.
+[TXT] 她花了50块钱。
+[TXT] How much does she spend on games?
+[TXT] 她在游戏上花多少钱？
+[TXT] She spent forty dollars.
+[TXT] 她花了40元。
+[TXT] 144
+[TXT] How long does it take to ...?  /haʊlɒŋdʌzɪteɪktə/  做...需要多长时间？
+[TXT] 练习句：
+[TXT] How long does it take to learn Spanish?
+[TXT] 学西班牙语需要多长时间？
+[TXT] It takes two years.
+[TXT] 需要两年。
+[TXT] How long does it take to wash clothes?
+[TXT] 洗衣服需要多长时间？
+[TXT] It takes twenty five minutes.
+[TXT] 需要二十五分钟。
+[TXT] How long does it take to paint a picture?
+[TXT] 画一幅画需要多长时间？
+[TXT] It takes half an hour.
+[TXT] 需要半小时。
+[TXT] 扩展句：
+[TXT] How long does it take to write a letter?
+[TXT] 写信需要多长时间？
+[TXT] It takes ten minutes.
+[TXT] 需要十分钟。
+[TXT] How long does it take to watch a movie?
+[TXT] 看电影需要多长时间？
+[TXT] It takes two hours.
+[TXT] 需要两小时。
+[TXT] How long does it take to build a house?
+[TXT] 建房子需要多长时间？
+[TXT] It takes one year.
+[TXT] 需要一年。
+[TXT] 145
+[TXT] How often do you visit your ...?  /haʊa:fəndəju:vɪzɪtjɔ:r/  你多久看望一次你的...？
+[TXT] 练习句：
+[TXT] How often do you visit your cousin?
+[TXT] 你多久看望一次你的表兄？
+[TXT] I visit him every year.
+[TXT] 我每年看望他一次。
+[TXT] How often do you visit your parents?
+[TXT] 你多久看望一次你父母？
+[TXT] I visit them once a week.
+[TXT] 我一周看望他们一次。
+[TXT] How often do you visit your friends?
+[TXT] 你多久看望一次你朋友们？
+[TXT] I visit them twice a week.
+[TXT] 我两周看望他们一次。
+[TXT] 扩展句：
+[TXT] How often do you visit your grandfather?
+[TXT] 你多久看望一次你爷爷？
+[TXT] I visit him once a month.
+[TXT] 我一个月看望他一次。
+[TXT] How often do you visit your uncle?
+[TXT] 你多久看望一次你叔叔？
+[TXT] I visit him twice a year.
+[TXT] 我每年看望他两次。
+[TXT] How often do you visit your old partners?
+[TXT] 你多久看望一次你的老搭档们？
+[TXT] I visit them every Saturday.
+[TXT] 我每周六看望他们一次。

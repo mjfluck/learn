@@ -1,0 +1,774 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+    background: #fef3c7;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+
+.header h1 {
+    font-size: 1.8em;
+    color: #34d399;
+}
+
+.user-select,
+.user-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.today-plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.plan-column {
+    background: rgba(52, 211, 153, 0.03);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.user-btn {
+    padding: 10px 24px;
+    border: 2px solid #34d399;
+    background: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.95em;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.user-btn:hover {
+    background: #34d399;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.user-btn.active {
+    background: #34d399;
+    color: white;
+    border: 2px solid #34d399;
+}
+
+.user-btn.parent-btn {
+    border-color: #fbbf24;
+    color: #fbbf24;
+}
+
+.user-btn.parent-btn:hover {
+    background: #fbbf24;
+    color: white;
+}
+
+.section,
+.main-section {
+    background: rgba(255, 255, 255, 0.98);
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+    margin-bottom: 24px;
+}
+
+.section h2,
+.main-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.4em;
+    color: #34d399;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.plan-item {
+    background: #fffbeb;
+    padding: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid #fde68a;
+}
+
+.plan-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(52, 211, 153, 0.2);
+    border-color: #34d399;
+}
+
+.plan-item.completed {
+    background: #d1fae5;
+    opacity: 0.6;
+}
+
+.plan-type {
+    font-size: 0.85em;
+    font-weight: 700;
+    color: #34d399;
+    margin-bottom: 8px;
+}
+
+.lesson-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+    font-size: 0.9em;
+}
+
+.btn-primary {
+    background: #34d399;
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 211, 153, 0.4);
+}
+
+.btn-secondary {
+    background: #fbbf24;
+    color: white;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(251, 191, 36, 0.4);
+}
+
+.btn-danger {
+    background: #f87171;
+    color: white;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(248, 113, 113, 0.4);
+}
+
+#flashcard-container {
+    margin: 20px 0;
+}
+
+.flashcard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4px 16px;
+    border-bottom: 2px solid #f0f0f0;
+    margin-bottom: 20px;
+}
+
+.flashcard-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.flashcard-header-right {
+    display: flex;
+    gap: 16px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.lesson-badge {
+    background: #34d399;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.95em;
+}
+
+.lesson-name-text {
+    font-size: 1.05em;
+    font-weight: 600;
+    color: #333;
+}
+
+.group-progress {
+    background: #d1fae5;
+    color: #059669;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.card-count {
+    background: #fef3c7;
+    color: #d97706;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.flashcard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    text-align: left;
+}
+
+.flashcard-pair {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.25s;
+    border: 2px solid transparent;
+}
+
+.flashcard-pair:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(52, 211, 153, 0.2);
+}
+
+.flashcard-pair-active {
+    border-color: #34d399;
+    box-shadow: 0 4px 20px rgba(52, 211, 153, 0.35);
+}
+
+.flashcard-pair-image {
+    position: relative;
+    height: 120px;
+    overflow: hidden;
+    background: #fffbeb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flashcard-pair-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.flashcard-pair-overlay {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    background: rgba(52, 211, 153, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9em;
+    opacity: 0;
+    transition: opacity 0.2s;
+    cursor: pointer;
+}
+
+.flashcard-pair:hover .flashcard-pair-overlay {
+    opacity: 1;
+}
+
+.flashcard-pair-body {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pair-english {
+    font-size: 0.92em;
+    font-weight: 600;
+    color: #111827;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.pair-audio-btn {
+    display: flex;
+    align-items: center;
+}
+
+.btn-audio {
+    background: #e0f2fe;
+    color: #0284c7;
+    border: 1px solid #bae6fd;
+    font-size: 1.1em;
+    padding: 2px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    line-height: 1.6;
+}
+
+.btn-audio:hover {
+    background: #bae6fd;
+    border-color: #7dd3fc;
+    transform: scale(1.05);
+}
+
+.pair-chinese {
+    font-size: 0.85em;
+    color: #d97706;
+    line-height: 1.4;
+}
+
+.pair-time {
+    font-size: 0.75em;
+    color: #9ca3af;
+    margin-top: 4px;
+}
+
+.play-audio-btn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #34d399;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85em;
+    transition: all 0.2s;
+}
+
+.play-audio-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(52, 211, 153, 0.4);
+}
+
+.flashcard-controls {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.flashcard-controls button {
+    padding: 12px 32px;
+    font-size: 0.95em;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    background: #34d399;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s;
+    box-shadow: 0 4px 12px rgba(52, 211, 153, 0.3);
+}
+
+.flashcard-controls button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 211, 153, 0.4);
+}
+
+.flashcard-controls button.know {
+    background: #34d399;
+    box-shadow: 0 4px 12px rgba(52, 211, 153, 0.3);
+}
+
+.flashcard-controls button.know:hover {
+    box-shadow: 0 6px 20px rgba(52, 211, 153, 0.4);
+}
+
+.history-table-container {
+    overflow-x: auto;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.history-table th {
+    background: #fffbeb;
+    font-weight: 700;
+    color: #34d399;
+}
+
+.type-label {
+    padding: 4px 12px;
+    border-radius: 16px;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+.type-label.new {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.type-label.review {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    max-width: 95%;
+    width: 850px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    font-size: 1.4em;
+    color: #34d399;
+}
+
+.close {
+    font-size: 1.8em;
+    cursor: pointer;
+    color: #6b7280;
+    transition: color 0.2s;
+}
+
+.close:hover {
+    color: #111827;
+}
+
+#lesson-video {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.course-progress-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.course-progress-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    border: 2px solid transparent;
+    border-left: 4px solid var(--course-color, #34d399);
+    transition: all 0.3s;
+}
+
+.course-progress-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.course-progress-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.course-progress-icon {
+    font-size: 1.5em;
+}
+
+.course-progress-name {
+    font-size: 1em;
+    font-weight: 700;
+    color: #333;
+}
+
+.course-progress-bar-container {
+    width: 100%;
+    height: 10px;
+    background: #fef3c7;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.course-progress-bar {
+    height: 100%;
+    border-radius: 5px;
+    transition: width 0.6s ease;
+}
+
+.course-progress-stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.course-progress-detail {
+    font-size: 0.8em;
+    color: #999;
+}
+
+.audio-playing-indicator {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #34d399;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 12px;
+    z-index: 1100;
+    display: none;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 6px 24px rgba(52, 211, 153, 0.4);
+}
+
+.sentence-item {
+    padding: 10px 14px;
+    margin: 4px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.sentence-item:hover {
+    background: #fef3c7;
+}
+
+.sentence-item.playing-now {
+    background: #d1fae5;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .header {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    
+    .user-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .plan-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* 闪卡音频播放按钮 */
+.play-audio-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin-left: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 50%;
+    background: #d1fae5;
+    transition: all 0.3s;
+    user-select: none;
+}
+.play-audio-btn:hover {
+    background: #34d399;
+    transform: scale(1.2);
+}
+.flashcard-pair-playing {
+    border-color: #34d399 !important;
+    box-shadow: 0 0 20px rgba(52, 211, 153, 0.4) !important;
+    transform: scale(1.02);
+}
+.flashcard-pair-playing .pair-english {
+    color: #059669;
+}
+
+/* 连胜展示 */
+.streak-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 20px;
+    background: #fffbeb;
+    border: 2px solid #fde68a;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+.streak-fire {
+    font-size: 2em;
+    animation: streak-pulse 1.5s ease-in-out infinite;
+}
+.streak-count {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #d97706;
+}
+@keyframes streak-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+.achievement-stats {
+    font-size: 0.9em;
+    color: #6b7280;
+    margin-bottom: 12px;
+    padding: 0 4px;
+}
+
+/* 成就网格 */
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 10px;
+}
+.achievement-card {
+    background: white;
+    border: 2px solid #fde68a;
+    border-radius: 12px;
+    padding: 12px 8px;
+    text-align: center;
+    transition: all 0.3s;
+}
+.achievement-card.earned {
+    border-color: #fbbf24;
+    background: #fffbeb;
+}
+.achievement-card.locked {
+    opacity: 0.5;
+    filter: grayscale(0.8);
+}
+.achievement-icon {
+    font-size: 1.8em;
+    margin-bottom: 4px;
+}
+.achievement-name {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 2px;
+}
+.achievement-desc {
+    font-size: 0.75em;
+    color: #9ca3af;
+}
+
+/* 成就弹出动画 */
+.achievement-popup-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+.achievement-popup-overlay.show {
+    opacity: 1;
+}
+.achievement-popup {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    max-width: 360px;
+    transform: scale(0.8);
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+.achievement-popup-overlay.show .achievement-popup {
+    transform: scale(1);
+}
+.achievement-popup-icon {
+    font-size: 4em;
+    margin-bottom: 12px;
+    animation: streak-pulse 1s ease-in-out 3;
+}
+.achievement-popup-title {
+    font-size: 1.2em;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+.achievement-popup-name {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #fbbf24;
+    margin-bottom: 8px;
+}
+.achievement-popup-desc {
+    font-size: 1em;
+    color: #9ca3af;
+    margin-bottom: 20px;
+}
+.achievement-popup button {
+    font-size: 1.1em;
+    padding: 10px 32px;
+}

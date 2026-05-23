@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>多课程学习系统 - 学习计划</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="audio-playing-indicator" id="audio-playing-indicator">
+        <span style="font-size: 1.2em;">🔊</span>
+        <span>正在播放...</span>
+    </div>
+
+    <div class="container">
+        <header style="position:relative;padding-bottom:16px;">
+            <div id="current-date" style="text-align:center;margin:0 0 12px;"></div>
+            <div class="user-select" style="position:absolute;top:16px;right:16px;display:flex;gap:6px;align-items:center;" id="user-buttons-container">
+                <a href="/parent.html" class="user-btn parent-btn" style="padding:4px 10px;font-size:0.85em;text-decoration:none;">👨‍👩‍👧‍👦</a>
+            </div>
+        </header>
+
+        <main>
+            <section id="today-plan-section" class="main-section">
+                <h2>📅 今日学习内容</h2>
+                <div class="today-plan-grid">
+                    <div class="plan-column">
+                        <h3 style="color: #34d399;">📖 今日新课（轮询分配）</h3>
+                        <div id="new-lessons-container">
+                            <div style="text-align:center;padding:40px;color:#999;">暂无新课内容</div>
+                        </div>
+                        <div id="debug-info" style="font-size:11px;color:#666;margin-top:8px;padding:4px;background:#f0f0f0;border-radius:4px;"></div>
+                    </div>
+                    <div class="plan-column">
+                        <h3 style="color: #34d399;">🔄 今日复习</h3>
+                        <div id="review-lessons-container">
+                            <div style="text-align:center;padding:40px;color:#999;">暂无复习内容</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="flashcard-section" class="main-section">
+                <h2>🃏 闪卡复习</h2>
+                <div id="flashcard-container">
+                    <div style="text-align:center;padding:40px;color:#999;">
+                        <div style="font-size:3em;margin-bottom:16px;">📚</div>
+                        <p style="font-size:1.1em;">暂无复习内容</p>
+                        <p style="font-size:0.9em;margin-top:8px;">请先完成一些课程学习</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="history-section" class="main-section">
+                <h2>📋 学习复习计划</h2>
+                <div id="history-container">
+                    <div style="text-align:center;padding:40px;color:#999;">暂无学习计划</div>
+                </div>
+                <div style="margin-top: 16px;">
+                    <button class="btn btn-info" onclick="showDebugInfo()" id="debug-btn" style="width: 100%; display: none;">🔍 查看学习数据详情（验证艾宾浩斯曲线）</button>
+                </div>
+                <div id="debug-info-panel" style="display: none; margin-top: 16px; background: #f8f9fa; border: 2px solid #dee2e6; border-radius: 12px; padding: 16px; max-height: 400px; overflow-y: auto;"></div>
+            </section>
+
+            <section id="calendar-section" class="main-section">
+                <h2>📅 学习日历</h2>
+                <div id="calendar-container"></div>
+            </section>
+
+            <section id="course-progress-section" class="main-section">
+                <h2>📊 课程进度总览</h2>
+                <div id="course-progress-container"></div>
+            </section>
+        </main>
+
+        <div id="video-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                    <h3 id="modal-title" style="margin: 0;"></h3>
+                    <span id="modal-course-badge" style="display: none;"></span>
+                </div>
+                <video id="lesson-video" controls></video>
+                <button id="mark-complete-btn" onclick="markCurrentLessonComplete()">标记完成</button>
+            </div>
+        </div>
+
+        <div id="date-detail-modal" class="modal">
+            <div class="modal-content" style="max-width: 500px;">
+                <span class="close">&times;</span>
+                <div id="date-detail-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

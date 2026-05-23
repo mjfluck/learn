@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\macao\Desktop\webapp\check_lessons.py", line 15, in <module>
+    print('L{}: ...{}...'.format(target, repr(ctx)))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'gbk' codec can't encode character '\u026a' in position 28: illegal multibyte sequence

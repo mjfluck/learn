@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课程资源审核面板</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; background: #f0f4f8; min-height: 100vh; color: #1e293b; }
+.container { max-width: 1320px; margin: 0 auto; padding: 24px; }
+.header {
+    display: flex; justify-content: space-between; align-items: center;
+    background: white; padding: 20px 28px; border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08); margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+}
+.header h1 { font-size: 1.5em; color: #0f172a; display: flex; align-items: center; gap: 10px; }
+.header-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.btn { padding: 8px 20px; border-radius: 10px; border: none; font-size: 0.9em; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.btn-primary { background: #3b82f6; color: white; }
+.btn-primary:hover { background: #2563eb; }
+.btn-sm { padding: 4px 12px; font-size: 0.82em; border-radius: 6px; }
+a.back-link { color: #64748b; text-decoration: none; font-size: 0.9em; }
+a.back-link:hover { color: #3b82f6; }
+
+.tab-bar {
+    display: flex; gap: 0; margin-bottom: 20px; background: white;
+    border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.tab-btn {
+    flex: 1; padding: 14px 20px; text-align: center; font-weight: 600; font-size: 0.95em;
+    cursor: pointer; border: none; background: transparent; color: #64748b; transition: all 0.2s;
+    border-bottom: 3px solid transparent;
+}
+.tab-btn:hover { background: #f8fafc; color: #334155; }
+.tab-btn.active { color: #3b82f6; border-bottom-color: #3b82f6; background: #f8fafc; }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.stat-card { background: white; border-radius: 14px; padding: 18px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); text-align: center; }
+.stat-card .stat-value { font-size: 2em; font-weight: 700; line-height: 1.2; }
+.stat-card .stat-label { font-size: 0.82em; color: #64748b; margin-top: 4px; }
+.stat-card.good .stat-value { color: #059669; }
+.stat-card.warn .stat-value { color: #dc2626; }
+.stat-card.info .stat-value { color: #3b82f6; }
+.stat-card.neutral .stat-value { color: #0f172a; }
+
+.controls-row {
+    display: flex; gap: 12px; align-items: center; margin-bottom: 20px; flex-wrap: wrap;
+    background: white; padding: 16px 20px; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.controls-row label { font-weight: 600; font-size: 0.9em; color: #475569; white-space: nowrap; }
+.controls-row select {
+    padding: 8px 14px; border: 2px solid #e2e8f0; border-radius: 10px; font-size: 0.9em;
+    background: white; min-width: 220px; cursor: pointer;
+}
+.controls-row select:focus { outline: none; border-color: #3b82f6; }
+.filter-badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 4px 10px; border-radius: 6px; font-size: 0.78em; font-weight: 600;
+    cursor: pointer; transition: all 0.2s; border: 1px solid transparent;
+}
+.filter-badge.active { border-color: currentColor; }
+.filter-badge.all { background: #e2e8f0; color: #475569; }
+.filter-badge.ok { background: #d1fae5; color: #059669; }
+.filter-badge.issue { background: #fee2e2; color: #dc2626; }
+
+.lesson-detail { background: white; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); overflow: hidden; }
+.lesson-summary-bar {
+    display: flex; align-items: center; gap: 16px; padding: 16px 20px;
+    border-bottom: 1px solid #f1f5f9; flex-wrap: wrap;
+}
+.lesson-summary-bar .lesson-title { font-size: 1.1em; font-weight: 700; }
+.lesson-summary-bar .lesson-meta { font-size: 0.82em; color: #64748b; }
+.badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 2px 10px; border-radius: 20px; font-size: 0.78em; font-weight: 600;
+}
+.badge-green { background: #d1fae5; color: #059669; }
+.badge-red { background: #fee2e2; color: #dc2626; }
+.badge-yellow { background: #fef3c7; color: #d97706; }
+.badge-gray { background: #f1f5f9; color: #94a3b8; }
+.badge-blue { background: #dbeafe; color: #3b82f6; }
+.badge-purple { background: #ede9fe; color: #7c3aed; }
+
+.card-table { width: 100%; border-collapse: collapse; }
+.card-table th {
+    padding: 10px 14px; text-align: left; font-size: 0.78em; font-weight: 600;
+    color: #64748b; background: #f8fafc; border-bottom: 1px solid #e2e8f0;
+    position: sticky; top: 0; white-space: nowrap;
+}
+.card-table td { padding: 10px 14px; font-size: 0.85em; border-bottom: 1px solid #f1f5f9; vertical-align: middle; }
+.card-table tr:hover td { background: #f8fafc; }
+.card-table tr.issue td { background: #fef2f2; }
+.card-table tr.issue:hover td { background: #fee2e2; }
+.card-en { font-weight: 600; color: #0f172a; max-width: 300px; }
+.card-cn { color: #d97706; max-width: 200px; font-size: 0.92em; }
+.card-img-thumb {
+    width: 60px; height: 45px; object-fit: cover; border-radius: 6px;
+    border: 1px solid #e2e8f0; display: block; cursor: pointer;
+}
+.card-img-thumb:hover { transform: scale(1.8); z-index: 10; position: relative; box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+.card-img-name { font-size: 0.72em; color: #64748b; font-family: monospace; margin-top: 2px; }
+.card-audio-name { font-size: 0.78em; color: #64748b; font-family: monospace; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.status-icon { font-size: 1.1em; }
+.play-audio-btn {
+    background: #e0f2fe; color: #0284c7; border: 1px solid #bae6fd;
+    font-size: 0.82em; padding: 1px 8px; border-radius: 4px;
+    cursor: pointer; transition: all 0.15s; line-height: 1.5; vertical-align: middle;
+}
+.play-audio-btn:hover { background: #0284c7; color: white; border-color: #0284c7; }
+
+.loading { text-align: center; padding: 80px 20px; color: #64748b; }
+.loading .spinner { width: 40px; height: 40px; border: 4px solid #e2e8f0; border-top-color: #3b82f6; border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 16px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.progress-bar { height: 6px; border-radius: 3px; background: #e2e8f0; overflow: hidden; margin: 8px 0 4px; }
+.progress-bar .fill { height: 100%; border-radius: 3px; transition: width 0.5s; }
+.progress-bar .fill.green { background: #059669; }
+.progress-bar .fill.red { background: #dc2626; }
+.empty-state { text-align: center; padding: 60px 20px; color: #94a3b8; }
+.empty-state .big-icon { font-size: 3em; margin-bottom: 12px; }
+
+/* 数据质量区域 */
+.quality-section { margin-bottom: 24px; }
+.quality-section h3 {
+    font-size: 1.1em; font-weight: 700; margin-bottom: 16px;
+    display: flex; align-items: center; gap: 8px;
+}
+.quality-card { background: white; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); overflow: hidden; margin-bottom: 16px; }
+.quality-card-header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 20px; border-bottom: 1px solid #f1f5f9; flex-wrap: wrap; gap: 8px;
+}
+.quality-card-header h4 { font-size: 1em; display: flex; align-items: center; gap: 8px; }
+.quality-card-body { padding: 0; overflow-x: auto; }
+.quality-table { width: 100%; border-collapse: collapse; }
+.quality-table th {
+    padding: 10px 14px; text-align: left; font-size: 0.78em; font-weight: 600;
+    color: #64748b; background: #f8fafc; border-bottom: 1px solid #e2e8f0;
+}
+.quality-table td { padding: 10px 14px; font-size: 0.85em; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+.quality-table tr:hover td { background: #f8fafc; }
+.issue-highlight { background: #fef3c7; color: #92400e; padding: 1px 6px; border-radius: 4px; font-weight: 700; }
+.word-error { color: #dc2626; font-weight: 700; text-decoration: underline wavy #dc2626; }
+.qa-lesson-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; padding: 16px 20px;
+}
+.qa-lesson-item {
+    background: #ede9fe; color: #6d28d9; padding: 6px 12px;
+    border-radius: 8px; font-size: 0.82em; font-weight: 600; text-align: center;
+}
+
+/* Toast 通知 */
+.toast-container { position: fixed; top: 20px; right: 20px; z-index: 9999; display: flex; flex-direction: column; gap: 8px; }
+.toast {
+    padding: 12px 20px; border-radius: 10px; font-size: 0.88em; font-weight: 600;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15); animation: slideIn 0.3s ease;
+    max-width: 400px; word-break: break-all;
+}
+.toast.success { background: #059669; color: white; }
+.toast.error { background: #dc2626; color: white; }
+.toast.info { background: #3b82f6; color: white; }
+@keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+/* 图片编辑 */
+.img-select {
+    width: 100%; max-width: 180px; padding: 2px 4px; border: 2px solid #e2e8f0;
+    border-radius: 6px; font-size: 0.72em; font-family: monospace; color: #0f172a;
+    background: #f8fafc; cursor: pointer;
+}
+.img-select:focus { outline: none; border-color: #3b82f6; background: white; }
+.img-select.dirty { border-color: #d97706; background: #fffbeb; }
+.img-preview {
+    width: 60px; height: 45px; object-fit: cover; border-radius: 4px;
+    border: 1px solid #e2e8f0; margin-top: 4px; display: none; cursor: pointer;
+}
+.img-preview.visible { display: block; }
+
+/* 编辑操作栏 */
+.edit-bar {
+    margin-bottom: 20px; background: #fffbeb; padding: 12px 20px; border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06); display: none;
+    align-items: center; gap: 12px; flex-wrap: wrap;
+}
+.edit-bar.visible { display: flex; }
+.edit-bar .edit-hint { font-size: 0.82em; color: #92400e; font-weight: 600; }
+.edit-bar .btn-save { background: #d97706; color: white; }
+.edit-bar .btn-save:hover { background: #b45309; }
+.edit-bar .btn-sync { background: #7c3aed; color: white; }
+.edit-bar .btn-sync:hover { background: #6d28d9; }
+.edit-bar .btn-save:disabled, .edit-bar .btn-sync:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.audio-select {
+    width: 100%; max-width: 200px; padding: 2px 4px; border: 2px solid #e2e8f0;
+    border-radius: 6px; font-size: 0.72em; font-family: monospace; color: #0f172a;
+    background: #f8fafc; cursor: pointer;
+}
+.audio-select:focus { outline: none; border-color: #3b82f6; background: white; }
+.audio-select.dirty { border-color: #d97706; background: #fffbeb; }
+
+/* 闪卡预览弹窗 */
+.preview-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 9998; display: none; align-items: center; justify-content: center; }
+.preview-overlay.visible { display: flex; }
+.preview-modal { background: white; border-radius: 16px; max-width: 900px; width: 95%; max-height: 85vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+.preview-header { padding: 16px 24px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; }
+.preview-header h3 { font-size: 1.1em; color: #0f172a; }
+.preview-close { background: none; border: none; font-size: 1.4em; cursor: pointer; color: #64748b; padding: 4px 8px; border-radius: 6px; }
+.preview-close:hover { background: #f1f5f9; color: #0f172a; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; padding: 20px 24px; }
+.preview-card { border: 2px solid #e2e8f0; border-radius: 12px; overflow: hidden; background: #f8fafc; }
+.preview-card.missing { border-color: #fca5a5; background: #fef2f2; }
+.preview-card-img { width: 100%; height: 140px; object-fit: cover; border-bottom: 1px solid #e2e8f0; display: block; }
+.preview-card-img.missing { background: #fee2e2; display: flex; align-items: center; justify-content: center; color: #dc2626; font-size: 0.8em; }
+.preview-card-body { padding: 10px 12px; }
+.preview-card-en { font-weight: 700; font-size: 0.85em; color: #0f172a; margin-bottom: 4px; }
+.preview-card-cn { font-size: 0.8em; color: #d97706; margin-bottom: 4px; }
+.preview-card-audio { font-size: 0.7em; color: #64748b; }
+
+@media (max-width: 768px) {
+    .container { padding: 12px; }
+    .header { padding: 16px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .card-table th, .card-table td { padding: 8px 10px; }
+    .card-img-thumb { width: 40px; height: 30px; }
+}
+</style>
+</head>
+<body>
+<div class="toast-container" id="toast-container"></div>
+<div class="container">
+    <div class="header">
+        <h1>🔍 课程资源审核面板</h1>
+        <div class="header-actions">
+            <button class="btn btn-sync-header" id="btn-sync-header" onclick="syncFlashcards()" style="background:#7c3aed;color:white;">同步到复习闪卡</button>
+            <button class="btn" onclick="exportOfflineReview()" style="background:#059669;color:white;">导出离线对照表</button>
+            <a href="/" class="back-link">← 返回学习系统</a>
+            <button class="btn btn-primary" onclick="switchTab('resources'); loadData()">🔄 刷新</button>
+        </div>
+    </div>
+
+    <div class="tab-bar" id="tabBar">
+        <button class="tab-btn active" data-tab="resources" onclick="switchTab('resources')">📋 课程资源审核</button>
+        <button class="tab-btn" data-tab="quality" onclick="switchTab('quality'); loadQualityData()">🔎 数据质量检查</button>
+    </div>
+
+    <div id="tab-resources" class="tab-content active">
+        <div id="stats-area"></div>
+        <div id="controls-area"></div>
+        <div class="edit-bar" id="edit-bar">
+            <span class="edit-hint" id="edit-hint">有 0 项未保存的修改</span>
+            <button class="btn btn-save" id="btn-save-edits" onclick="saveChanges()">保存修改</button>
+        </div>
+        <div id="detail-area">
+            <div class="loading" id="loading-state">
+                <div class="spinner"></div>
+                <div>正在加载课程资源数据...</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab-quality" class="tab-content">
+        <div id="quality-area">
+            <div class="empty-state">
+                <div class="big-icon">🔎</div>
+                <div>点击"数据质量检查"标签以加载检查结果</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="preview-overlay" id="preview-overlay" onclick="if(event.target===this)closeCardPreview()">
+    <div class="preview-modal">
+        <div class="preview-header">
+            <h3 id="preview-title">闪卡预览</h3>
+            <button class="preview-close" onclick="closeCardPreview()">✕</button>
+        </div>
+        <div class="preview-grid" id="preview-grid"></div>
+    </div>
+</div>
+
+<script>
+var allData = null;
+var currentFilter = 'all';
+var qualityData = null;
+var pendingEdits = {};
+var currentLessonId = null;
+var courseAudioFiles = {};
+var imageFiles = null;
+
+function switchTab(name) {
+    document.querySelectorAll('.tab-content').forEach(function(el) { el.classList.remove('active'); });
+    document.querySelectorAll('.tab-btn').forEach(function(btn) { btn.classList.remove('active'); });
+    document.getElementById('tab-' + name).classList.add('active');
+    document.querySelector('.tab-btn[data-tab="' + name + '"]').classList.add('active');
+    if (name === 'resources' && !allData) loadData();
+}
+
+async function loadData() {
+    var area = document.getElementById('detail-area');
+    area.innerHTML = '<div class="loading"><div class="spinner"></div><div>正在加载课程资源数据...</div></div>';
+    document.getElementById('stats-area').innerHTML = '';
+    document.getElementById('controls-area').innerHTML = '';
+    try {
+        var resp = await fetch('/api/checkResources', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}'
+        });
+        var result = await resp.json();
+        if (!result.success) throw new Error(result.message || '请求失败');
+        allData = result.data;
+        renderStats(allData.stats);
+        renderControls(allData.lessons);
+        renderLessonDetail(allData.lessons, null);
+    } catch (e) {
+        area.innerHTML = '<div class="empty-state" style="color:#dc2626;">❌ 加载失败: ' + e.message + '</div>';
+    }
+}
+
+function renderStats(stats) {
+    var area = document.getElementById('stats-area');
+    var imgPct = stats.totalCards > 0 ? Math.round(stats.imagesOk / stats.totalCards * 100) : 0;
+    var audioPct = stats.totalCards > 0 ? Math.round(stats.audioOk / stats.totalCards * 100) : 0;
+    area.innerHTML = '<div class="stats-grid">' +
+        '<div class="stat-card neutral"><div class="stat-value">' + stats.totalLessons + '</div><div class="stat-label">📚 课程总数</div></div>' +
+        '<div class="stat-card neutral"><div class="stat-value">' + stats.totalCards + '</div><div class="stat-label">🃏 卡片总数</div></div>' +
+        '<div class="stat-card ' + (stats.imagesMissing === 0 ? 'good' : 'warn') + '"><div class="stat-value">' + stats.imagesOk + '/' + stats.totalCards + '</div><div class="stat-label">🖼️ 图片存在 (' + imgPct + '%)</div>' +
+            (stats.imagesMissing > 0 ? '<div class="progress-bar"><div class="fill green" style="width:' + imgPct + '%"></div></div><div style="font-size:0.72em;color:#dc2626;">缺失 ' + stats.imagesMissing + ' 张</div>' : '<div class="progress-bar"><div class="fill green" style="width:100%"></div></div>') +
+        '</div>' +
+        '<div class="stat-card ' + (stats.audioMissing === 0 ? 'good' : 'warn') + '"><div class="stat-value">' + stats.audioOk + '/' + stats.totalCards + '</div><div class="stat-label">🔊 音频存在 (' + audioPct + '%)</div>' +
+            (stats.audioMissing > 0 ? '<div class="progress-bar"><div class="fill green" style="width:' + audioPct + '%"></div></div><div style="font-size:0.72em;color:#dc2626;">缺失 ' + stats.audioMissing + ' 个</div>' : '<div class="progress-bar"><div class="fill green" style="width:100%"></div></div>') +
+        '</div>' +
+    '</div>';
+}
+
+function getSortedIds(lessons) {
+    var ids = Object.keys(lessons).map(Number).sort(function(a,b) { return a-b; });
+    if (currentFilter === 'ok') {
+        return ids.filter(function(id) { return !lessons[id].cards.some(function(c) { return !c.imgExists || !c.audioExists; }); });
+    }
+    if (currentFilter === 'issue') {
+        return ids.filter(function(id) { return lessons[id].cards.some(function(c) { return !c.imgExists || !c.audioExists; }); });
+    }
+    return ids;
+}
+
+function navigateLesson(dir, jumpIssue) {
+    if (!allData) return;
+    var ids = getSortedIds(allData.lessons);
+    if (ids.length === 0) return;
+    var sel = document.getElementById('lesson-select');
+    var curId = sel && sel.value ? parseInt(sel.value, 10) : null;
+    var idx = curId ? ids.indexOf(curId) : -1;
+    if (idx === -1) { renderLessonDetail(allData.lessons, ids[0]); return; }
+    var nextIdx = idx + dir;
+    if (nextIdx < 0) nextIdx = ids.length - 1;
+    if (nextIdx >= ids.length) nextIdx = 0;
+    renderLessonDetail(allData.lessons, ids[nextIdx]);
+}
+
+function renderControls(lessons) {
+    var area = document.getElementById('controls-area');
+    var ids = Object.keys(lessons).map(Number).sort(function(a,b) { return a-b; });
+    var optionsHtml = ids.map(function(id) {
+        var l = lessons[id];
+        var hasIssue = l.cards.some(function(c) { return !c.imgExists || !c.audioExists; });
+        return '<option value="' + id + '">L' + id + ' ' + (l.title || '').replace(/^0*/, '') + (hasIssue ? ' ⚠️' : ' ✅') + '</option>';
+    }).join('');
+    var issueCount = ids.filter(function(id) { return lessons[id].cards.some(function(c) { return !c.imgExists || !c.audioExists; }); }).length;
+    var okCount = ids.length - issueCount;
+    area.innerHTML = '<div class="controls-row">' +
+        '<label>选择课程：</label>' +
+        '<select id="lesson-select" onchange="onLessonChange()">' +
+            '<option value="">-- 请选择课程 --</option>' + optionsHtml +
+        '</select>' +
+        '<span style="color:#e2e8f0;">|</span>' +
+        '<span class="filter-badge all ' + (currentFilter === 'all' ? 'active' : '') + '" onclick="setFilter(\'all\')">全部 ' + ids.length + '</span>' +
+        '<span class="filter-badge ok ' + (currentFilter === 'ok' ? 'active' : '') + '" onclick="setFilter(\'ok\')">✅ 完整 ' + okCount + '</span>' +
+        '<span class="filter-badge issue ' + (currentFilter === 'issue' ? 'active' : '') + '" onclick="setFilter(\'issue\')">❌ 有问题 ' + issueCount + '</span>' +
+        '<span style="font-size:0.75em;color:#94a3b8;margin-left:8px;">⌨ ↑↓ 切换课程 · Ctrl+↑↓ 跳至问题课</span>' +
+    '</div>';
+}
+
+function setFilter(filter) {
+    currentFilter = filter;
+    renderControls(allData.lessons);
+    var sel = document.getElementById('lesson-select');
+    if (sel) sel.value = '';
+    renderLessonDetail(allData.lessons, null);
+}
+
+function onLessonChange() {
+    var sel = document.getElementById('lesson-select');
+    if (!sel.value) { renderLessonDetail(allData.lessons, null); return; }
+    renderLessonDetail(allData.lessons, sel.value);
+}
+
+function renderLessonDetail(lessons, selectedId) {
+    currentLessonId = selectedId;
+    var area = document.getElementById('detail-area');
+    var ids = Object.keys(lessons).map(Number).sort(function(a,b) { return a-b; });
+    var filteredIds = currentFilter === 'all' ? ids :
+        currentFilter === 'ok' ? ids.filter(function(id) { return !lessons[id].cards.some(function(c) { return !c.imgExists || !c.audioExists; }); }) :
+        ids.filter(function(id) { return lessons[id].cards.some(function(c) { return !c.imgExists || !c.audioExists; }); });
+    if (!selectedId) {
+        area.innerHTML = '<div class="empty-state"><div class="big-icon">👆</div><div>请从上方下拉菜单中选择课程查看详情<br><span style="font-size:0.85em;">当前筛选: ' +
+            (currentFilter === 'all' ? '全部' : currentFilter === 'ok' ? '✅ 完整' : '❌ 有问题') + ' (' + filteredIds.length + ' 课)</span></div>';
+        return;
+    }
+    var l = lessons[selectedId];
+    if (!l) { area.innerHTML = '<div class="empty-state">课程未找到</div>'; return; }
+    var allImgOk = l.cards.every(function(c) { return c.imgExists; });
+    var allAudioOk = l.cards.every(function(c) { return c.audioExists; });
+    var allOk = allImgOk && allAudioOk && l.hasReviewCards && l.hasFlashcards;
+    var hasMapping = l.hasMapping;
+    var hasQA = l.cards.some(function(c) { return c.isQA; });
+
+    var h = '<div class="lesson-detail">';
+    h += '<div class="lesson-summary-bar">' +
+        '<div class="lesson-title">L' + selectedId + ' ' + l.title + '</div>' +
+        '<span class="badge ' + (l.type === 'sentence_pattern' ? 'badge-blue' : 'badge-yellow') + '">' + l.type + '</span>' +
+        (hasQA ? '<span class="badge badge-purple">🔄 Q&A 配对</span>' : '') +
+        (allOk ? '<span class="badge badge-green">✅ 全部完整</span>' : '<span class="badge badge-red">❌ 存在缺失</span>') +
+        '<span class="lesson-meta">' + l.cardCount + ' 张卡片</span>' +
+        '<button class="btn btn-sm" style="background:#7c3aed;color:white;margin-left:auto;" onclick="openCardPreview()">预览闪卡</button>' +
+    '</div>';
+    h += '<div style="display:flex;gap:16px;padding:12px 20px;flex-wrap:wrap;background:#f8fafc;border-bottom:1px solid #f1f5f9;">' +
+        '<span class="badge ' + (hasMapping ? 'badge-green' : 'badge-red') + '">📋 course_mapping: ' + (hasMapping ? '✅' : '❌') + '</span>' +
+        '<span class="badge ' + (l.hasReviewCards ? 'badge-green' : 'badge-red') + '">🃏 review-cards: ' + (l.hasReviewCards ? '✅' : '❌') + '</span>' +
+        '<span class="badge ' + (l.hasFlashcards ? 'badge-green' : 'badge-red') + '">📄 flashcards.json: ' + (l.hasFlashcards ? '✅' : '❌') + '</span>' +
+        '<span class="badge ' + (l.videoExists === null ? 'badge-gray' : l.videoExists ? 'badge-green' : 'badge-red') + '">🎬 视频: ' + (l.videoExists === null ? 'N/A' : l.videoExists ? '✅' : '❌') + '</span>' +
+        '<span class="badge ' + (l.audioOriginal ? 'badge-green' : 'badge-red') + '">🔊 原声: ' + (l.audioOriginal ? '✅ (' + l.audioOriginalFiles + ')' : '❌') + '</span>' +
+        '<span class="badge ' + (l.audioTeacher ? 'badge-green' : 'badge-red') + '">👩‍🏫 老师: ' + (l.audioTeacher ? '✅ (' + l.audioTeacherFiles + ')' : '❌') + '</span>' +
+    '</div>';
+    h += '<div style="overflow-x:auto;"><table class="card-table">';
+    h += '<thead><tr><th>#</th><th>英文</th><th>中文</th><th>图片</th><th>音频</th><th>类型</th><th>r-cards</th><th>flashcards</th></tr></thead><tbody>';
+    l.cards.forEach(function(c, idx) {
+        var rowClass = (!c.imgExists || !c.audioExists) ? 'issue' : '';
+        var editKey = selectedId + '-' + idx;
+        var isDirty = pendingEdits['img-' + editKey] !== undefined;
+        var imgFileName = isDirty ? pendingEdits['img-' + editKey] : (c.imgFile || '');
+        var imgHtml = (c.imgUrl && (c.imgExists || isDirty))
+            ? '<img src="' + c.imgUrl + '" class="card-img-thumb" onerror="this.style.display=\'none\'" title="' + c.imgFile + '">'
+            : '<span class="status-icon">❌</span>';
+        var imgSelectHtml = '<select class="img-select' + (isDirty ? ' dirty' : '') + '" ' +
+            'data-lesson="' + selectedId + '" data-card="' + idx + '" ' +
+            'data-img-file="' + escHtml(c.imgFile || '') + '" ' +
+            'onchange="onImageSelect(this)">' +
+            '<option value="" ' + (c.imgFile ? '' : 'selected') + '>-- 选择图片 --</option>' +
+        '</select>';
+        var imgPreviewHtml = '<img class="img-preview" data-preview-lesson="' + selectedId + '" data-preview-card="' + idx + '" ' +
+            'onclick="var t=this;t.style.transform=t.style.transform?\'\':\'scale(2.5)\'" ' +
+            'title="点击放大">';
+        var audioEditKey = 'aud-' + editKey;
+        var isAudioDirty = pendingEdits[audioEditKey] !== undefined;
+        var audioSelectHtml = '<select class="audio-select' + (isAudioDirty ? ' dirty' : '') + '" ' +
+            'data-lesson="' + selectedId + '" data-card="' + idx + '" ' +
+            'data-audio-path="' + encodeURIComponent(c.audioFilePath || '') + '" ' +
+            'data-audio-file="' + escHtml(c.audioFile || '') + '" ' +
+            'data-audio-source="' + escHtml(c.audioSource || '') + '" ' +
+            'onchange="onAudioSelect(this)">' +
+            '<option value="" data-src="" ' + (c.audioFile ? '' : 'selected') + '>-- 自动匹配 --</option>' +
+        '</select>';
+        var hasAudioNew = c.audio && c.audio.paths && c.audio.paths.length > 0;
+        var hasAudioOld = !!c.audioFilePath;
+        var hasAudio = hasAudioNew || hasAudioOld;
+
+        var audioPlayBtn = '';
+        if (hasAudioNew) {
+            audioPlayBtn = '<button class="play-audio-btn" data-audio-paths="' + escHtml(JSON.stringify(c.audio.paths)) + '" title="播放音频">▶</button> ';
+        } else if (hasAudioOld) {
+            audioPlayBtn = '<button class="play-audio-btn" data-audio-path="' + encodeURIComponent(c.audioFilePath || '') + '" title="播放音频">▶</button> ';
+        }
+        var audioSourceLabel = '';
+        var audioFileCountTag = '';
+        if (c.audio && c.audio.files && c.audio.files.length > 0) {
+            audioSourceLabel = c.audio.source || '';
+            audioFileCountTag = c.audio.files.length > 1 ? ' (' + c.audio.files.length + ' files)' : '';
+            var fileListHtml = c.audio.files.map(function(f) {
+                return '<span style="display:block;font-size:0.65em;color:#94a3a8;margin-left:8px;">- ' + escHtml(f) + '</span>';
+            }).join('');
+        }
+        var audioSourceTag = (c.audio && c.audio.source) || c.audioFile
+            ? '<div style="font-size:0.7em;color:#94a3a8;">' + escHtml(audioSourceLabel) + audioFileCountTag + (c.audio && c.audio.files ? fileListHtml : (c.audioFuzzy ? ' 模糊' : '')) + '</div>'
+            : '';
+        var audioHtml = hasAudio
+            ? '<span class="status-icon">' + (c.audioExists ? '✅' : '❌') + '</span> ' + audioPlayBtn + audioSelectHtml + audioSourceTag
+            : '<span class="status-icon">⏭️</span> ' + audioSelectHtml + '<span style="font-size:0.78em;color:#94a3a8;">无匹配</span>';
+        h += '<tr class="' + rowClass + '">' +
+            '<td>' + (idx + 1) + '</td>' +
+            '<td><div class="card-en">' + escHtml(c.en) + '</div></td>' +
+            '<td><div class="card-cn">' + escHtml(c.cn || '-') + '</div></td>' +
+            '<td>' + imgHtml + imgSelectHtml + imgPreviewHtml + '</td>' +
+            '<td>' + audioHtml + '</td>' +
+            '<td>' + (c.isQA ? '<span class="badge badge-purple" style="font-size:0.7em;">Q&A</span>' : '<span style="font-size:0.78em;color:#94a3a8;">单句</span>') + '</td>' +
+            '<td><span class="status-icon">' + (c.inReviewCards ? '✅' : '❌') + '</span></td>' +
+            '<td><span class="status-icon">' + (c.inFlashcards ? '✅' : '❌') + '</span></td>' +
+        '</tr>';
+    });
+    h += '</tbody></table></div></div>';
+    area.innerHTML = h;
+    var sel = document.getElementById('lesson-select');
+    if (sel) sel.value = String(selectedId);
+    loadImageSelects(selectedId);
+    loadAudioSelects(selectedId);
+}
+
+function escHtml(s) {
+    if (!s) return '';
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+var checkAudioPaths = [];
+var checkAudioIndex = 0;
+var checkAudioEl = null;
+
+function playCheckAudio(filePaths) {
+    if (!filePaths) return;
+    if (checkAudioEl) {
+        try { checkAudioEl.pause(); checkAudioEl.remove(); } catch(e) {}
+        checkAudioEl = null;
+    }
+    if (!Array.isArray(filePaths)) filePaths = [filePaths];
+    if (filePaths.length === 0) return;
+    checkAudioPaths = filePaths;
+    checkAudioIndex = 0;
+    playNextCheckAudio();
+}
+
+function playNextCheckAudio() {
+    if (checkAudioIndex >= checkAudioPaths.length) {
+        checkAudioPaths = [];
+        return;
+    }
+    var filePath = checkAudioPaths[checkAudioIndex];
+    checkAudioIndex++;
+    fetch('/api/serveAudio', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ path: filePath })
+    }).then(function(r) {
+        if (!r.ok) { playNextCheckAudio(); return; }
+        return r.blob();
+    }).then(function(blob) {
+        if (!blob) return;
+        var url = URL.createObjectURL(blob);
+        var el = document.createElement('audio');
+        el.style.display = 'none';
+        el.src = url;
+        el.addEventListener('ended', function() { URL.revokeObjectURL(url); playNextCheckAudio(); });
+        el.addEventListener('error', function() { URL.revokeObjectURL(url); playNextCheckAudio(); });
+        el.play().catch(function(e) { URL.revokeObjectURL(url); playNextCheckAudio(); });
+        document.body.appendChild(el);
+        checkAudioEl = el;
+    }).catch(function(e) { playNextCheckAudio(); });
+}
+
+document.addEventListener('click', function(e) {
+    var btn = e.target.closest('.play-audio-btn');
+    if (!btn) return;
+    e.stopPropagation();
+    var pathsAttr = btn.getAttribute('data-audio-paths');
+    if (pathsAttr) {
+        playCheckAudio(JSON.parse(pathsAttr));
+    } else {
+        var path = btn.getAttribute('data-audio-path');
+        if (path) playCheckAudio(decodeURIComponent(path));
+    }
+});
+
+function onImageSelect(select) {
+    var lessonId = select.getAttribute('data-lesson');
+    var cardIdx = select.getAttribute('data-card');
+    var key = 'img-' + lessonId + '-' + cardIdx;
+    var originalFile = select.getAttribute('data-img-file') || '';
+    if (select.value === '') {
+        if (originalFile) {
+            pendingEdits[key] = null;
+            select.classList.add('dirty');
+        } else {
+            delete pendingEdits[key];
+            select.classList.remove('dirty');
+        }
+    } else {
+        if (select.value === originalFile) {
+            delete pendingEdits[key];
+            select.classList.remove('dirty');
+        } else {
+            pendingEdits[key] = select.value;
+            select.classList.add('dirty');
+        }
+    }
+    updateImagePreview(select);
+    updateEditBar();
+}
+
+function updateImagePreview(select) {
+    var lessonId = select.getAttribute('data-lesson');
+    var cardIdx = select.getAttribute('data-card');
+    var preview = document.querySelector('.img-preview[data-preview-lesson="' + lessonId + '"][data-preview-card="' + cardIdx + '"]');
+    if (!preview) return;
+    if (select.value) {
+        preview.src = '/kecheng/images/' + encodeURIComponent(select.value);
+        preview.classList.add('visible');
+    } else {
+        preview.classList.remove('visible');
+        preview.src = '';
+    }
+}
+
+async function fetchImageFiles() {
+    if (imageFiles) return imageFiles;
+    try {
+        var resp = await fetch('/api/listImages', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+        var result = await resp.json();
+        if (result.success) {
+            imageFiles = result.data.files;
+            return imageFiles;
+        }
+    } catch (e) { console.error('获取图片列表失败:', e); }
+    return [];
+}
+
+async function loadImageSelects(lessonId) {
+    var files = await fetchImageFiles();
+    var selects = document.querySelectorAll('.img-select[data-lesson="' + lessonId + '"]');
+    selects.forEach(function(select) {
+        var currentFile = select.getAttribute('data-img-file') || '';
+        var cardIdx = select.getAttribute('data-card');
+        var editKey = 'img-' + lessonId + '-' + cardIdx;
+        var hasOverride = pendingEdits[editKey] !== undefined && pendingEdits[editKey] !== null;
+        var ov = pendingEdits[editKey];
+        var isDirty = pendingEdits['img-' + lessonId + '-' + cardIdx] !== undefined;
+        select.classList.toggle('dirty', isDirty);
+
+        var optionsHtml = '<option value="" ' + (!currentFile && !hasOverride ? 'selected' : '') + '>-- 选择图片 --</option>';
+        files.forEach(function(f) {
+            var isSelected = false;
+            if (hasOverride && ov && ov === f) isSelected = true;
+            else if (!hasOverride && f === currentFile) isSelected = true;
+            optionsHtml += '<option value="' + escHtml(f) + '" ' + (isSelected ? 'selected' : '') + '>' + escHtml(f) + '</option>';
+        });
+        if (!files.length && currentFile) {
+            optionsHtml += '<option value="' + escHtml(currentFile) + '" selected>' + escHtml(currentFile) + '</option>';
+        }
+        select.innerHTML = optionsHtml;
+
+        var preview = document.querySelector('.img-preview[data-preview-lesson="' + lessonId + '"][data-preview-card="' + cardIdx + '"]');
+        if (preview && currentFile) {
+            preview.src = '/kecheng/images/' + encodeURIComponent(currentFile);
+            preview.classList.add('visible');
+        }
+    });
+}
+
+async function fetchCourseAudioFiles(lessonId) {
+    if (courseAudioFiles[lessonId]) return courseAudioFiles[lessonId];
+    try {
+        var resp = await fetch('/api/getCourseAudioFiles', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ lessonId: lessonId })
+        });
+        var result = await resp.json();
+        if (result.success) {
+            courseAudioFiles[lessonId] = result.data;
+            return result.data;
+        }
+    } catch (e) {
+        console.error('获取音频文件列表失败:', e);
+    }
+    return null;
+}
+
+async function loadAudioSelects(lessonId) {
+    var audioData = await fetchCourseAudioFiles(lessonId);
+    var selects = document.querySelectorAll('.audio-select[data-lesson="' + lessonId + '"]');
+    selects.forEach(function(select) {
+        var currentFile = select.getAttribute('data-audio-file') || '';
+        var currentSource = select.getAttribute('data-audio-source') || '';
+        var cardIdx = select.getAttribute('data-card');
+        var editKey = 'aud-' + lessonId + '-' + cardIdx;
+        var hasOverride = pendingEdits[editKey] !== undefined && pendingEdits[editKey] !== null;
+        var ov = pendingEdits[editKey];
+        var optionsHtml = '<option value="" data-src="" ' + (!currentFile && !hasOverride ? 'selected' : '') + '>-- 自动匹配 --</option>';
+        if (audioData) {
+            ['audio_original', 'audio_teacher'].forEach(function(src) {
+                var group = audioData[src];
+                if (!group || !group.files) return;
+                var srcLabel = src === 'audio_teacher' ? '老师' : '原音';
+                group.files.forEach(function(f) {
+                    var isSelected = false;
+                    if (hasOverride && ov && ov.audioFile === f && ov.audioSource === src) isSelected = true;
+                    else if (!hasOverride && f === currentFile && src === currentSource) isSelected = true;
+                    optionsHtml += '<option value="' + escHtml(f) + '" data-src="' + src + '" ' + (isSelected ? 'selected' : '') + '>[' + srcLabel + '] ' + escHtml(f) + '</option>';
+                });
+            });
+            if (audioData._overrides) {
+                Object.keys(audioData._overrides).forEach(function(ci) {
+                    var ovr = audioData._overrides[ci];
+                    if (!ovr || String(ci) !== cardIdx) return;
+                    var optVal = ovr.audioFile;
+                    if (!optVal) return;
+                    var srcLabel2 = ovr.audioSource === 'audio_teacher' ? '老师' : '原音';
+                    var exists = false;
+                    ['audio_original', 'audio_teacher'].forEach(function(src) {
+                        var g = audioData[src];
+                        if (g && g.files && g.files.indexOf(optVal) !== -1) exists = true;
+                    });
+                    if (!exists) {
+                        optionsHtml += '<option value="' + escHtml(optVal) + '" data-src="' + (ovr.audioSource || 'audio_original') + '" selected>' + escHtml('[' + srcLabel2 + '] ' + optVal + ' (覆盖)') + '</option>';
+                    }
+                });
+            }
+        } else if (currentFile) {
+            optionsHtml += '<option value="' + escHtml(currentFile) + '" data-src="' + escHtml(currentSource) + '" selected>' + escHtml(currentFile) + '</option>';
+        }
+        select.innerHTML = optionsHtml;
+    });
+
+    var playBtns = document.querySelectorAll('.play-audio-btn[data-audio-path]');
+    playBtns.forEach(function(btn) {
+        var parentSelect = btn.parentElement ? btn.parentElement.querySelector('.audio-select') : null;
+        if (!parentSelect) return;
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            var sel = this.parentElement.querySelector('.audio-select');
+            var selectedOption = sel ? sel.selectedOptions[0] : null;
+            if (selectedOption && selectedOption.value) {
+                var src = selectedOption.getAttribute('data-src') || 'audio_original';
+                var lid = sel.getAttribute('data-lesson');
+                fetchCourseAudioFiles(lid).then(function(ad) {
+                    var group = ad ? ad[src] : null;
+                    var dirBase = group && group._dir ? group._dir : '';
+                    var filePath = dirBase + selectedOption.value;
+                    playCheckAudio(filePath);
+                });
+                return;
+            }
+            var path = btn.getAttribute('data-audio-path');
+            if (path) playCheckAudio(path);
+        });
+    });
+}
+
+function onAudioSelect(select) {
+    var lessonId = select.getAttribute('data-lesson');
+    var cardIdx = select.getAttribute('data-card');
+    var key = 'aud-' + lessonId + '-' + cardIdx;
+    var originalFile = select.getAttribute('data-audio-file') || '';
+    var originalSource = select.getAttribute('data-audio-source') || '';
+    if (select.value === '') {
+        if (originalFile) {
+            pendingEdits[key] = null;
+            select.classList.add('dirty');
+        } else {
+            delete pendingEdits[key];
+            select.classList.remove('dirty');
+        }
+    } else {
+        var selectedOption = select.selectedOptions[0];
+        var src = selectedOption.getAttribute('data-src') || '';
+        if (select.value === originalFile && src === originalSource) {
+            delete pendingEdits[key];
+            select.classList.remove('dirty');
+        } else {
+            pendingEdits[key] = { audioFile: select.value, audioSource: src };
+            select.classList.add('dirty');
+        }
+    }
+    updateEditBar();
+}
+
+function updateEditBar() {
+    var bar = document.getElementById('edit-bar');
+    var hint = document.getElementById('edit-hint');
+    var btnSave = document.getElementById('btn-save-edits');
+    var count = Object.keys(pendingEdits).length;
+    if (count > 0) {
+        bar.classList.add('visible');
+        hint.textContent = '有 ' + count + ' 项未保存的修改';
+        btnSave.disabled = false;
+    } else {
+        bar.classList.remove('visible');
+        hint.textContent = '有 0 项未保存的修改';
+    }
+}
+
+async function saveChanges() {
+    var keys = Object.keys(pendingEdits);
+    if (keys.length === 0) { showToast('没有需要保存的修改', 'info'); return; }
+    var btnSave = document.getElementById('btn-save-edits');
+    btnSave.disabled = true;
+    btnSave.textContent = '保存中...';
+    var successCount = 0;
+    var failCount = 0;
+
+    var imgKeys = keys.filter(function(k) { return k.indexOf('img-') === 0; });
+    var audKeys = keys.filter(function(k) { return k.indexOf('aud-') === 0; });
+
+    for (var i = 0; i < imgKeys.length; i++) {
+        var key = imgKeys[i];
+        var parts = key.replace('img-', '').split('-');
+        var lessonId = parts[0];
+        var cardIndex = parseInt(parts[1], 10);
+        var newImage = 'images/' + pendingEdits[key];
+        try {
+            var resp = await fetch('/api/updateCourseContent', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ lessonId: lessonId, cardIndex: cardIndex, newImage: newImage })
+            });
+            var result = await resp.json();
+            if (result.success) { successCount++; delete pendingEdits[key]; }
+            else { failCount++; console.error('图片保存失败:', key, result.message); }
+        } catch (e) { failCount++; console.error('图片保存异常:', key, e); }
+    }
+
+    for (var i = 0; i < audKeys.length; i++) {
+        var key = audKeys[i];
+        var parts = key.replace('aud-', '').split('-');
+        var lessonId = parts[0];
+        var cardIndex = parseInt(parts[1], 10);
+        var ov = pendingEdits[key];
+        var body = { lessonId: lessonId, cardIndex: cardIndex };
+        if (ov && ov.audioFile) {
+            body.audioFile = ov.audioFile;
+            body.audioSource = ov.audioSource || 'audio_original';
+        }
+        try {
+            var resp = await fetch('/api/setAudioOverride', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(body)
+            });
+            var result = await resp.json();
+            if (result.success) { successCount++; delete pendingEdits[key]; }
+            else { failCount++; console.error('音频覆盖保存失败:', key, result.message); }
+        } catch (e) { failCount++; console.error('音频覆盖保存异常:', key, e); }
+    }
+    btnSave.disabled = false;
+    btnSave.textContent = '保存修改';
+    if (failCount === 0) {
+        showToast('已保存 ' + successCount + ' 项修改', 'success');
+    } else {
+        showToast('已保存 ' + successCount + ' 项，' + failCount + ' 项失败', 'error');
+    }
+    updateEditBar();
+    var savedLessonId = currentLessonId;
+    loadData().then(function() {
+        if (savedLessonId && allData && allData.lessons[savedLessonId]) {
+            renderLessonDetail(allData.lessons, savedLessonId);
+        }
+    });
+}
+
+async function syncFlashcards() {
+    var dirtyCount = Object.keys(pendingEdits).length;
+    if (dirtyCount > 0) {
+        showToast('请先保存 ' + dirtyCount + ' 项修改，再同步', 'error');
+        return;
+    }
+    var btnSync = document.getElementById('btn-sync-header');
+    if (!btnSync) return;
+    btnSync.disabled = true;
+    btnSync.textContent = '同步中...';
+    try {
+        var resp = await fetch('/api/syncFlashcards', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({})
+        });
+        var result = await resp.json();
+        if (result.success) {
+            showToast('已同步 ' + result.syncedLessons + ' 课 ' + result.syncedCards + ' 张卡片到 flashcards.json', 'success');
+        } else {
+            showToast('同步失败: ' + (result.message || '未知错误'), 'error');
+        }
+    } catch (e) {
+        showToast('同步异常: ' + e.message, 'error');
+    }
+    btnSync.disabled = false;
+    btnSync.textContent = '同步到复习闪卡';
+}
+
+async function exportOfflineReview() {
+    var btn = event.target;
+    var origText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = '生成中...';
+    try {
+        var resp = await fetch('/api/exportOfflineReview', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({})
+        });
+        if (!resp.ok) {
+            showToast('导出失败: HTTP ' + resp.status, 'error');
+            return;
+        }
+        var blob = await resp.blob();
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'course-review-offline-check.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('离线对照表已下载，可发送到手机离线打开', 'success');
+    } catch (e) {
+        showToast('导出异常: ' + e.message, 'error');
+    }
+    btn.disabled = false;
+    btn.textContent = origText;
+}
+
+function showToast(message, type) {
+    var container = document.getElementById('toast-container');
+    var el = document.createElement('div');
+    el.className = 'toast ' + (type || 'info');
+    el.textContent = message;
+    container.appendChild(el);
+    setTimeout(function() {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.3s';
+        setTimeout(function() { if (el.parentNode) el.parentNode.removeChild(el); }, 300);
+    }, 3000);
+}
+
+function openCardPreview() {
+    if (!allData || !currentLessonId) return;
+    var l = allData.lessons[currentLessonId];
+    if (!l) return;
+    document.getElementById('preview-title').textContent = '闪卡预览 - L' + currentLessonId + ' ' + l.title;
+    var grid = document.getElementById('preview-grid');
+    var html = '';
+    l.cards.forEach(function(c, i) {
+        var imgSrc = c.imgUrl || '';
+        var imgTag = imgSrc
+            ? '<img src="' + imgSrc + '" class="preview-card-img" onerror="this.src=\'\';this.className=\'preview-card-img missing\';this.textContent=\'图片缺失\'" loading="lazy">'
+            : '<div class="preview-card-img missing">图片缺失</div>';
+        var hasAudioNew = c.audio && c.audio.files && c.audio.files.length > 0;
+        var audioTag = '';
+        if (hasAudioNew) {
+            var previewFilesHtml = c.audio.files.map(function(f) { return escHtml(f); }).join(', ');
+            audioTag = '<div class="preview-card-audio">' + escHtml(c.audio.source || '') + ': ' + previewFilesHtml + '</div>';
+        } else if (c.audioFile) {
+            audioTag = '<div class="preview-card-audio">' + (c.audioOverride ? '手动覆盖' : (c.audioSource || '').replace('audio_', '')) + ': ' + escHtml(c.audioFile) + '</div>';
+        } else {
+            audioTag = '<div class="preview-card-audio" style="color:#dc2626;">无音频</div>';
+        }
+        var hasAudio = hasAudioNew || !!c.audioFile;
+        html += '<div class="preview-card' + ((!c.imgExists || !hasAudio) ? ' missing' : '') + '">' +
+            imgTag +
+            '<div class="preview-card-body">' +
+                '<div class="preview-card-en">' + escHtml(c.en) + '</div>' +
+                '<div class="preview-card-cn">' + escHtml(c.cn || '-') + '</div>' +
+                audioTag +
+            '</div>' +
+        '</div>';
+    });
+    grid.innerHTML = html;
+    document.getElementById('preview-overlay').classList.add('visible');
+}
+
+function closeCardPreview() {
+    document.getElementById('preview-overlay').classList.remove('visible');
+}
+
+/* ========== 数据质量 ========== */
+
+var qualityLoaded = false;
+
+async function loadQualityData() {
+    if (qualityLoaded) return;
+    var area = document.getElementById('quality-area');
+    area.innerHTML = '<div class="loading"><div class="spinner"></div><div>正在扫描数据质量问题...</div></div>';
+    try {
+        var resp = await fetch('/api/checkDataQuality', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}'
+        });
+        var result = await resp.json();
+        if (!result.success) throw new Error(result.message || '请求失败');
+        qualityData = result.data;
+        renderQuality(qualityData);
+        qualityLoaded = true;
+    } catch (e) {
+        area.innerHTML = '<div class="empty-state" style="color:#dc2626;">❌ 扫描失败: ' + e.message + '</div>';
+    }
+}
+
+function renderQuality(data) {
+    var area = document.getElementById('quality-area');
+    var stats = data.stats;
+    var html = '';
+    html += '<div class="stats-grid">' +
+        '<div class="stat-card neutral"><div class="stat-value">' + stats.totalQALessons + '</div><div class="stat-label">🔄 Q&A 配对课程</div></div>' +
+        '<div class="stat-card warn"><div class="stat-value">' + stats.totalSpellingIssues + '</div><div class="stat-label">✏️ 拼写疑似错误</div></div>' +
+        '<div class="stat-card warn"><div class="stat-value">' + stats.totalFragmentAudioIssues + '</div><div class="stat-label">📁 片段式音频文件</div></div>' +
+    '</div>';
+
+    /* QA 课程列表 */
+    html += '<div class="quality-section"><h3>🔄 已自动配对的 Q&A 课程</h3>' +
+        '<div class="quality-card"><div class="quality-card-body">' +
+        '<div class="qa-lesson-grid">';
+    (data.qaLessons || []).forEach(function(l) {
+        html += '<div class="qa-lesson-item">L' + l.id + ' ' + (l.title || '').replace(/^0+/, '') + '</div>';
+    });
+    if (!data.qaLessons || data.qaLessons.length === 0) html += '<div class="empty-state" style="padding:20px;">没有 Q&A 课程</div>';
+    html += '</div></div></div>';
+
+    /* 拼写错误 */
+    html += '<div class="quality-section"><h3>✏️ 疑似拼写错误 <span style="font-size:0.8em;font-weight:400;color:#64748b;">（基于词库对比，可能包含词库未收录的正确单词）</span></h3>';
+    if (data.spellingIssues && data.spellingIssues.length > 0) {
+        html += '<div class="quality-card"><div class="quality-card-header"><h4>📝 共 ' + data.spellingIssues.length + ' 处</h4></div>' +
+            '<div class="quality-card-body"><table class="quality-table">' +
+            '<thead><tr><th>课程</th><th>单词</th><th>所在句子</th></tr></thead><tbody>';
+        data.spellingIssues.forEach(function(issue) {
+            var highlightedSentence = escHtml(issue.sentence).replace(
+                new RegExp('\\b(' + issue.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')\\b', 'gi'),
+                '<span class="word-error">$1</span>'
+            );
+            html += '<tr><td>L' + issue.lessonId + '</td><td><span class="issue-highlight">' + escHtml(issue.word) + '</span></td><td>' + highlightedSentence + '</td></tr>';
+        });
+        html += '</tbody></table></div></div>';
+    } else {
+        html += '<div class="quality-card"><div class="quality-card-body"><div class="empty-state">✅ 未发现拼写疑似错误</div></div></div>';
+    }
+    html += '</div>';
+
+    /* 片段音频 */
+    html += '<div class="quality-section"><h3>📁 疑似片段式音频文件 <span style="font-size:0.8em;font-weight:400;color:#64748b;">（文件名过短或不完整，可能无法匹配完整句子）</span></h3>';
+    if (data.fragmentAudioIssues && data.fragmentAudioIssues.length > 0) {
+        html += '<div class="quality-card"><div class="quality-card-header"><h4>🎵 共 ' + data.fragmentAudioIssues.length + ' 个</h4></div>' +
+            '<div class="quality-card-body"><table class="quality-table">' +
+            '<thead><tr><th>课程</th><th>音频文件</th><th>来源</th><th>单词数</th></tr></thead><tbody>';
+        data.fragmentAudioIssues.forEach(function(issue) {
+            html += '<tr><td>L' + issue.lessonId + '</td><td><span class="issue-highlight">' + escHtml(issue.audioFile) + '</span></td><td>' + issue.source.replace('audio_', '') + '</td><td>' + issue.wordCount + '</td></tr>';
+        });
+        html += '</tbody></table></div></div>';
+    } else {
+        html += '<div class="quality-card"><div class="quality-card-body"><div class="empty-state">✅ 未发现片段式音频文件</div></div></div>';
+    }
+    html += '</div>';
+
+    area.innerHTML = html;
+}
+
+loadData();
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') { closeCardPreview(); return; }
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
+    if (!allData) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+        e.preventDefault();
+        navigateLesson(1, e.ctrlKey || e.metaKey);
+    } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        navigateLesson(-1, e.ctrlKey || e.metaKey);
+    }
+});
+</script>
+</body>
+</html>

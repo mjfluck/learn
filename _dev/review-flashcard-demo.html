@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>听说闪卡 · 图片 + 英文原文</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(160deg, #faf5ff 0%, #f0f4ff 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+  }
+  .app {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* 顶部 */
+  .header { text-align: center; padding: 10px 0 12px; }
+  .header h1 { font-size: 20px; color: #6d28d9; font-weight: 800; }
+  .header p { font-size: 13px; color: #8b5cf6; margin-top: 2px; }
+
+  /* 课信息 */
+  .lesson-bar {
+    display: flex; align-items: center; gap: 10px;
+    background: #fff; border-radius: 16px; padding: 10px 16px;
+    margin-bottom: 12px; box-shadow: 0 2px 10px rgba(109,40,217,0.06);
+  }
+  .lesson-bar .num {
+    background: #6d28d9; color: #fff; width: 38px; height: 38px;
+    border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 14px; flex-shrink: 0;
+  }
+  .lesson-bar .name { flex: 1; font-weight: 700; font-size: 15px; color: #1e293b; }
+  .lesson-bar .review-num {
+    background: #fef3c7; color: #92400e; padding: 4px 12px;
+    border-radius: 10px; font-size: 12px; font-weight: 700; white-space: nowrap;
+  }
+
+  /* 进度 */
+  .progress-row {
+    display: flex; justify-content: space-between; font-size: 12px;
+    color: #6d28d9; font-weight: 600; margin-bottom: 4px; padding: 0 2px;
+  }
+  .progress-track {
+    height: 8px; background: rgba(109,40,217,0.10); border-radius: 4px;
+    overflow: hidden; margin-bottom: 12px;
+  }
+  .progress-fill {
+    height: 100%; background: linear-gradient(90deg, #6d28d9, #a78bfa);
+    border-radius: 4px; transition: width 0.5s ease;
+  }
+
+  /* 卡片 */
+  .card {
+    background: #fff; border-radius: 24px; padding: 24px;
+    box-shadow: 0 8px 32px rgba(109,40,217,0.08);
+    border: 2px solid rgba(109,40,217,0.06);
+    flex: 1; display: flex; flex-direction: column;
+  }
+
+  /* 图片 */
+  .image-area {
+    background: #f8f7ff; border-radius: 16px;
+    aspect-ratio: 16 / 9; display: flex; align-items: center;
+    justify-content: center; overflow: hidden; margin-bottom: 18px;
+    position: relative;
+  }
+  .image-area img {
+    width: 100%; height: 100%; object-fit: contain; border-radius: 16px;
+  }
+  .image-area .placeholder {
+    font-size: 56px; opacity: 0.4;
+  }
+
+  /* 英文文本 */
+  .text-area {
+    text-align: center; margin-bottom: 16px;
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .text-area .en-line {
+    font-size: 26px; font-weight: 700; color: #1e293b; line-height: 1.5;
+    padding: 2px 14px;
+  }
+  .text-area .en-line:not(:last-child) {
+    border-bottom: 1px dashed #ede9fe;
+    padding-bottom: 8px;
+  }
+  .text-area .en-line.single {
+    font-size: 28px;
+  }
+  .text-area .en-line.qa-question {
+    color: #1e293b;
+  }
+  .text-area .en-line.qa-answer {
+    color: #059669;
+    font-size: 22px;
+  }
+  .text-area .en-line.vocab-word {
+    font-size: 36px;
+    letter-spacing: 2px;
+  }
+
+  /* 播放 */
+  .play-area { text-align: center; margin-bottom: 14px; }
+  .play-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 16px 40px; border: none; border-radius: 60px;
+    font-size: 18px; font-weight: 700; cursor: pointer;
+    background: linear-gradient(135deg, #6d28d9, #8b5cf6); color: #fff;
+    box-shadow: 0 6px 20px rgba(109,40,217,0.25);
+    transition: all 0.15s; -webkit-tap-highlight-color: transparent;
+  }
+  .play-btn:active { transform: scale(0.95); }
+  .play-btn .icon { font-size: 24px; }
+  .play-btn.playing {
+    background: linear-gradient(135deg, #059669, #34d399);
+    box-shadow: 0 6px 20px rgba(5,150,105,0.25);
+  }
+  .play-btn.done {
+    background: linear-gradient(135deg, #d1d5db, #e5e7eb);
+    color: #9ca3af; box-shadow: none; cursor: default;
+  }
+
+  /* 重复计数 */
+  .repeat-area { text-align: center; margin-top: auto; padding-top: 8px; }
+  .repeat-area .label { font-size: 13px; color: #94a3b8; margin-bottom: 6px; }
+  .repeat-dots { display: flex; gap: 10px; justify-content: center; margin-bottom: 6px; }
+  .repeat-dot {
+    width: 36px; height: 36px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; transition: all 0.3s ease;
+  }
+  .repeat-dot.empty {
+    background: #f1f0ff; color: #c4b5fd; border: 2px dashed #ddd6fe;
+  }
+  .repeat-dot.done {
+    background: linear-gradient(135deg, #6d28d9, #a78bfa);
+    color: #fff; border: 2px solid transparent;
+    transform: scale(1.05); box-shadow: 0 2px 8px rgba(109,40,217,0.2);
+  }
+  .repeat-dot.current {
+    background: #fef3c7; color: #d97706;
+    border: 2px solid #fde68a; animation: pulse 1.2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+  }
+  .repeat-hint {
+    font-size: 13px; color: #8b5cf6; font-weight: 600; min-height: 20px;
+  }
+  .repeat-hint .highlight { color: #6d28d9; }
+
+  /* 底部 */
+  .bottom-area { display: flex; gap: 10px; margin-top: 12px; }
+  .bottom-btn {
+    flex: 1; padding: 14px; border: none; border-radius: 16px;
+    font-size: 15px; font-weight: 700; cursor: pointer;
+    transition: all 0.15s; background: #fff; color: #475569;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .bottom-btn:active { transform: scale(0.96); }
+  .bottom-btn:disabled { opacity: 0.3; cursor: not-allowed; transform: none; }
+  .bottom-btn.next-ready {
+    background: linear-gradient(135deg, #6d28d9, #8b5cf6); color: #fff;
+    box-shadow: 0 4px 14px rgba(109,40,217,0.20);
+  }
+  .bottom-btn.next-ready:active { transform: scale(0.96); }
+
+  /* 完成页 */
+  .complete {
+    background: #fff; border-radius: 24px; padding: 40px 24px;
+    text-align: center; box-shadow: 0 8px 32px rgba(109,40,217,0.08);
+  }
+  .complete .big-icon { font-size: 64px; margin-bottom: 12px; }
+  .complete h2 { font-size: 22px; color: #1e293b; }
+  .complete .sub { font-size: 14px; color: #6b7280; margin-top: 6px; }
+  .complete .stats { margin: 20px 0; }
+  .complete .stats .num { font-size: 36px; font-weight: 800; color: #6d28d9; }
+  .complete .stats .lbl { font-size: 13px; color: #9ca3af; }
+  .complete .btn-group { display: flex; gap: 10px; justify-content: center; }
+  .complete .btn-group button {
+    padding: 12px 28px; border: none; border-radius: 14px;
+    font-size: 15px; font-weight: 700; cursor: pointer; transition: all 0.15s;
+  }
+  .complete .btn-group button:active { transform: scale(0.95); }
+  .complete .btn-retry { background: linear-gradient(135deg, #6d28d9, #a78bfa); color: #fff; }
+  .complete .btn-next { background: #e2e8f0; color: #475569; }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="header">
+    <h1>🔊 听听读读</h1>
+    <p>看图片 → 读英文 → 听发音 → 跟读 5 遍</p>
+  </div>
+
+  <div class="lesson-bar" id="lessonBar">
+    <div class="num" id="lessonNum">L1</div>
+    <div class="name" id="lessonName">I am a...</div>
+    <div class="review-num" id="reviewBadge">第 1 次复习</div>
+  </div>
+
+  <div class="progress-row">
+    <span id="progressLabel">第 1 张</span>
+    <span id="progressCount">0 / 6</span>
+  </div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill" style="width:0%"></div>
+  </div>
+
+  <div id="cardArea">
+    <div class="card">
+      <div class="image-area">
+        <img id="cardImg" src="" alt="" style="display:none;" onload="onImgLoad()" onerror="onImgError()">
+        <div class="placeholder" id="imgPlaceholder">🖼️</div>
+      </div>
+
+      <div class="text-area" id="textArea">
+        <div class="en-line single" id="line0"></div>
+      </div>
+
+      <div class="play-area">
+        <button class="play-btn" id="playBtn" onclick="playAudio()">
+          <span class="icon">🔊</span>
+          <span id="playLabel">听发音</span>
+        </button>
+      </div>
+
+      <div class="repeat-area">
+        <div class="label">跟读次数</div>
+        <div class="repeat-dots" id="repeatDots">
+          <div class="repeat-dot current">1</div>
+          <div class="repeat-dot empty">2</div>
+          <div class="repeat-dot empty">3</div>
+          <div class="repeat-dot empty">4</div>
+          <div class="repeat-dot empty">5</div>
+        </div>
+        <div class="repeat-hint" id="repeatHint">🔊 按播放按钮，开始跟读第 <span class="highlight">1</span> 遍</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-area" id="bottomArea">
+    <button class="bottom-btn" id="prevBtn" onclick="prevCard()" disabled>← 上一张</button>
+    <button class="bottom-btn" id="nextBtn" onclick="nextCard()">下一张 →</button>
+  </div>
+</div>
+
+<script>
+// ====== 数据 ======
+// 每张卡 = 一张图片 + 该图片对应的所有英文文本
+// 不判断课型，只取英文原文显示
+const IMG_DIR = './KC-jichujuxing/images/';
+
+const DATA = {
+  // 句型课：1 行英文
+  1: {
+    name: "I am a...",
+    review: 1,
+    cards: [
+      { img: "img_1_1.png", en: ["I am a student."] },
+      { img: "img_1_2.png", en: ["I'm a boy."] },
+      { img: "img_1_3.png", en: ["I'm a cook."] },
+      { img: "img_1_4.png", en: ["I am a teacher."] },
+      { img: "img_1_5.png", en: ["I'm a doctor."] },
+      { img: "img_1_6.png", en: ["I'm a football player."] }
+    ]
+  },
+  // 问答课：2 行英文（问句 + 答句）
+  12: {
+    name: "Is it a...? Yes, it is.",
+    review: 1,
+    cards: [
+      { img: "img_12_1.png",  en: ["Is it a cat?", "Yes, it is."] },
+      { img: "img_12_2.png",  en: ["Is it a bag?", "Yes, it is."] },
+      { img: "img_12_3.png",  en: ["Is it a pen?", "Yes, it is."] },
+      { img: "img_12_4.png",  en: ["Is it a dog?", "Yes, it is."] },
+      { img: "img_12_5.png",  en: ["Is it a box?", "Yes, it is."] },
+      { img: "img_12_6.png",  en: ["Is it a cup?", "Yes, it is."] }
+    ]
+  },
+  // 问答课：问句 + 否定回答
+  32: {
+    name: "Are your parents...?",
+    review: 2,
+    cards: [
+      { img: "img_32_1.png", en: ["Are your parents lawyers?", "Yes, they are."] },
+      { img: "img_32_2.png", en: ["Are your parents managers?", "Yes, they are."] },
+      { img: "img_32_3.png", en: ["Are your parents strict with you?", "No, they aren't."] },
+      { img: "img_32_4.png", en: ["Are your parents patient?", "Yes, they are."] },
+      { img: "img_32_5.png", en: ["Are your parents vets?", "No, they aren't."] },
+      { img: "img_32_6.png", en: ["Are your parents shopkeepers?", "No, they aren't."] }
+    ]
+  },
+  // 词汇课：1 个单词（也有图片）
+  67: {
+    name: "词汇发音训练",
+    review: 1,
+    cards: [
+      { img: "img_67_1.png", en: ["ten"] },
+      { img: "img_67_2.png", en: ["enter"] },
+      { img: "img_67_3.png", en: ["send"] },
+      { img: "img_67_4.png", en: ["ill"] },
+      { img: "img_67_5.png", en: ["pill"] },
+      { img: "img_67_6.png", en: ["bill"] },
+      { img: "img_67_7.png", en: ["end"] },
+      { img: "img_67_8.png", en: ["French"] },
+      { img: "img_67_9.png", en: ["skill"] },
+      { img: "img_67_10.png", en: ["fill"] }
+    ]
+  }
+};
+
+// ====== 状态 ======
+let currentId = 1;
+let cards = [];
+let idx = 0;
+let repeatCount = 0;
+let isPlaying = false;
+let totalDone = 0;
+
+// ====== 初始化 ======
+init();
+function init() {
+  loadLesson(1);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') prevCard();
+    if (e.key === 'ArrowRight' || e.key === 'Enter') { if (repeatCount >= 5) nextCard(); }
+    if (e.key === ' ') { e.preventDefault(); playAudio(); }
+  });
+}
+
+function loadLesson(id) {
+  currentId = id;
+  const lesson = DATA[id];
+  if (!lesson) return;
+  cards = lesson.cards.map(c => ({ ...c, img: IMG_DIR + c.img }));
+  idx = 0;
+  repeatCount = 0;
+  totalDone = 0;
+  document.getElementById('lessonNum').textContent = `L${id}`;
+  document.getElementById('lessonName').textContent = lesson.name;
+  document.getElementById('reviewBadge').textContent = `第 ${lesson.review} 次复习`;
+  renderCard();
+}
+
+// ====== 渲染 ======
+function renderCard() {
+  if (idx >= cards.length) { showComplete(); return; }
+  const card = cards[idx];
+  const total = cards.length;
+
+  document.getElementById('progressLabel').textContent = `第 ${idx + 1} 张`;
+  document.getElementById('progressCount').textContent = `${totalDone} / ${total}`;
+  document.getElementById('progressFill').style.width = `${(totalDone / total) * 100}%`;
+
+  // 图片
+  const img = document.getElementById('cardImg');
+  const ph = document.getElementById('imgPlaceholder');
+  img.style.display = 'none';
+  ph.style.display = 'flex';
+  img.src = card.img;
+
+  // 英文文本
+  const textArea = document.getElementById('textArea');
+  textArea.innerHTML = card.en.map((line, i) => {
+    const enClass = card.en.length === 1 ? 'en-line single' : i === 0 ? 'en-line qa-question' : 'en-line qa-answer';
+    return `<div class="${enClass}">${line}</div>`;
+  }).join('');
+
+  // 重置状态
+  repeatCount = 0;
+  isPlaying = false;
+  renderDots();
+  document.getElementById('playBtn').className = 'play-btn';
+  document.getElementById('playLabel').textContent = '听发音';
+  document.getElementById('repeatHint').innerHTML = '🔊 按播放按钮，开始跟读第 <span class="highlight">1</span> 遍';
+  document.getElementById('prevBtn').disabled = (idx === 0);
+  const nb = document.getElementById('nextBtn');
+  nb.disabled = true;
+  nb.className = 'bottom-btn';
+  nb.textContent = `听完 5 遍后可继续 →`;
+}
+
+function renderDots() {
+  const container = document.getElementById('repeatDots');
+  let html = '';
+  for (let i = 0; i < 5; i++) {
+    let cls = 'repeat-dot';
+    if (i < repeatCount) cls += ' done';
+    else if (i === repeatCount) cls += ' current';
+    else cls += ' empty';
+    html += `<div class="${cls}">${i + 1}</div>`;
+  }
+  container.innerHTML = html;
+
+  const hint = document.getElementById('repeatHint');
+  if (repeatCount >= 5) {
+    hint.innerHTML = '🎉 5 遍完成！点击"下一张"继续';
+    const nb = document.getElementById('nextBtn');
+    nb.disabled = false;
+    nb.className = 'bottom-btn next-ready';
+    nb.textContent = (idx >= cards.length - 1) ? '📊 查看结果' : '下一张 →';
+    document.getElementById('playBtn').className = 'play-btn done';
+    document.getElementById('playLabel').textContent = '✅ 已完成';
+  } else {
+    hint.innerHTML = `🔊 按播放按钮，跟读第 <span class="highlight">${repeatCount + 1}</span> 遍`;
+  }
+}
+
+function onImgLoad() {
+  document.getElementById('cardImg').style.display = 'block';
+  document.getElementById('imgPlaceholder').style.display = 'none';
+}
+function onImgError() {
+  document.getElementById('imgPlaceholder').textContent = '📷';
+}
+
+// ====== 音频 ======
+function playAudio() {
+  if (repeatCount >= 5 || isPlaying) return;
+  const card = cards[idx];
+  if (!card || !window.speechSynthesis) return;
+
+  window.speechSynthesis.cancel();
+
+  // 把所有英文行连起来播放，行间加停顿
+  const fullText = card.en.join('. ');
+  const utter = new SpeechSynthesisUtterance(fullText);
+  utter.lang = 'en-US';
+  utter.rate = 0.8;
+  utter.pitch = 1.05;
+
+  const btn = document.getElementById('playBtn');
+  const label = document.getElementById('playLabel');
+  btn.className = 'play-btn playing';
+  label.textContent = '🔊 播放中...';
+  isPlaying = true;
+
+  utter.onend = () => {
+    isPlaying = false;
+    repeatCount = Math.min(repeatCount + 1, 5);
+    if (repeatCount === 5) totalDone++;
+    renderDots();
+    if (repeatCount < 5) {
+      btn.className = 'play-btn';
+      label.textContent = '🔊 再听一次';
+    }
+  };
+
+  window.speechSynthesis.speak(utter);
+}
+
+// ====== 导航 ======
+function prevCard() {
+  if (idx > 0) { idx--; renderCard(); }
+}
+function nextCard() {
+  if (repeatCount < 5) return;
+  if (idx < cards.length - 1) { idx++; renderCard(); }
+  else showComplete();
+}
+
+// ====== 完成 ======
+function showComplete() {
+  const total = cards.length;
+  document.getElementById('cardArea').innerHTML = `
+    <div class="complete">
+      <div class="big-icon">🎉</div>
+      <h2>太棒了！</h2>
+      <div class="sub">L${currentId} ${DATA[currentId].name} · 共 ${total} 张卡片</div>
+      <div class="stats">
+        <div class="num">${total * 5}</div>
+        <div class="lbl">次跟读完成</div>
+      </div>
+      <div style="font-size:14px;color:#6b7280;margin-bottom:20px;">
+        每张图片 + 英文 × 5 遍 = 自然积累
+      </div>
+      <div class="btn-group">
+        <button class="btn-retry" onclick="reloadLesson()">🔄 再来一次</button>
+        <button class="btn-next" onclick="switchLesson(1)">下一课 →</button>
+      </div>
+    </div>
+  `;
+  document.getElementById('progressLabel').textContent = '✅ 全部完成';
+  document.getElementById('progressCount').textContent = `${total} / ${total}`;
+  document.getElementById('progressFill').style.width = '100%';
+  document.getElementById('bottomArea').innerHTML = `
+    <button class="bottom-btn" onclick="switchLesson(-1)" style="flex:0.5;">← 上一课</button>
+    <button class="bottom-btn next-ready" onclick="switchLesson(1)" style="flex:0.5;">下一课 →</button>
+  `;
+}
+
+function reloadLesson() {
+  restoreUI();
+  loadLesson(currentId);
+}
+
+function switchLesson(dir) {
+  const ids = Object.keys(DATA).map(Number).sort((a,b) => a - b);
+  const i = ids.indexOf(currentId);
+  const ni = Math.max(0, Math.min(ids.length - 1, i + dir));
+  if (ni !== i) { restoreUI(); loadLesson(ids[ni]); }
+}
+
+function restoreUI() {
+  document.getElementById('cardArea').innerHTML = `
+    <div class="card">
+      <div class="image-area">
+        <img id="cardImg" src="" alt="" style="display:none;" onload="onImgLoad()" onerror="onImgError()">
+        <div class="placeholder" id="imgPlaceholder">🖼️</div>
+      </div>
+      <div class="text-area" id="textArea">
+        <div class="en-line single" id="line0"></div>
+      </div>
+      <div class="play-area">
+        <button class="play-btn" id="playBtn" onclick="playAudio()">
+          <span class="icon">🔊</span>
+          <span id="playLabel">听发音</span>
+        </button>
+      </div>
+      <div class="repeat-area">
+        <div class="label">跟读次数</div>
+        <div class="repeat-dots" id="repeatDots">
+          <div class="repeat-dot current">1</div>
+          <div class="repeat-dot empty">2</div>
+          <div class="repeat-dot empty">3</div>
+          <div class="repeat-dot empty">4</div>
+          <div class="repeat-dot empty">5</div>
+        </div>
+        <div class="repeat-hint" id="repeatHint">🔊 按播放按钮，开始跟读第 <span class="highlight">1</span> 遍</div>
+      </div>
+    </div>
+  `;
+  document.getElementById('bottomArea').innerHTML = `
+    <button class="bottom-btn" id="prevBtn" onclick="prevCard()" disabled>← 上一张</button>
+    <button class="bottom-btn" id="nextBtn" onclick="nextCard()">下一张 →</button>
+  `;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6274 @@
+{
+  "total": 145,
+  "lessons": [
+    {
+      "id": "001",
+      "title": "001课",
+      "type": "sentence_pattern",
+      "pattern": "I am a...  /aɪæmə/  我是一个...",
+      "pattern_phonetic": "/aɪæmə/",
+      "practice_en": [
+        "I am a student.",
+        "I’m a boy.",
+        "I’m a cook."
+      ],
+      "practice_cn": [
+        "我是一个学生。",
+        "我是一个男孩。",
+        "我是一个厨师。"
+      ],
+      "extension_en": [
+        "I am a teacher.",
+        "I’m a doctor.",
+        "I’m a football player."
+      ],
+      "extension_cn": [
+        "我是一名老师",
+        "我是一名医生。",
+        "我是一名足球运动员。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_1_1.png",
+        "images/img_1_2.png",
+        "images/img_1_3.png",
+        "images/img_1_4.png",
+        "images/img_1_5.png",
+        "images/img_1_6.png"
+      ]
+    },
+    {
+      "id": "002",
+      "title": "002课",
+      "type": "sentence_pattern",
+      "pattern": "She’s a ... /ʃɪzə/ 她是一个...",
+      "pattern_phonetic": "/ʃɪzə/",
+      "practice_en": [
+        "She is a writer.",
+        "She is a driver.",
+        "She’s a good friend."
+      ],
+      "practice_cn": [
+        "她是个作家。",
+        "她是个司机。",
+        "她是个好朋友。"
+      ],
+      "extension_en": [
+        "She’s a nurse.",
+        "She’s a mother.",
+        "She is a swimmer."
+      ],
+      "extension_cn": [
+        "她是一名护士。",
+        "她是一位妈妈。",
+        "她是一名游泳运动员。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_2_1.png",
+        "images/img_2_2.png",
+        "images/img_2_3.png",
+        "images/img_2_4.png",
+        "images/img_2_5.png",
+        "images/img_2_6.png"
+      ]
+    },
+    {
+      "id": "003",
+      "title": "003课",
+      "type": "sentence_pattern",
+      "pattern": "It’s a ... /ɪtsə/ 它是一个...",
+      "pattern_phonetic": "/ɪtsə/",
+      "practice_en": [
+        "It is a book.",
+        "It is a table.",
+        "It’s a chair."
+      ],
+      "practice_cn": [
+        "它是一本书。",
+        "它是一张桌子。",
+        "它是一把椅子。"
+      ],
+      "extension_en": [
+        "It is a school.",
+        "It’s a story.",
+        "It is a bus."
+      ],
+      "extension_cn": [
+        "它是一个学校。",
+        "它是一个故事。",
+        "它是一辆公交车。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_3_1.png",
+        "images/img_3_2.png",
+        "images/img_3_3.png",
+        "images/img_3_4.png",
+        "images/img_3_5.png",
+        "images/img_3_6.png"
+      ]
+    },
+    {
+      "id": "004",
+      "title": "004课 词汇发音练习",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "book",
+        "good",
+        "foot",
+        "table",
+        "face",
+        "make"
+      ],
+      "vocab_extensions": [
+        "look",
+        "wood",
+        "take",
+        "name"
+      ],
+      "images": [
+        "images/img_4_1.png",
+        "images/img_4_2.png",
+        "images/img_4_3.png",
+        "images/img_4_4.png",
+        "images/img_4_5.png",
+        "images/img_4_6.png",
+        "images/img_4_7.png",
+        "images/img_4_8.png",
+        "images/img_4_9.png",
+        "images/img_4_10.png"
+      ]
+    },
+    {
+      "id": "005",
+      "title": "005课",
+      "type": "sentence_pattern",
+      "pattern": "They’re ... /ðeɪər/ 他它们是...",
+      "pattern_phonetic": "/ðeɪər/",
+      "practice_en": [
+        "They are black cats.",
+        "They’re keys.",
+        "They are big cups."
+      ],
+      "practice_cn": [
+        "它们是黑猫。",
+        "它们是钥匙。",
+        "它们是大杯子。"
+      ],
+      "extension_en": [
+        "They are shoes.",
+        "They’re good boys.",
+        "They are cookies."
+      ],
+      "extension_cn": [
+        "它们是鞋子。",
+        "他们是好孩子。",
+        "它们是饼干。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_5_1.png",
+        "images/img_5_2.png",
+        "images/img_5_3.png",
+        "images/img_5_4.png",
+        "images/img_5_5.png",
+        "images/img_5_6.png",
+        "images/img_5_7.png",
+        "images/img_5_8.png"
+      ]
+    },
+    {
+      "id": "006",
+      "title": "006课",
+      "type": "sentence_pattern",
+      "pattern": "These're... /ði:zər/ 这些是...",
+      "pattern_phonetic": "/ði:zər/",
+      "practice_en": [
+        "These are red apples.",
+        "These're soft hats.",
+        "These are clean desks."
+      ],
+      "practice_cn": [
+        "这些是红苹果。",
+        "这些是软帽子。",
+        "这些是干净课桌。"
+      ],
+      "extension_en": [
+        "These are sweet cakes.",
+        "These're thin books.",
+        "These are little children."
+      ],
+      "extension_cn": [
+        "这些是甜蛋糕。",
+        "这些是薄书本。",
+        "这些是小孩子们。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_6_1.png",
+        "images/img_6_2.png",
+        "images/img_6_3.png",
+        "images/img_6_4.png",
+        "images/img_6_5.png",
+        "images/img_6_6.png"
+      ]
+    },
+    {
+      "id": "007",
+      "title": "007课",
+      "type": "sentence_pattern",
+      "pattern": "Those're... /ðoʊzər/ 那些是...",
+      "pattern_phonetic": "/ðoʊzər/",
+      "practice_en": [
+        "Those are sweet oranges.",
+        "Those're black dogs.",
+        "Those're yellow leaves."
+      ],
+      "practice_cn": [
+        "那些是甜橙。",
+        "那些是黑色的狗。",
+        "那些是黄色的树叶。"
+      ],
+      "extension_en": [
+        "Those are long roads.",
+        "Those are old trees.",
+        "Those're clean windows."
+      ],
+      "extension_cn": [
+        "那些是很长的路。",
+        "那些是老树。",
+        "那些是干净窗户。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_7_1.png",
+        "images/img_7_2.png",
+        "images/img_7_3.png",
+        "images/img_7_4.png",
+        "images/img_7_5.png",
+        "images/img_7_6.png"
+      ]
+    },
+    {
+      "id": "008",
+      "title": "008 课 词汇发音练习",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "bat",
+        "fat",
+        "sat",
+        "see",
+        "meet",
+        "feet"
+      ],
+      "vocab_extensions": [
+        "pad",
+        "hat",
+        "bee",
+        "sleep"
+      ],
+      "images": [
+        "images/img_8_1.png",
+        "images/img_8_2.png",
+        "images/img_8_3.png",
+        "images/img_8_4.png",
+        "images/img_8_5.png",
+        "images/img_8_6.png",
+        "images/img_8_7.png",
+        "images/img_8_8.png",
+        "images/img_8_9.png",
+        "images/img_8_10.png"
+      ]
+    },
+    {
+      "id": "009",
+      "title": "009课",
+      "type": "sentence_pattern",
+      "pattern": "Are you a...? /ɑrjuə/ 你是一个...吗？",
+      "pattern_phonetic": "/ɑrjuə/",
+      "practice_en": [
+        "Are you a student?",
+        "Are you a teacher?",
+        "Are you a doctor?"
+      ],
+      "practice_cn": [
+        "你是一个学生吗？",
+        "你是一个老师吗？",
+        "你是一个医生吗？"
+      ],
+      "extension_en": [
+        "Are you a painter?",
+        "Are you a farmer?",
+        "Are you a cook?"
+      ],
+      "extension_cn": [
+        "你是一个画家吗？",
+        "你是一个农民吗？",
+        "你是一个厨师吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_9_1.png",
+        "images/img_9_2.png",
+        "images/img_9_3.png",
+        "images/img_9_4.png",
+        "images/img_9_5.png",
+        "images/img_9_6.png"
+      ]
+    },
+    {
+      "id": "010",
+      "title": "010课",
+      "type": "sentence_pattern",
+      "pattern": "Is he a...? /ɪzi: ə/ 他是一个...吗？",
+      "pattern_phonetic": "/ɪzi: ə/",
+      "practice_en": [
+        "Is he a pilot?",
+        "Yes, he is.",
+        "Is he a barber?",
+        "Yes, he is.",
+        "Is he a scientist?",
+        "Yes, he is."
+      ],
+      "practice_cn": [
+        "他是一个飞行员吗？",
+        "对，他是的。",
+        "他是一个理发师吗？",
+        "对，他是的。",
+        "他是一个科学家吗？",
+        "对，他是的。"
+      ],
+      "extension_en": [
+        "Is he a dentist?",
+        "Yes, he is.",
+        "Is he a waiter?",
+        "Yes, he is.",
+        "Is he a nice worker?",
+        "Yes, he is."
+      ],
+      "extension_cn": [
+        "他是一个牙医吗？",
+        "对，他是的。",
+        "他是一个服务员吗？",
+        "对，他是的。",
+        "他是一个工人吗？",
+        "对，他是的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_10_1.png",
+        "images/img_10_2.png",
+        "images/img_10_3.png",
+        "images/img_10_4.png",
+        "images/img_10_5.png",
+        "images/img_10_6.png",
+        "images/img_10_7.png",
+        "images/img_10_8.png",
+        "images/img_10_9.png"
+      ]
+    },
+    {
+      "id": "011",
+      "title": "011课",
+      "type": "sentence_pattern",
+      "pattern": "Is she a...? /ɪzʃi:ə/ 她是一个...吗？",
+      "pattern_phonetic": "/ɪzʃi:ə/",
+      "practice_en": [
+        "Is she a dancer?",
+        "No, she isn’t.",
+        "Is she a baker?",
+        "No, she isn’t.",
+        "Is she an artist?",
+        "Yes, she is."
+      ],
+      "practice_cn": [
+        "她是一个舞者吗？",
+        "不是，她不是的。",
+        "她是一个面包师吗？",
+        "不是，她不是的。",
+        "她是一个艺术家吗？",
+        "是的，她是的。"
+      ],
+      "extension_en": [
+        "Is she a singer?",
+        "No, she isn’t",
+        "Is she a tailor?",
+        "No, she isn’t",
+        "Is she a pianist?",
+        "Yes, she is."
+      ],
+      "extension_cn": [
+        "她是一个歌手吗？",
+        "不是，她不是的。",
+        "她是一个裁缝吗？",
+        "她是一个钢琴家吗？",
+        "是的，她是的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_11_1.png",
+        "images/img_11_2.png",
+        "images/img_11_3.png",
+        "images/img_11_4.png",
+        "images/img_11_5.png",
+        "images/img_11_6.png"
+      ]
+    },
+    {
+      "id": "012",
+      "title": "012课",
+      "type": "sentence_pattern",
+      "pattern": "Is it a...? /ɪzɪtə/ 它是一个...吗？",
+      "pattern_phonetic": "/ɪzɪtə/",
+      "practice_en": [
+        "Is it a cat?",
+        "Yes, it is.",
+        "Is it a bag?",
+        "Yes, it is.",
+        "Is it a pen?",
+        "Yes, it is."
+      ],
+      "practice_cn": [
+        "它是一只猫吗？",
+        "是的，它是的。",
+        "它是一个书包吗？",
+        "是的，它是的。",
+        "它是一支钢笔吗？",
+        "是的，它是的。"
+      ],
+      "extension_en": [
+        "Is it a dog?",
+        "Yes, it is.",
+        "Is it a box?",
+        "Yes, it is.",
+        "Is it a cup?",
+        "Yes, it is."
+      ],
+      "extension_cn": [
+        "它是一只狗吗？",
+        "是的，它是的。",
+        "它是一个盒子吗？",
+        "是的，它是的。",
+        "它是一个杯子吗？",
+        "是的，它是的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_12_1.png",
+        "images/img_12_2.png",
+        "images/img_12_3.png",
+        "images/img_12_4.png",
+        "images/img_12_5.png",
+        "images/img_12_6.png"
+      ]
+    },
+    {
+      "id": "013",
+      "title": "013 课",
+      "type": "sentence_pattern",
+      "pattern": "Are they...? /arðeɪ/ 它们是...吗？",
+      "pattern_phonetic": "/arðeɪ/",
+      "practice_en": [
+        "Are they apples?",
+        "Yes, they are.",
+        "Are they pencils?",
+        "Yes, they are.",
+        "Are they birds?",
+        "Yes, they are."
+      ],
+      "practice_cn": [
+        "它们是苹果吗？",
+        "是的，它们是。",
+        "它们是铅笔吗？",
+        "是的，它们是。",
+        "它们是鸟吗？",
+        "是的，它们是。"
+      ],
+      "extension_en": [
+        "Are they bananas?",
+        "Yes, they are.",
+        "Are they shoes?",
+        "Yes, they are.",
+        "Are they trees?",
+        "Yes, they are."
+      ],
+      "extension_cn": [
+        "它们是香蕉吗？",
+        "是的，它们是。",
+        "它们是鞋子吗？",
+        "是的，它们是。",
+        "它们是树吗？",
+        "是的，它们是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_13_1.png",
+        "images/img_13_2.png",
+        "images/img_13_3.png",
+        "images/img_13_4.png",
+        "images/img_13_5.png",
+        "images/img_13_6.png"
+      ]
+    },
+    {
+      "id": "014",
+      "title": "014课",
+      "type": "sentence_pattern",
+      "pattern": "Is this a...? /ɪzðɪsə/ 这是一个...吗？",
+      "pattern_phonetic": "/ɪzðɪsə/",
+      "practice_en": [
+        "Is this a magazine?",
+        "Yes, it is.",
+        "Is this a wallet?",
+        "No, it isn’t",
+        "Is this a mirror?",
+        "Yes, it is."
+      ],
+      "practice_cn": [
+        "这是一本杂志吗？",
+        "对，它是的。",
+        "这是一个钱包吗？",
+        "不，它不是的。",
+        "这是一面镜子吗？",
+        "对，它是的。"
+      ],
+      "extension_en": [
+        "Is this a newspaper?",
+        "Yes, it is.",
+        "Is this a backpack?",
+        "Yes, it is.",
+        "Is this a toothbrush?",
+        "No, it isn’t"
+      ],
+      "extension_cn": [
+        "这是一份报纸吗？",
+        "对，它是的。",
+        "这是一个背包吗？",
+        "对，它是的。",
+        "这是一把牙刷吗？",
+        "不，它不是的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_14_1.png",
+        "images/img_14_2.png",
+        "images/img_14_3.png",
+        "images/img_14_4.png",
+        "images/img_14_5.png",
+        "images/img_14_6.png"
+      ]
+    },
+    {
+      "id": "015",
+      "title": "015课 词汇发音练习",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "doctor",
+        "hot",
+        "bottle",
+        "waitress",
+        "painter",
+        "rainbow"
+      ],
+      "vocab_extensions": [
+        "problem",
+        "model",
+        "waiter",
+        "failure"
+      ],
+      "images": [
+        "images/img_15_1.png",
+        "images/img_15_2.png",
+        "images/img_15_3.png",
+        "images/img_15_4.png",
+        "images/img_15_5.png",
+        "images/img_15_6.png",
+        "images/img_15_7.png",
+        "images/img_15_8.png",
+        "images/img_15_9.png",
+        "images/img_15_10.png"
+      ]
+    },
+    {
+      "id": "016",
+      "title": "016课",
+      "type": "sentence_pattern",
+      "pattern": "Is that a...? /ɪzðætə/ 那是一个...吗？",
+      "pattern_phonetic": "/ɪzðætə/",
+      "practice_en": [
+        "Is that a bicycle?",
+        "No, it isn’t",
+        "Is that a sandwich?",
+        "Yes, it is.",
+        "Is that a camera?",
+        "Yes, it is."
+      ],
+      "practice_cn": [
+        "那是一辆自行车吗？",
+        "不，它不是的。",
+        "那是一个三明治吗？",
+        "对，它是的。",
+        "那是一台相机吗？",
+        "对，它是的。"
+      ],
+      "extension_en": [
+        "Is that a watermelon?",
+        "No, it isn’t",
+        "Is that a basketball?",
+        "No, it isn’t",
+        "Is that a hamburger?",
+        "Yes, it is."
+      ],
+      "extension_cn": [
+        "那是一个西瓜吗？",
+        "不，它不是的。",
+        "那是一个篮球吗？",
+        "不，它不是的。",
+        "那是一个汉堡吗？",
+        "对，它是的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_16_1.png",
+        "images/img_16_2.png",
+        "images/img_16_3.png",
+        "images/img_16_4.png",
+        "images/img_16_5.png",
+        "images/img_16_6.png"
+      ]
+    },
+    {
+      "id": "017",
+      "title": "017课",
+      "type": "sentence_pattern",
+      "pattern": "Are those...  /a:rðoʊz/  那些是……吗？",
+      "pattern_phonetic": "/a:rðoʊz/",
+      "practice_en": [
+        "Are these crayons?",
+        "Yes, they are.",
+        "Are these warm coats?",
+        "No, they aren’t.",
+        "Are those old houses?",
+        "No, they aren't."
+      ],
+      "practice_cn": [
+        "这些是蜡笔吗？",
+        "这些是暖和的外套吗？",
+        "那些是老房子吗？"
+      ],
+      "extension_en": [
+        "Are those flowers?",
+        "Yes, they are.",
+        "Are these tall buildings?",
+        "Yes, they are.",
+        "Are those new shoes?",
+        "No, they aren’t."
+      ],
+      "extension_cn": [
+        "那些是花吗？",
+        "这些是高楼吗？",
+        "那些是新鞋吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_17_1.png",
+        "images/img_17_2.png",
+        "images/img_17_3.png",
+        "images/img_17_4.png",
+        "images/img_17_5.png",
+        "images/img_17_6.png"
+      ]
+    },
+    {
+      "id": "018",
+      "title": "018课",
+      "type": "sentence_pattern",
+      "pattern": "My drink is a cup of...  /maɪdrɪŋkɪzəkʌpəv/  我的饮料是一杯……",
+      "pattern_phonetic": "/maɪdrɪŋkɪzəkʌpəv/",
+      "practice_en": [
+        "My drink is a cup of coffee.",
+        "My drink is a cup of tea.",
+        "My drink is a cup of milk."
+      ],
+      "practice_cn": [
+        "我的饮料是一杯咖啡。",
+        "我的饮料是一杯茶。",
+        "我的饮料是一杯牛奶。"
+      ],
+      "extension_en": [
+        "My drink is a cup of juice.",
+        "My drink is a cup of lemonade.",
+        "My drink is a cup of hot chocolate."
+      ],
+      "extension_cn": [
+        "我的饮料是一杯果汁。",
+        "我的饮料是一杯柠檬水。",
+        "我的饮料是一杯热巧克力。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_18_1.png",
+        "images/img_18_2.png",
+        "images/img_18_3.png",
+        "images/img_18_4.png",
+        "images/img_18_5.png",
+        "images/img_18_6.png"
+      ]
+    },
+    {
+      "id": "019",
+      "title": "019",
+      "type": "sentence_pattern",
+      "pattern": "My brothers are...  /maɪbrʌðər  za:r/ 我的兄弟们……",
+      "pattern_phonetic": "/maɪbrʌðər  za:r/",
+      "practice_en": [
+        "My sisters are clever.",
+        "My sisters are talented.",
+        "My brothers are confident."
+      ],
+      "practice_cn": [
+        "我的姐妹们很聪明",
+        "我的姐妹们很有天赋。",
+        "我的兄弟么很自信。"
+      ],
+      "extension_en": [
+        "My brothers are patient.",
+        "My brothers are hard-working.",
+        "My sisters are warm-hearted."
+      ],
+      "extension_cn": [
+        "我的兄弟们很耐心。",
+        "我的兄弟们很努力。",
+        "我的姐妹们很热心。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_19_1.png",
+        "images/img_19_2.png",
+        "images/img_19_3.png",
+        "images/img_19_4.png",
+        "images/img_19_5.png",
+        "images/img_19_6.png"
+      ]
+    },
+    {
+      "id": "020",
+      "title": "020课",
+      "type": "sentence_pattern",
+      "pattern": "Her uncle is a/an ...  /hə:rʌŋklɪzə/ən/  她的叔叔是一位……",
+      "pattern_phonetic": "/an ...  /",
+      "practice_en": [
+        "His uncle is a policeman.",
+        "His uncle is an actor.",
+        "Her uncle is a farmer."
+      ],
+      "practice_cn": [
+        "他的叔叔是一位警察。",
+        "他的叔叔是一位演员。",
+        "他的叔叔是一位农夫。"
+      ],
+      "extension_en": [
+        "His uncle is an author.",
+        "Her uncle is a musician.",
+        "Her uncle is an athlete."
+      ],
+      "extension_cn": [
+        "他的叔叔是一位作家。",
+        "他的叔叔是一位音乐家",
+        "他的叔叔是一位运动员。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_20_1.png",
+        "images/img_20_2.png",
+        "images/img_20_3.png",
+        "images/img_20_4.png",
+        "images/img_20_5.png",
+        "images/img_20_6.png"
+      ]
+    },
+    {
+      "id": "021",
+      "title": "021课",
+      "type": "sentence_pattern",
+      "pattern": "Her cousins are...  /hə:rkʌznza:r/ 她的表亲们……",
+      "pattern_phonetic": "/hə:rkʌznza:r/",
+      "practice_en": [
+        "His cousins are funny.",
+        "His cousins are cute.",
+        "Her cousins are polite."
+      ],
+      "practice_cn": [
+        "他的表亲们很有趣。",
+        "他的表亲们很可爱。",
+        "她的表亲们很有礼貌。"
+      ],
+      "extension_en": [
+        "Her cousins are helpful.",
+        "Her cousins are friendly.",
+        "His cousins are happy."
+      ],
+      "extension_cn": [
+        "她的表亲们很乐于助人。",
+        "她的表亲们很友好。",
+        "他的表亲们很开心。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_21_1.png",
+        "images/img_21_2.png",
+        "images/img_21_3.png",
+        "images/img_21_4.png",
+        "images/img_21_5.png",
+        "images/img_21_6.png"
+      ]
+    },
+    {
+      "id": "022",
+      "title": "022课",
+      "type": "sentence_pattern",
+      "pattern": "Our father is a/an ...  /a:rfa:ðərɪzə/ən/  我们的爸爸是一位……",
+      "pattern_phonetic": "/an ...  /",
+      "practice_en": [
+        "Our father is a chef.",
+        "Our father is a fireman.",
+        "Our father is an English teacher."
+      ],
+      "practice_cn": [
+        "我的爸爸是一位厨师。",
+        "我们的爸爸是一位消防员。",
+        "我们的爸爸是一位英语老师。"
+      ],
+      "extension_en": [
+        "Our father is a baker.",
+        "Our father is a bus driver",
+        "Our father is an engineer."
+      ],
+      "extension_cn": [
+        "我们的爸爸是一位面包师。",
+        "我的爸爸是一位公交车司机。",
+        "我们的爸爸是一位工程师。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_22_1.png",
+        "images/img_22_2.png",
+        "images/img_22_3.png",
+        "images/img_22_4.png",
+        "images/img_22_5.png",
+        "images/img_22_6.png"
+      ]
+    },
+    {
+      "id": "023",
+      "title": "023课",
+      "type": "sentence_pattern",
+      "pattern": "Our gifts are ...  /a:rgɪftsa:r/  我们的礼物是……",
+      "pattern_phonetic": "/a:rgɪftsa:r/",
+      "practice_en": [
+        "Our gifts are dolls.",
+        "Our gifts are watches.",
+        "Our gifts are dresses."
+      ],
+      "practice_cn": [
+        "我们的礼物是洋娃娃。",
+        "我们的礼物是手表。",
+        "我的礼物是裙子。"
+      ],
+      "extension_en": [
+        "Our gifts are jackets.",
+        "Our gifts are toy cars.",
+        "Our gifts are puzzles."
+      ],
+      "extension_cn": [
+        "我的礼物是夹克。",
+        "我的礼物是玩具车。",
+        "我的礼物是拼图。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_23_1.png",
+        "images/img_23_2.png",
+        "images/img_23_3.png",
+        "images/img_23_4.png",
+        "images/img_23_5.png",
+        "images/img_23_6.png"
+      ]
+    },
+    {
+      "id": "024",
+      "title": "024课",
+      "type": "sentence_pattern",
+      "pattern": "Its lunch is a...  /ɪtslʌntʃɪzə/ən/ 它的午餐是...",
+      "pattern_phonetic": "/ɪtslʌntʃɪzə/",
+      "practice_en": [
+        "Its lunch is a tomato.",
+        "Its lunch is a potato.",
+        "Its lunch is an egg."
+      ],
+      "practice_cn": [
+        "它的午餐是一个西红柿。",
+        "它的午餐是一个土豆。",
+        "它的午餐是一个鸡蛋。"
+      ],
+      "extension_en": [
+        "Its lunch is a carrot.",
+        "Its lunch is a peach.",
+        "Its lunch is an eggplant."
+      ],
+      "extension_cn": [
+        "它的午餐是一个胡萝卜。",
+        "它的午餐是一个桃子。",
+        "它的午餐是一个茄子。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_24_1.png",
+        "images/img_24_2.png",
+        "images/img_24_3.png",
+        "images/img_24_4.png",
+        "images/img_24_5.png",
+        "images/img_24_6.png"
+      ]
+    },
+    {
+      "id": "025",
+      "title": "025课",
+      "type": "sentence_pattern",
+      "pattern": "Its leaves are... /ɪtsli:vza:r/ 它的叶子...",
+      "pattern_phonetic": "/ɪtsli:vza:r/",
+      "practice_en": [
+        "Its leaves are green.",
+        "Its leaves are yellow.",
+        "Its leaves are on the ground."
+      ],
+      "practice_cn": [
+        "它的叶子是绿色的。",
+        "它的叶子是黄绿色的。",
+        "它的叶子在地上。"
+      ],
+      "extension_en": [
+        "Its leaves are red.",
+        "Its leaves are colorful.",
+        "Its leaves are in the soil."
+      ],
+      "extension_cn": [
+        "它的叶子是红色的。",
+        "它的叶子是多彩的。",
+        "它的叶子在泥土里。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_25_1.png",
+        "images/img_25_2.png",
+        "images/img_25_3.png",
+        "images/img_25_4.png",
+        "images/img_25_5.png",
+        "images/img_25_6.png"
+      ]
+    },
+    {
+      "id": "026",
+      "title": "026课 词汇训练课",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "tea  /ti:/",
+        "seat  /si:t/",
+        "beach  /bi:tʃ/",
+        "bread  /bred/",
+        "heavy  /’hevi/",
+        "sweater /’swetət/"
+      ],
+      "vocab_extensions": [
+        "meat  /mi:t/",
+        "speak  /spi:k/",
+        "breakfast  /’brekfəst/",
+        "head  /hed/"
+      ],
+      "images": [
+        "images/img_26_1.png",
+        "images/img_26_2.png",
+        "images/img_26_3.png",
+        "images/img_26_4.png",
+        "images/img_26_5.png",
+        "images/img_26_6.png",
+        "images/img_26_7.png",
+        "images/img_26_8.png",
+        "images/img_26_9.png",
+        "images/img_26_10.png"
+      ]
+    },
+    {
+      "id": "027",
+      "title": "027",
+      "type": "sentence_pattern",
+      "pattern": "Is his aunt a ...?  /ɪzhɪzæntə/  他的阿姨/姑姑是一位...吗？",
+      "pattern_phonetic": "/ɪzhɪzæntə/",
+      "practice_en": [
+        "Is his aunt a coach?",
+        "Yes, she is.",
+        "Is his aunt a runner?",
+        "Yes, she is.",
+        "Is his aunt an actress?",
+        "Yes, she is."
+      ],
+      "practice_cn": [
+        "他的姑姑是一位教练吗？",
+        "是的，她是。",
+        "他的姑姑是一位长跑选手吗？",
+        "是的，她是。",
+        "他的姑姑是一位演员吗？",
+        "是的，她是。"
+      ],
+      "extension_en": [
+        "Is his aunt a guide?",
+        "Yes, she is.",
+        "Is his aunt a banker?",
+        "No, she isn’t.",
+        "Is his aunt a tennis player?",
+        "No, she isn’t."
+      ],
+      "extension_cn": [
+        "他的姑姑是一位导游吗？",
+        "是的，她是。",
+        "他的姑姑是一位银行家吗？",
+        "不，她不是。",
+        "他的姑姑是一位网球运动员吗？",
+        "不，她不是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_27_1.png",
+        "images/img_27_2.png",
+        "images/img_27_3.png",
+        "images/img_27_4.png",
+        "images/img_27_5.png",
+        "images/img_27_6.png"
+      ]
+    },
+    {
+      "id": "028",
+      "title": "028",
+      "type": "sentence_pattern",
+      "pattern": "Are his friends ...?  /a:rhɪzfrendz/  他的朋友们是...吗？",
+      "pattern_phonetic": "/a:rhɪzfrendz/",
+      "practice_en": [
+        "Are his friends tall?",
+        "Yes, they are.",
+        "Are his friends brave?",
+        "Yes, they are.",
+        "Are his friends easy-going?",
+        "No, they aren’t."
+      ],
+      "practice_cn": [
+        "他的朋友们个子高吗？",
+        "是的，他们是的。",
+        "他的朋友们勇敢吗？",
+        "是的，他们是的。",
+        "他的朋友们为人随和吗？",
+        "不，他们不是。"
+      ],
+      "extension_en": [
+        "Are his friends slim?",
+        "Yes, they are.",
+        "Are his friends active?",
+        "Yes, they are.",
+        "Are his friends out-going?",
+        "Yes, they are."
+      ],
+      "extension_cn": [
+        "他的朋友们身材苗条吗？",
+        "是的，他们是的。",
+        "他的朋友们活泼吗？",
+        "是的，他们是的。",
+        "他的朋友们性格活泼吗？",
+        "是的，他们是的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_28_1.png",
+        "images/img_28_2.png",
+        "images/img_28_3.png",
+        "images/img_28_4.png",
+        "images/img_28_5.png",
+        "images/img_28_6.png"
+      ]
+    },
+    {
+      "id": "029",
+      "title": "029",
+      "type": "sentence_pattern",
+      "pattern": "Is her pet a ...?  /ɪzhə:rpetə/  她的宠物是一只...吗",
+      "pattern_phonetic": "/ɪzhə:rpetə/",
+      "practice_en": [
+        "Is her pet a puppy?",
+        "Yes, it is.",
+        "Is her pet a kitten?",
+        "No, it isn’t.",
+        "Is her pet a bunny?",
+        "No, it isn’t."
+      ],
+      "practice_cn": [
+        "他的宠物是只小狗吗？",
+        "是的，它是。",
+        "他的宠物是只小猫吗？",
+        "不，它不是的。",
+        "他的宠物是只小兔子吗？",
+        "不，它不是的。"
+      ],
+      "extension_en": [
+        "Is her pet a piglet?",
+        "No, it isn’t.",
+        "Is her pet a duckling?",
+        "No, it isn’t.",
+        "Is her pet a chicken?",
+        "Yes, it is."
+      ],
+      "extension_cn": [
+        "他的宠物是只小猪吗？",
+        "不，它不是的。",
+        "他的宠物是只小鸭子吗？",
+        "不，它不是的。",
+        "他的宠物是只小鸡吗？",
+        "是的，它是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_29_1.png",
+        "images/img_29_2.png",
+        "images/img_29_3.png",
+        "images/img_29_4.png",
+        "images/img_29_5.png",
+        "images/img_29_6.png"
+      ]
+    },
+    {
+      "id": "030",
+      "title": "030",
+      "type": "sentence_pattern",
+      "pattern": "Are her shoes ...?  /a:rhə:rʃu:z/  她的鞋是...吗？",
+      "pattern_phonetic": "/a:rhə:rʃu:z/",
+      "practice_en": [
+        "Are her shoes pink?",
+        "Yes, they are.",
+        "Are her shoes black?",
+        "Yes, they are.",
+        "Are her shoes brown?",
+        "No, they aren’t."
+      ],
+      "practice_cn": [
+        "她的鞋子是粉色的吗？",
+        "是的，它们是。",
+        "她的鞋子是黑色的吗？",
+        "是的，它们是。",
+        "她的鞋子是棕色的吗？",
+        "不，他们不是。"
+      ],
+      "extension_en": [
+        "Are her shoes purple?",
+        "No, they aren’t.",
+        "Are her shoes white?",
+        "No, they aren’t.",
+        "Are her shoes grey?",
+        "Yes, they are."
+      ],
+      "extension_cn": [
+        "她的鞋子是紫色的吗？",
+        "不，他们不是。",
+        "她的鞋子是白色的吗？",
+        "不，他们不是。",
+        "她的鞋子是灰色的吗？",
+        "是的，它们是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_30_1.png",
+        "images/img_30_2.png",
+        "images/img_30_3.png",
+        "images/img_30_4.png",
+        "images/img_30_5.png",
+        "images/img_30_6.png"
+      ]
+    },
+    {
+      "id": "031",
+      "title": "031",
+      "type": "sentence_pattern",
+      "pattern": "Is your dad a ...?  /ɪzjʊrdædə/  你的爸爸是一位...？",
+      "pattern_phonetic": "/ɪzjʊrdædə/",
+      "practice_en": [
+        "Is your dad a busy worker?",
+        "Yes, he is.",
+        "Is your dad a good driver?",
+        "Yes, he is.",
+        "Is your dad a funny guy?",
+        "No, he isn’t."
+      ],
+      "practice_cn": [
+        "你的爸爸是一位忙碌的工人吗？",
+        "是的，他是。",
+        "你的爸爸是一位好司机吗？",
+        "是的，他是。",
+        "你的爸爸是一位有趣的人吗？",
+        "不，他不是。"
+      ],
+      "extension_en": [
+        "Is your dad a fast runner?",
+        "No, he isn’t.",
+        "Is your dad a great cook?",
+        "No, he isn’t.",
+        "Is your dad a wise man?",
+        "Yes, he is."
+      ],
+      "extension_cn": [
+        "你的爸爸是一位跑得很快的人吗？",
+        "不，他不是。",
+        "你的爸爸是一位很棒的厨师吗？",
+        "不，他不是。",
+        "你的爸爸是一位睿智的人吗？",
+        "是的，他是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_31_1.png",
+        "images/img_31_2.png",
+        "images/img_31_3.png",
+        "images/img_31_4.png",
+        "images/img_31_5.png",
+        "images/img_31_6.png"
+      ]
+    },
+    {
+      "id": "032",
+      "title": "032",
+      "type": "sentence_pattern",
+      "pattern": "Are your parents ...?  /a:rjʊrperənts/ 你的父母...吗？",
+      "pattern_phonetic": "/a:rjʊrperənts/",
+      "practice_en": [
+        "Are your parents lawyers?",
+        "Yes, they are.",
+        "Are your parents managers?",
+        "Yes, they are.",
+        "Are your parents strict with you?",
+        "No, they aren't."
+      ],
+      "practice_cn": [
+        "你的父母是律师吗？",
+        "是的，他们是。",
+        "你的父母是经理吗？",
+        "是的，他们是。",
+        "你的父母对你严格吗？",
+        "不，他们对我不严格。"
+      ],
+      "extension_en": [
+        "Are your parents patient?",
+        "Yes, they are.",
+        "Are your parents vets?",
+        "No, they aren't.",
+        "Are your parents shopkeepers?",
+        "No, they aren't."
+      ],
+      "extension_cn": [
+        "你的父母有耐心吗？",
+        "是的，他们有耐心。",
+        "你的父母是兽医吗？",
+        "不，他们不是。",
+        "你的父母是店主吗？",
+        "不，他们不是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_32_1.png",
+        "images/img_32_2.png",
+        "images/img_32_3.png",
+        "images/img_32_4.png",
+        "images/img_32_5.png",
+        "images/img_32_6.png"
+      ]
+    },
+    {
+      "id": "033",
+      "title": "033",
+      "type": "sentence_pattern",
+      "pattern": "Is our grandmother a ...?  /ɪza:rɡrænmʌðərə/ 我们的奶奶是一位...吗？",
+      "pattern_phonetic": "/ɪza:rɡrænmʌðərə/",
+      "practice_en": [
+        "Is our grandmother a baby-sitter?",
+        "No, she isn't.",
+        "Is our grandmother a tutor?",
+        "Yes, she is.",
+        "Is our grandmother a good listener?",
+        "Yes, she is."
+      ],
+      "practice_cn": [
+        "我们的奶奶是一位保姆吗？",
+        "不，她不是。",
+        "我们的奶奶是一位家庭教师吗？",
+        "是的，她是。",
+        "我们的奶奶是一位好听众吗？",
+        "是的，她是。"
+      ],
+      "extension_en": [
+        "Is our grandmother a storyteller?",
+        "No, she isn't.",
+        "Is our grandmother a music lover?",
+        "No, she isn't.",
+        "Is our grandmother a nice lady?",
+        "Yes, she is."
+      ],
+      "extension_cn": [
+        "我们的奶奶是一位故事作者吗？",
+        "不，她不是。",
+        "我们的奶奶是一位音乐爱好者吗？",
+        "不，她不是。",
+        "我们的奶奶是一位和蔼的女士吗？",
+        "是的，她是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_33_1.png",
+        "images/img_33_2.png",
+        "images/img_33_3.png",
+        "images/img_33_4.png",
+        "images/img_33_5.png",
+        "images/img_33_6.png"
+      ]
+    },
+    {
+      "id": "034",
+      "title": "034",
+      "type": "sentence_pattern",
+      "pattern": "Are our sons...?  /a:ra:rsʌnz/ 我们的儿子...吗？",
+      "pattern_phonetic": "/a:ra:rsʌnz/",
+      "practice_en": [
+        "Are our sons sleepy?",
+        "Yes, they are.",
+        "Are our sons hungry?",
+        "Yes, they are.",
+        "Are our sons thirsty?",
+        "No, they aren't."
+      ],
+      "practice_cn": [
+        "我们的儿子们困了吗？",
+        "是的，他们困了。",
+        "我们的儿子们饿了吗？",
+        "是的，他们饿了。",
+        "我们的儿子们渴了吗？",
+        "不，他们不渴。"
+      ],
+      "extension_en": [
+        "Are our sons tired?",
+        "Yes, they are.",
+        "Are our sons awake?",
+        "No, they aren't.",
+        "Are our sons scared?",
+        "No, they aren't."
+      ],
+      "extension_cn": [
+        "我们的儿子们累吗？",
+        "是的，他们很累。",
+        "我们的儿子们醒了吗？",
+        "不，他们没醒。",
+        "我们的儿子们害怕吗？",
+        "不，他们不害怕。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_34_1.png",
+        "images/img_34_2.png",
+        "images/img_34_3.png",
+        "images/img_34_4.png",
+        "images/img_34_5.png",
+        "images/img_34_6.png"
+      ]
+    },
+    {
+      "id": "035",
+      "title": "035",
+      "type": "sentence_pattern",
+      "pattern": "Is their neighbour a...?  /ɪzðerneɪbərə/ 他们的邻居是一位...吗？",
+      "pattern_phonetic": "/ɪzðerneɪbərə/",
+      "practice_en": [
+        "Is their neighbour a trainer?",
+        "Yes, he is.",
+        "Is their neighbour a skater?",
+        "Yes, he is.",
+        "Is their neighbour a diver?",
+        "No, he isn’t."
+      ],
+      "practice_cn": [
+        "他们的邻居是一位教练吗？",
+        "是的，他是。",
+        "他们的邻居是滑冰运动员吗？",
+        "是的，他是。",
+        "他们的邻居是潜水员吗？",
+        "不，他不是。"
+      ],
+      "extension_en": [
+        "Is their neighbour a judge?",
+        "No, he isn’t.",
+        "Is their neighbour a skier?",
+        "No, he isn’t.",
+        "Is their neighbour a volleyball player?",
+        "Yes, he is."
+      ],
+      "extension_cn": [
+        "他们的邻居是裁判吗？",
+        "不，他不是。",
+        "他们的邻居是滑雪运动员吗？",
+        "不，他不是。",
+        "他们的邻居是排球运动员吗？",
+        "是的，他是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_35_1.png",
+        "images/img_35_2.png",
+        "images/img_35_3.png",
+        "images/img_35_4.png",
+        "images/img_35_5.png",
+        "images/img_35_6.png"
+      ]
+    },
+    {
+      "id": "036",
+      "title": "036",
+      "type": "sentence_pattern",
+      "pattern": "Are their daughters at...?  /a:rðerdɔ:tərzæt/ 他们的女儿们在...吗？",
+      "pattern_phonetic": "/a:rðerdɔ:tərzæt/",
+      "practice_en": [
+        "Are their daughters at home?",
+        "Yes, they are.",
+        "Are their daughters at the zoo?",
+        "No, they aren’t.",
+        "Are their daughters at the bus stop?",
+        "No, they aren't."
+      ],
+      "practice_cn": [
+        "他们的女儿们在家吗？",
+        "是的，她们在。",
+        "他们的女儿们在动物园吗？",
+        "不，她们不在。",
+        "他们的女儿们在公共汽车站吗？",
+        "不，她们不在。"
+      ],
+      "extension_en": [
+        "Are their daughters at school?",
+        "No, they aren't.",
+        "Are their daughters at the cinema?",
+        "Yes, they are.",
+        "Are their daughters at the playground?",
+        "Yes, they are."
+      ],
+      "extension_cn": [
+        "他们的女儿们在学校吗？",
+        "不，她们不在。",
+        "他们的女儿们在电影院吗？",
+        "是的，她们在。",
+        "他们的女儿们在游乐场吗？",
+        "是的，她们在。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_36_1.png",
+        "images/img_36_2.png",
+        "images/img_36_3.png",
+        "images/img_36_4.png",
+        "images/img_36_5.png",
+        "images/img_36_6.png",
+        "images/img_36_15.png",
+        "images/img_36_16.png",
+        "images/img_36_2.png",
+        "images/img_36_3.png",
+        "images/img_36_4.png",
+        "images/img_36_5.png",
+        "images/img_36_6.png",
+        "images/img_36_7.png",
+        "images/img_36_8.png",
+        "images/img_36_9.png"
+      ]
+    },
+    {
+      "id": "037",
+      "title": "L37",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "bike  /baɪk/  自行车",
+        "kite  /kaɪt/  风筝",
+        "five  /faɪv/  五",
+        "rice  /raɪs/  米饭",
+        "monkey  /ˈmʌŋki/  猴子",
+        "honey  /ˈhʌni/  蜂蜜"
+      ],
+      "vocab_extensions": [
+        "nine  /naɪn/  九",
+        "bite  /baɪt/  咬",
+        "money  /ˈmʌni/  钱",
+        "valley  /ˈvæli/  山谷"
+      ],
+      "images": [
+        "images/img_36_7.png",
+        "images/img_36_8.png",
+        "images/img_36_9.png",
+        "images/img_36_10.png",
+        "images/img_36_11.png",
+        "images/img_36_12.png",
+        "images/img_36_13.png",
+        "images/img_36_14.png",
+        "images/img_36_15.png",
+        "images/img_36_16.png"
+      ]
+    },
+    {
+      "id": "038",
+      "title": "038课",
+      "type": "sentence_pattern",
+      "pattern": "What is his...?  /wətɪzɪz/  他的...是什么？",
+      "pattern_phonetic": "/wətɪzɪz/",
+      "practice_en": [
+        "What is his hobby?",
+        "His hobby is chess.",
+        "What is his hobby?",
+        "His hobby is drawing.",
+        "What is his hobby?",
+        "His hobby is science."
+      ],
+      "practice_cn": [
+        "他的爱好是什么？",
+        "他的爱好是国际象棋。",
+        "他的爱好是什么？",
+        "他的爱好是画画。",
+        "他的爱好是什么？",
+        "他的爱好是科学。"
+      ],
+      "extension_en": [
+        "What is his hobby?",
+        "His hobby is yoga.",
+        "What is his hobby?",
+        "His hobby is climbing trees.",
+        "What is his hobby?",
+        "His hobby is music."
+      ],
+      "extension_cn": [
+        "他的爱好是什么？",
+        "他的爱好是瑜伽。",
+        "他的爱好是什么？",
+        "他的爱好是爬树。",
+        "他的爱好是什么？",
+        "他的爱好是音乐。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_38_1.png",
+        "images/img_38_2.png",
+        "images/img_38_3.png",
+        "images/img_38_4.png",
+        "images/img_38_5.png",
+        "images/img_38_6.png"
+      ]
+    },
+    {
+      "id": "039",
+      "title": "039课【图片重新生成】",
+      "type": "sentence_pattern",
+      "pattern": "What are his...?   /wəta:rɪz/  他的...是哪些？",
+      "pattern_phonetic": "/wəta:rɪz/",
+      "practice_en": [
+        "What are his toys?",
+        "His toys are teddy bears.",
+        "What are his toys?",
+        "His toys are puzzles.",
+        "What are his toys?",
+        "His toys are kites."
+      ],
+      "practice_cn": [
+        "他的玩具是哪些？",
+        "他的玩具是泰迪熊。",
+        "他的玩具是哪些？",
+        "他的玩具是拼图。",
+        "他的玩具是哪些？",
+        "他的玩具是风筝。"
+      ],
+      "extension_en": [
+        "What are his toys?",
+        "His toys are robots.",
+        "What are his toys?",
+        "His toys are water guns.",
+        "What are his toys?",
+        "His toys are puppets."
+      ],
+      "extension_cn": [
+        "他的玩具是哪些？",
+        "他的玩具是机器人。",
+        "他的玩具是哪些？",
+        "他的玩具是水枪。",
+        "他的玩具是哪些？",
+        "他的玩具是木偶。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_39_1.png",
+        "images/img_39_2.png",
+        "images/img_39_3.png",
+        "images/img_39_4.png",
+        "images/img_39_5.png",
+        "images/img_39_6.png"
+      ]
+    },
+    {
+      "id": "040",
+      "title": "040课",
+      "type": "sentence_pattern",
+      "pattern": "What color is her ...?  /wəkʌlərɪzə:r/  她的...是什么颜色的？",
+      "pattern_phonetic": "/wəkʌlərɪzə:r/",
+      "practice_en": [
+        "What color is her blouse?",
+        "Her blouse is white.",
+        "What color is her skirt?",
+        "Her skirt is pink.",
+        "What color is her cap?",
+        "Her cap is black."
+      ],
+      "practice_cn": [
+        "她的衬衫是什么颜色的？",
+        "她的衬衫是白色的。",
+        "她的裙子是什么颜色的？",
+        "她的裙子是粉色的。",
+        "她的帽子是什么颜色的？",
+        "她的帽子是黑色的。"
+      ],
+      "extension_en": [
+        "What color is her purse?",
+        "Her purse is brown.",
+        "What color is her T-shirt?",
+        "Her T-shirt is yellow.",
+        "What color is her scarf?",
+        "Her scarf is red."
+      ],
+      "extension_cn": [
+        "她的钱包是什么颜色的？",
+        "她的钱包是棕色的。",
+        "她的T恤是什么颜色的？",
+        "她的T恤是黄色的。",
+        "她的围巾是什么颜色的？",
+        "她的围巾是红色的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_40_1.png",
+        "images/img_40_2.png",
+        "images/img_40_3.png",
+        "images/img_40_4.png",
+        "images/img_40_5.png",
+        "images/img_40_6.png"
+      ]
+    },
+    {
+      "id": "041",
+      "title": "041课",
+      "type": "sentence_pattern",
+      "pattern": "Where are her ...?  /wera:rə:r/  她的...在哪里？",
+      "pattern_phonetic": "/wera:rə:r/",
+      "practice_en": [
+        "Where are her keys?",
+        "Her keys are on the sofa.",
+        "Where are her cups?",
+        "Her cups are on the table.",
+        "Where are her shoes?",
+        "Her shoes are on the ground."
+      ],
+      "practice_cn": [
+        "她的钥匙在哪里？",
+        "它们在沙发上。",
+        "她的杯子在哪里？",
+        "它们在桌子上。",
+        "她的鞋子在哪里？",
+        "她的鞋子在地上。"
+      ],
+      "extension_en": [
+        "Where are her pens?",
+        "Her pens are on the desk.",
+        "Where are her pictures?",
+        "Her pictures are on the wall.",
+        "Where are her bags?",
+        "Her bags are on the floor."
+      ],
+      "extension_cn": [
+        "她的钢笔在哪里？",
+        "它们在书桌上。",
+        "她的画在哪里？",
+        "它们在墙上。",
+        "她的包在哪里？",
+        "它们在地板上。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_41_1.png",
+        "images/img_41_2.png",
+        "images/img_41_3.png",
+        "images/img_41_4.png",
+        "images/img_41_5.png",
+        "images/img_41_6.png"
+      ]
+    },
+    {
+      "id": "042",
+      "title": "042",
+      "type": "sentence_pattern",
+      "pattern": "Which is your favorite...?  /wɪtʃɪzjʊrfeɪvərɪt/  你最喜欢的是...？",
+      "pattern_phonetic": "/wɪtʃɪzjʊrfeɪvərɪt/",
+      "practice_en": [
+        "Which is your favorite drink?",
+        "My favorite drink is coke.",
+        "Which is your favorite pet?",
+        "My favorite pet is my puppy.",
+        "Which is your favorite season?",
+        "My favorite season is winter."
+      ],
+      "practice_cn": [
+        "你最喜欢的饮料是什么？",
+        "我最喜欢的饮料是可乐。",
+        "你最喜欢的宠物是什么？",
+        "我最喜欢的宠物是我的小狗。",
+        "你最喜欢的季节是什么？",
+        "我最喜欢的季节是冬天。"
+      ],
+      "extension_en": [
+        "Which is your favorite sport?",
+        "My favorite sport is football.",
+        "Which is your favorite color?",
+        "My favorite color is blue.",
+        "Which is your favorite food?",
+        "My favorite food is pizza."
+      ],
+      "extension_cn": [
+        "你最喜欢的运动是什么？",
+        "我最喜欢的运动是足球。",
+        "你最喜欢的颜色是什么？",
+        "我最喜欢的颜色是蓝色。",
+        "你最喜欢的食物是什么？",
+        "我最喜欢的食物是披萨。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_42_1.png",
+        "images/img_42_2.png",
+        "images/img_42_3.png",
+        "images/img_42_4.png",
+        "images/img_42_5.png",
+        "images/img_42_6.png"
+      ]
+    },
+    {
+      "id": "043",
+      "title": "043 词汇发音训练",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "cut  /kʌt/  切割",
+        "lunch  /lʌntʃ/  午餐",
+        "club  /klʌb/  俱乐部；社团",
+        "ear  /ɪr/  耳朵",
+        "hear  /hɪr/  听到",
+        "fear  /fɪr/  恐惧"
+      ],
+      "vocab_extensions": [
+        "jump  /dʒʌmp/  跳跃",
+        "luck  /lʌk/  运气",
+        "dear /dɪr/  亲爱的",
+        "year  /jɪr/  年"
+      ],
+      "images": [
+        "images/img_43_1.png",
+        "images/img_43_2.png",
+        "images/img_43_3.png",
+        "images/img_43_4.png",
+        "images/img_43_5.png",
+        "images/img_43_6.png",
+        "images/img_43_7.png",
+        "images/img_43_8.png",
+        "images/img_43_9.png",
+        "images/img_43_10.png"
+      ]
+    },
+    {
+      "id": "044",
+      "title": "044",
+      "type": "sentence_pattern",
+      "pattern": "I'm not a...  /aɪmna:tə/  我不是一个...",
+      "pattern_phonetic": "/aɪmna:tə/",
+      "practice_en": [
+        "I’m not a scared child.",
+        "I’m not a fast reader.",
+        "I’m not a slow runner."
+      ],
+      "practice_cn": [
+        "我不是一个胆小的孩子。",
+        "我不是一个阅读速度快的人。",
+        "我不是一个跑得慢的人。"
+      ],
+      "extension_en": [
+        "I’m not a careless kid.",
+        "I’m not a loud singer.",
+        "I’m not a lazy person."
+      ],
+      "extension_cn": [
+        "我不是一个粗心的孩子。",
+        "我不是一个唱歌大声的人。",
+        "我不是一个懒惰的人。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_44_1.png",
+        "images/img_44_2.png",
+        "images/img_44_3.png",
+        "images/img_44_4.png",
+        "images/img_44_5.png",
+        "images/img_44_6.png"
+      ]
+    },
+    {
+      "id": "045",
+      "title": "045",
+      "type": "sentence_pattern",
+      "pattern": "He isn’t very...  /hi:ɪznveri/  他不是很...",
+      "pattern_phonetic": "/hi:ɪznveri/",
+      "practice_en": [
+        "He isn’t very angry.",
+        "He isn’t very sad.",
+        "He isn’t very nervous."
+      ],
+      "practice_cn": [
+        "他不是很生气。",
+        "他不是很难过。",
+        "他不是很紧张。"
+      ],
+      "extension_en": [
+        "He isn’t very cold.",
+        "He isn’t very sick.",
+        "He isn’t very weak."
+      ],
+      "extension_cn": [
+        "他不是很冷。",
+        "他不是很不舒服。",
+        "他不是很虚弱。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_45_1.png",
+        "images/img_45_2.png",
+        "images/img_45_3.png",
+        "images/img_45_4.png",
+        "images/img_45_5.png",
+        "images/img_45_6.png"
+      ]
+    },
+    {
+      "id": "046",
+      "title": "046",
+      "type": "sentence_pattern",
+      "pattern": "You are not on the...  /ju:a:rna:ta:nðə/  你不在...上面。",
+      "pattern_phonetic": "/ju:a:rna:ta:nðə/",
+      "practice_en": [
+        "You are not on the bridge.",
+        "You are not on the swing.",
+        "You are not on the ship."
+      ],
+      "practice_cn": [
+        "你不在桥上面。",
+        "你不在秋千上面。",
+        "你不在船上面。"
+      ],
+      "extension_en": [
+        "You are not on the school bus.",
+        "You are not on the stage.",
+        "You are not on the plane."
+      ],
+      "extension_cn": [
+        "你不在校车上面。",
+        "你不在舞台上面。",
+        "你不在飞机上面。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_46_1.png",
+        "images/img_46_2.png",
+        "images/img_46_3.png",
+        "images/img_46_4.png",
+        "images/img_46_5.png",
+        "images/img_46_6.png"
+      ]
+    },
+    {
+      "id": "047",
+      "title": "047",
+      "type": "sentence_pattern",
+      "pattern": "My bag isn’t under the...  /maɪbæɡɪzntʌndərðə/  我的包不在...下面。",
+      "pattern_phonetic": "/maɪbæɡɪzntʌndərðə/",
+      "practice_en": [
+        "My bag isn't under the map.",
+        "My bag isn't under the box.",
+        "My bag isn't under the pillow."
+      ],
+      "practice_cn": [
+        "我的书包不在地图下面。",
+        "我的书包不在盒子下面。",
+        "我的书包不在枕头下面。"
+      ],
+      "extension_en": [
+        "My bag isn't under the blanket.",
+        "My bag isn't under the umbrella.",
+        "My bag isn't under the towel."
+      ],
+      "extension_cn": [
+        "我的书包不在毯子下面。",
+        "我的书包不在雨伞下面。",
+        "我的书包不在毛巾下面。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_47_1.png",
+        "images/img_47_2.png",
+        "images/img_47_3.png",
+        "images/img_47_4.png",
+        "images/img_47_5.png",
+        "images/img_47_6.png"
+      ]
+    },
+    {
+      "id": "048",
+      "title": "048",
+      "type": "sentence_pattern",
+      "pattern": "My keys aren’t in the...  /maɪki:za:ntɪnðə/  我的钥匙不在...里面。",
+      "pattern_phonetic": "/maɪki:za:ntɪnðə/",
+      "practice_en": [
+        "My keys aren’t in the box.",
+        "My keys aren’t in the pocket.",
+        "My keys aren’t in the bedroom."
+      ],
+      "practice_cn": [
+        "我的钥匙不在箱子里面。",
+        "我的钥匙不在口袋里面。",
+        "我的钥匙不在卧室里面。"
+      ],
+      "extension_en": [
+        "My keys aren’t in the closet.",
+        "My keys aren’t in the cupboard.",
+        "My keys aren’t in the dining room."
+      ],
+      "extension_cn": [
+        "我的钥匙不在衣柜里面。",
+        "我的钥匙不在橱柜里面。",
+        "我的钥匙不在餐厅里面。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_48_1.png",
+        "images/img_48_2.png",
+        "images/img_48_3.png",
+        "images/img_48_4.png",
+        "images/img_48_5.png",
+        "images/img_48_6.png"
+      ]
+    },
+    {
+      "id": "049",
+      "title": "049 词汇发音训练",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "coke  /koʊk/ 可口可乐",
+        "rose  /roʊz/  玫瑰",
+        "hope  /hoʊp/  希望",
+        "boot  /bu:t/  靴子",
+        "food  /fu:d/  食物",
+        "moon  /mu:n/  月亮"
+      ],
+      "vocab_extensions": [
+        "nose  /noʊz/  鼻子",
+        "home  /hoʊm/  家",
+        "spoon  /spu:n/  勺子",
+        "pool  /pu:l/  水池"
+      ],
+      "images": [
+        "images/img_49_1.png",
+        "images/img_49_2.png",
+        "images/img_49_3.png",
+        "images/img_49_4.png",
+        "images/img_49_5.png",
+        "images/img_49_6.png",
+        "images/img_49_7.png",
+        "images/img_49_8.png",
+        "images/img_49_9.png",
+        "images/img_49_10.png"
+      ]
+    },
+    {
+      "id": "050",
+      "title": "050",
+      "type": "sentence_pattern",
+      "pattern": "I make a lot of...  /aɪmeɪkəla:təv/  我...很多...",
+      "pattern_phonetic": "/aɪmeɪkəla:təv/",
+      "practice_en": [
+        "I make a lot of plans.",
+        "I make a lot of mistakes.",
+        "I make a lot of friends."
+      ],
+      "practice_cn": [
+        "我制定很多计划。",
+        "我犯很多错误。",
+        "我交很多朋友。"
+      ],
+      "extension_en": [
+        "I make a lot of noise.",
+        "I make a lot of cakes.",
+        "I make a lot of dishes."
+      ],
+      "extension_cn": [
+        "我制造很多噪音。",
+        "我烤很多蛋糕。",
+        "我做很多菜。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_50_1.png",
+        "images/img_50_2.png",
+        "images/img_50_3.png",
+        "images/img_50_4.png",
+        "images/img_50_5.png",
+        "images/img_50_6.png"
+      ]
+    },
+    {
+      "id": "051",
+      "title": "051",
+      "type": "sentence_pattern",
+      "pattern": "You drink a cup of ...  /judrɪŋkəkʌpəv/  你喝一杯...",
+      "pattern_phonetic": "/judrɪŋkəkʌpəv/",
+      "practice_en": [
+        "You drink a cup of coffee.",
+        "You drink a cup of green tea.",
+        "You drink a cup of warm milk."
+      ],
+      "practice_cn": [
+        "你喝一杯咖啡。",
+        "你喝一杯绿茶。",
+        "你喝一杯温牛奶。"
+      ],
+      "extension_en": [
+        "You drink a cup of orange juice.",
+        "You drink a cup of hot chocolate.",
+        "You drink a cup of hot honey water."
+      ],
+      "extension_cn": [
+        "你喝一杯橙汁。",
+        "你喝一杯热巧克力。",
+        "你喝一杯热蜂蜜水。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_51_1.png",
+        "images/img_51_2.png",
+        "images/img_51_3.png",
+        "images/img_51_4.png",
+        "images/img_51_5.png",
+        "images/img_51_6.png"
+      ]
+    },
+    {
+      "id": "052",
+      "title": "052",
+      "type": "sentence_pattern",
+      "pattern": "We live in... /wi:lɪvɪn/ 我们住在...",
+      "pattern_phonetic": "/wi:lɪvɪn/",
+      "practice_en": [
+        "We live in China.",
+        "We live in Canada.",
+        "We live in France."
+      ],
+      "practice_cn": [
+        "我们住在中国。",
+        "我们住在加拿大。",
+        "我们住在法国。"
+      ],
+      "extension_en": [
+        "We live in America.",
+        "We live in Britain.",
+        "We live in Japan."
+      ],
+      "extension_cn": [
+        "我们住在美国。",
+        "我们住在英国。",
+        "我们住在日本。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_52_1.png",
+        "images/img_52_2.png",
+        "images/img_52_3.png",
+        "images/img_52_4.png",
+        "images/img_52_5.png",
+        "images/img_52_6.png"
+      ]
+    },
+    {
+      "id": "053",
+      "title": "053",
+      "type": "sentence_pattern",
+      "pattern": "They play...on...  /ðeɪpleɪ ... a:n/  他们在... ...",
+      "pattern_phonetic": "/ðeɪpleɪ ... a:n/",
+      "practice_en": [
+        "They play basketball on Sunday.",
+        "They play tennis on Monday.",
+        "They play chess on Tuesday."
+      ],
+      "practice_cn": [
+        "他们在星期天打篮球。",
+        "他们在星期一打网球。",
+        "他们在星期二下棋。"
+      ],
+      "extension_en": [
+        "They play puzzles on Wednesday.",
+        "They play the piano on Thursday.",
+        "They play the violin on Friday."
+      ],
+      "extension_cn": [
+        "他们在星期三玩拼图。",
+        "他们在星期四弹钢琴。",
+        "他们在星期五拉小提琴。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_53_1.png",
+        "images/img_53_2.png",
+        "images/img_53_3.png",
+        "images/img_53_4.png",
+        "images/img_53_5.png",
+        "images/img_53_6.png"
+      ]
+    },
+    {
+      "id": "054",
+      "title": "054",
+      "type": "sentence_pattern",
+      "pattern": "The boys have a...  /ðəbɔɪzævə/  男孩们有一...",
+      "pattern_phonetic": "/ðəbɔɪzævə/",
+      "practice_en": [
+        "The boys have a fast car.",
+        "The boys have a black cat.",
+        "The boys have a blue boat."
+      ],
+      "practice_cn": [
+        "男孩们有一辆快车。",
+        "男孩们有一只黑猫。",
+        "男孩们有一条蓝船。"
+      ],
+      "extension_en": [
+        "The boys have a heavy box.",
+        "The boys have a little house.",
+        "The boys have a small dog."
+      ],
+      "extension_cn": [
+        "男孩们有一个重箱子。",
+        "男孩们有一间小房子。",
+        "男孩们有一只小狗。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_54_1.png",
+        "images/img_54_2.png",
+        "images/img_54_3.png",
+        "images/img_54_4.png",
+        "images/img_54_5.png",
+        "images/img_54_6.png"
+      ]
+    },
+    {
+      "id": "055",
+      "title": "055",
+      "type": "sentence_pattern",
+      "pattern": "The girls want ...  /ðəɡə:rlzwa:nt/  女孩们想要...",
+      "pattern_phonetic": "/ðəɡə:rlzwa:nt/",
+      "practice_en": [
+        "The girls want balloons.",
+        "The girls want pink dolls.",
+        "The girls want big ice-creams."
+      ],
+      "practice_cn": [
+        "女孩们想要气球。",
+        "女孩们想要粉色娃娃。",
+        "女孩们想要大冰淇淋。"
+      ],
+      "extension_en": [
+        "The girls want pretty flowers.",
+        "The girls want long holidays.",
+        "The girls want new blouses."
+      ],
+      "extension_cn": [
+        "女孩们想要漂亮的花。",
+        "女孩们想要长假。",
+        "女孩们想要新衬衫。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_55_1.png",
+        "images/img_55_2.png",
+        "images/img_55_3.png",
+        "images/img_55_4.png",
+        "images/img_55_5.png",
+        "images/img_55_6.png"
+      ]
+    },
+    {
+      "id": "056",
+      "title": "056",
+      "type": "sentence_pattern",
+      "pattern": "He always likes to...  /hi:ˈɔ:lweɪzlaɪkstə/  他总是喜欢...",
+      "pattern_phonetic": "/hi:ˈɔ:lweɪzlaɪkstə/",
+      "practice_en": [
+        "He always likes to watch birds.",
+        "He always likes to ride bikes.",
+        "He always likes to run fast."
+      ],
+      "practice_cn": [
+        "他总是喜欢观察小鸟。",
+        "他总是喜欢骑自行车。",
+        "他总是喜欢跑得快。"
+      ],
+      "extension_en": [
+        "He always likes to ask questions.",
+        "He always likes to climb trees.",
+        "He always likes to sing loudly."
+      ],
+      "extension_cn": [
+        "他总是喜欢提问。",
+        "他总是喜欢爬树。",
+        "他总是喜欢大声唱歌。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_56_1.png",
+        "images/img_56_2.png",
+        "images/img_56_3.png",
+        "images/img_56_4.png",
+        "images/img_56_5.png",
+        "images/img_56_6.png"
+      ]
+    },
+    {
+      "id": "057",
+      "title": "057",
+      "type": "sentence_pattern",
+      "pattern": "She usually goes to...  /ʃi:ˈju:ʒu:əliɡoʊztə/  她通常去...",
+      "pattern_phonetic": "/ʃi:ˈju:ʒu:əliɡoʊztə/",
+      "practice_en": [
+        "She usually goes to school on foot.",
+        "She usually goes to the lake by boat.",
+        "She usually goes to the pool by bike."
+      ],
+      "practice_cn": [
+        "她通常走路去上学。",
+        "她通常乘船去湖边。",
+        "她通常骑自行车去游泳池。"
+      ],
+      "extension_en": [
+        "She usually goes to town by taxi.",
+        "She usually goes to the farm by truck.",
+        "She usually goes to the city by train."
+      ],
+      "extension_cn": [
+        "她通常乘出租车去镇上。",
+        "她通常坐卡车去农场。",
+        "她通常坐火车去城市。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_57_1.png",
+        "images/img_57_2.png",
+        "images/img_57_3.png",
+        "images/img_57_4.png",
+        "images/img_57_5.png",
+        "images/img_57_6.png"
+      ]
+    },
+    {
+      "id": "058",
+      "title": "058 词汇发音训练",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "age /eɪdʒ/ 年龄",
+        "snake /sneɪk/ 蛇",
+        "grape /ɡreɪp/ 葡萄",
+        "answer /ˈænsər/ 答案",
+        "plan /plæn/ 计划",
+        "hand /hænd/ 手"
+      ],
+      "vocab_extensions": [
+        "plate /pleɪt/ 盘子",
+        "vase /veɪz/ 花瓶",
+        "animal /ˈænɪməl/ 动物",
+        "pan /pæn/ 平底锅"
+      ],
+      "images": [
+        "images/img_58_1.png",
+        "images/img_58_2.png",
+        "images/img_58_3.png",
+        "images/img_58_4.png",
+        "images/img_58_5.png",
+        "images/img_58_6.png",
+        "images/img_58_7.png",
+        "images/img_58_8.png",
+        "images/img_58_9.png",
+        "images/img_58_10.png"
+      ]
+    },
+    {
+      "id": "059",
+      "title": "059",
+      "type": "sentence_pattern",
+      "pattern": "Do you have a...?  /du:ju:hævə/  你有……吗？",
+      "pattern_phonetic": "/du:ju:hævə/",
+      "practice_en": [
+        "Do you have a lamp?",
+        "Yes, I do.",
+        "Do you have a ruler?",
+        "No, I don’t.",
+        "Do you have a pencil case?",
+        "No, I don’t."
+      ],
+      "practice_cn": [
+        "你有台灯吗？",
+        "是的，我有。",
+        "你有尺子吗？",
+        "不，我没有。",
+        "你有铅笔盒吗？",
+        "不，我没有。"
+      ],
+      "extension_en": [
+        "Do you have a study?",
+        "Yes, I do.",
+        "Do you have a computer?",
+        "Yes, I do.",
+        "Do you have a suitcase?",
+        "No, I don’t."
+      ],
+      "extension_cn": [
+        "你有书房吗？",
+        "是的，我有。",
+        "你有电脑吗？",
+        "是的，我有。",
+        "你有行李箱吗？",
+        "不，我没有。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_59_1.png",
+        "images/img_59_2.png",
+        "images/img_59_3.png",
+        "images/img_59_4.png",
+        "images/img_59_5.png",
+        "images/img_59_6.png"
+      ]
+    },
+    {
+      "id": "060",
+      "title": "060",
+      "type": "sentence_pattern",
+      "pattern": "Do the teachers walk to...?  /du:ðəˈti:ʧərzwɔ:ktu:/  老师们步行去……吗？",
+      "pattern_phonetic": "/du:ðəˈti:ʧərzwɔ:ktu:/",
+      "practice_en": [
+        "Do the teachers walk to the cafe?",
+        "Yes, they do.",
+        "Do the teachers walk to the museum?",
+        "Yes, they do.",
+        "Do the teachers walk to the concert?",
+        "No, they don’t."
+      ],
+      "practice_cn": [
+        "老师们步行去咖啡馆吗？",
+        "是的，他们是。",
+        "老师们步行去博物馆吗？",
+        "是的，他们是。",
+        "老师们步行去音乐会吗？",
+        "不，他们不是。"
+      ],
+      "extension_en": [
+        "Do the teachers walk to the bank?",
+        "No, they don’t.",
+        "Do the teachers walk to the sports field?",
+        "No, they don’t.",
+        "Do the teachers walk to the city center?",
+        "Yes, they do."
+      ],
+      "extension_cn": [
+        "老师们步行去银行吗？",
+        "不，他们不是。",
+        "老师们步行去运动场吗？",
+        "不，他们不是。",
+        "老师们步行去市中心吗？",
+        "是的，他们是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_60_1.png",
+        "images/img_60_2.png",
+        "images/img_60_3.png",
+        "images/img_60_4.png",
+        "images/img_60_5.png",
+        "images/img_60_6.png"
+      ]
+    },
+    {
+      "id": "061",
+      "title": "061",
+      "type": "sentence_pattern",
+      "pattern": "Do the boys like to read...?  /du:ðəbɔɪzlaɪktu:ri:d/  男孩们喜欢读……吗？",
+      "pattern_phonetic": "/du:ðəbɔɪzlaɪktu:ri:d/",
+      "practice_en": [
+        "Do the boys like to read stories?",
+        "Yes, they do.",
+        "Do the boys like to read comics?",
+        "Yes they do.",
+        "Do the boys like to read newspaper?",
+        "No, they don’t."
+      ],
+      "practice_cn": [
+        "男孩们喜欢读故事书吗？",
+        "是的，他们喜欢。",
+        "男孩们喜欢看漫画书吗？",
+        "是的，他们喜欢。",
+        "男孩们喜欢看报纸吗？",
+        "不，他们不喜欢。"
+      ],
+      "extension_en": [
+        "Do the boys like to read jokes?",
+        "Yes, they do.",
+        "Do the boys like to read magazines?",
+        "No, they don’t.",
+        "Do the boys like to read science books?",
+        "No, they don’t."
+      ],
+      "extension_cn": [
+        "男孩们喜欢读笑话吗？",
+        "是的，他们喜欢。",
+        "男孩们喜欢看杂志吗？",
+        "不，他们不喜欢。",
+        "男孩们喜欢读科学书籍吗？",
+        "不，他们不喜欢。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_61_1.png",
+        "images/img_61_2.png",
+        "images/img_61_3.png",
+        "images/img_61_4.png",
+        "images/img_61_5.png",
+        "images/img_61_6.png"
+      ]
+    },
+    {
+      "id": "062",
+      "title": "062",
+      "type": "sentence_pattern",
+      "pattern": "Does he always enjoy...?  /dʌzi:ˈɔ:lweɪzɪnˈʤɔɪ/  他总是享受……吗？",
+      "pattern_phonetic": "/dʌzi:ˈɔ:lweɪzɪnˈʤɔɪ/",
+      "practice_en": [
+        "Does he always enjoy the weekend?",
+        "Yes, he does.",
+        "Does he always enjoy fishing?",
+        "Yes, he does.",
+        "Does he always enjoy listening to music?",
+        "No, he doesn’t."
+      ],
+      "practice_cn": [
+        "他总是享受周末吗？",
+        "是的，他是。",
+        "他总是享受钓鱼吗？",
+        "是的，他是。",
+        "他总是享受听音乐吗？",
+        "不，他不是。"
+      ],
+      "extension_en": [
+        "Does he always enjoy a sunny day?",
+        "Yes, he does.",
+        "Does he always enjoy jogging?",
+        "No, he doesn’t.",
+        "Does he always enjoy watching cartoons?",
+        "No, he doesn’t."
+      ],
+      "extension_cn": [
+        "他总是享受晴天吗？",
+        "是的，他是。",
+        "他总是享受慢跑吗？",
+        "不，他不是。",
+        "他总是享受看卡通片吗？",
+        "不，他不是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_62_1.png",
+        "images/img_62_2.png",
+        "images/img_62_3.png",
+        "images/img_62_4.png",
+        "images/img_62_5.png",
+        "images/img_62_6.png"
+      ]
+    },
+    {
+      "id": "063",
+      "title": "063",
+      "type": "sentence_pattern",
+      "pattern": "Does she often visit her...?  /dʌzʃi:ˈɔ:fənˈvɪzɪtər/  她经常拜访她的……吗？",
+      "pattern_phonetic": "/dʌzʃi:ˈɔ:fənˈvɪzɪtər/",
+      "practice_en": [
+        "Does she often visit her niece?",
+        "Yes, she does.",
+        "Does she often visit her best friend?",
+        "No, she doesn’t.",
+        "Does she often visit her old school?",
+        "No, she doesn’t."
+      ],
+      "practice_cn": [
+        "她经常看望她的侄女吗？",
+        "是的，她是。",
+        "她经常拜访她最好的朋友吗？",
+        "不，她不是。",
+        "她经常回访她的母校吗？",
+        "不，她不是。"
+      ],
+      "extension_en": [
+        "Does she often visit her nephew?",
+        "No, she doesn’t.",
+        "Does she often visit her grandmother?",
+        "Yes, she does.",
+        "Does she often visit her art club?",
+        "Yes, she does."
+      ],
+      "extension_cn": [
+        "她经常看望她的侄子吗？",
+        "不，她不是。",
+        "她经常看望她的祖母吗？",
+        "是的，她是。",
+        "她经常去她的艺术俱乐部吗？",
+        "是的，她是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_63_1.png",
+        "images/img_63_2.png",
+        "images/img_63_3.png",
+        "images/img_63_4.png",
+        "images/img_63_5.png",
+        "images/img_63_6.png"
+      ]
+    },
+    {
+      "id": "064",
+      "title": "064",
+      "type": "sentence_pattern",
+      "pattern": "Does it bark at...?  /dʌzɪtba:rkæt/  它会对着……叫吗？",
+      "pattern_phonetic": "/dʌzɪtba:rkæt/",
+      "practice_en": [
+        "Does it bark at the tree?",
+        "No, it doesn’t.",
+        "Does it bark at the big truck?",
+        "Yes, it does.",
+        "Does it bark at the mail man?",
+        "Yes, it does."
+      ],
+      "practice_cn": [
+        "它对着树叫吗？",
+        "不，它不会。",
+        "它对着大卡车叫吗？",
+        "是的，它会。",
+        "它对着邮递员叫吗？",
+        "是的，它会。"
+      ],
+      "extension_en": [
+        "Does it bark at the car?",
+        "No, it doesn’t.",
+        "Does it bark at the mouses?",
+        "No, it doesn’t.",
+        "Does it bark at the neighbor's cat?",
+        "Yes, it does."
+      ],
+      "extension_cn": [
+        "它对着汽车叫吗？",
+        "不，它不会。",
+        "它对着老鼠叫吗？",
+        "不，它不会。",
+        "它对着邻居的猫叫吗？",
+        "是的，它会。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_64_1.png",
+        "images/img_64_2.png",
+        "images/img_64_3.png",
+        "images/img_64_4.png",
+        "images/img_64_5.png",
+        "images/img_64_6.png"
+      ]
+    },
+    {
+      "id": "065",
+      "title": "065",
+      "type": "sentence_pattern",
+      "pattern": "Does your father watch...?  /dʌzjɔ:rˈfa:ðərwa:ʧ/  你的父亲看……吗？",
+      "pattern_phonetic": "/dʌzjɔ:rˈfa:ðərwa:ʧ/",
+      "practice_en": [
+        "Does your father watch the news?",
+        "Yes, he does.",
+        "Does your father watch old movies?",
+        "Yes, he does.",
+        "Does your father watch the sunrise?",
+        "No, he doesn’t."
+      ],
+      "practice_cn": [
+        "你的父亲看新闻吗？",
+        "是的，他看。",
+        "你的父亲看老电影吗？",
+        "是的，他看。",
+        "你的父亲看日出吗？",
+        "不，他不看。"
+      ],
+      "extension_en": [
+        "Does your father watch TV shows?",
+        "No, he doesn’t.",
+        "Does your father watch football games?",
+        "No, he doesn’t.",
+        "Does your father watch the sunset?",
+        "Yes, he does."
+      ],
+      "extension_cn": [
+        "你的父亲看电视节目吗？",
+        "不，他不看。",
+        "你的父亲看足球比赛吗？",
+        "不，他不看。",
+        "你的父亲看日落吗？",
+        "是的，他看。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_65_1.png",
+        "images/img_65_2.png",
+        "images/img_65_3.png",
+        "images/img_65_4.png",
+        "images/img_65_5.png",
+        "images/img_65_6.png"
+      ]
+    },
+    {
+      "id": "066",
+      "title": "066",
+      "type": "sentence_pattern",
+      "pattern": "Does his sister sit on the...?  /dʌzɪzˈsɪstərsɪta:nðə/  他的妹妹坐在……上吗？",
+      "pattern_phonetic": "/dʌzɪzˈsɪstərsɪta:nðə/",
+      "practice_en": [
+        "Does his sister sit on the grass?",
+        "No, she doesn’t.",
+        "Does his sister sit on the rock?",
+        "No, she doesn’t.",
+        "Does his sister sit on the seesaw?",
+        "Yes, she does."
+      ],
+      "practice_cn": [
+        "他的妹妹坐在草地上吗？",
+        "不，她不坐。",
+        "他的妹妹坐在岩石上吗？",
+        "不，她不坐。",
+        "他的妹妹坐在跷跷板上吗？",
+        "是的，她坐。"
+      ],
+      "extension_en": [
+        "Does his sister sit on the step?",
+        "No, she doesn’t.",
+        "Does his sister sit on the bench?",
+        "Yes, she does.",
+        "Does his sister sit on the ground?",
+        "Yes, she does."
+      ],
+      "extension_cn": [
+        "他的妹妹坐在台阶上吗？",
+        "不，她不坐。",
+        "他的妹妹坐在长椅上吗？",
+        "是的，她坐。",
+        "他的妹妹坐在地上吗？",
+        "是的，她坐。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_66_1.png",
+        "images/img_66_2.png",
+        "images/img_66_3.png",
+        "images/img_66_4.png",
+        "images/img_66_5.png",
+        "images/img_66_6.png"
+      ]
+    },
+    {
+      "id": "067",
+      "title": "067 词汇发音训练",
+      "type": "vocab_pronunciation",
+      "pattern": "",
+      "pattern_phonetic": "",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "ten  /ten/  十",
+        "enter  /ˈentər/  进入",
+        "send  /send/  发送",
+        "ill  /ɪl/  生病的",
+        "pill  /pɪl/  药丸",
+        "bill  /bɪl/  账单"
+      ],
+      "vocab_extensions": [
+        "end  /end/  结束",
+        "French  /frentʃ/  法国人；法国的",
+        "skill  /skɪl/  技能",
+        "fill  /fɪl/  填满"
+      ],
+      "images": [
+        "images/img_67_1.png",
+        "images/img_67_10.png",
+        "images/img_67_2.png",
+        "images/img_67_3.png",
+        "images/img_67_4.png",
+        "images/img_67_5.png",
+        "images/img_67_6.png",
+        "images/img_67_7.png",
+        "images/img_67_8.png",
+        "images/img_67_9.png"
+      ]
+    },
+    {
+      "id": "068",
+      "title": "068",
+      "type": "sentence_pattern",
+      "pattern": "What do you usually have for ...?  /wə  du:  ju: ˈju:  ʒuə  li  hæv  fɔ:r/ 你通常...吃什么？",
+      "pattern_phonetic": "/wə  du:  ju: ˈju:  ʒuə  li  hæv  fɔ:r/",
+      "practice_en": [],
+      "practice_cn": [],
+      "extension_en": [],
+      "extension_cn": [],
+      "vocab_words": [
+        "What do you usually have for breakfast?",
+        "你早餐通常吃什么？",
+        "I usually have yogurt.",
+        "我通常吃酸奶。",
+        "What do you usually have for breakfast?",
+        "你早餐通常吃什么？",
+        "I usually have toast.",
+        "我通常吃吐司。",
+        "What do you usually have for breakfast?",
+        "你早餐通常吃什么？",
+        "I usually have cookies.",
+        "我通常吃饼干。"
+      ],
+      "vocab_extensions": [
+        "What do you usually have for breakfast?",
+        "你早餐通常吃什么？",
+        "I usually have bagel.",
+        "我通常吃面包。",
+        "What do you usually have for breakfast?",
+        "你早餐通常吃什么？",
+        "I usually have pancakes.",
+        "我通常吃煎饼。",
+        "What do you usually have for breakfast?",
+        "你早餐通常吃什么？",
+        "I usually have sandwiches.",
+        "我通常吃三明治。"
+      ],
+      "images": [
+        "images/img_68_1.png",
+        "images/img_68_2.png",
+        "images/img_68_3.png",
+        "images/img_68_4.png",
+        "images/img_68_5.png",
+        "images/img_68_6.png"
+      ]
+    },
+    {
+      "id": "069",
+      "title": "069",
+      "type": "sentence_pattern",
+      "pattern": "What do you often eat for...?  /wə  du:  ju: ˈɔfə  ni:t  fɔ:r/ 你经常...吃什么？",
+      "pattern_phonetic": "/wə  du:  ju: ˈɔfə  ni:t  fɔ:r/",
+      "practice_en": [
+        "What do you often eat for dinner?",
+        "I often eat pizzas or cakes.",
+        "What do you often eat for dinner?",
+        "I often eat beef or chicken.",
+        "What do you often eat for dinner?",
+        "I often eat fish or steak."
+      ],
+      "practice_cn": [
+        "你晚餐经常吃什么？",
+        "我经常吃披萨或者蛋糕。",
+        "你晚餐经常吃什么？",
+        "我经常吃牛肉或者鸡肉。",
+        "你晚餐经常吃什么？",
+        "我经常吃鱼或者牛排。"
+      ],
+      "extension_en": [
+        "What do you often eat for dinner?",
+        "I often eat noodles or rice.",
+        "What do you often eat for dinner?",
+        "I often eat pork or mutton.",
+        "What do you often eat for dinner?",
+        "I often eat salad or corn."
+      ],
+      "extension_cn": [
+        "你晚餐经常吃什么？",
+        "我经常吃面条或者米饭。",
+        "你晚餐经常吃什么？",
+        "我经常吃猪肉或者羊肉。",
+        "你晚餐经常吃什么？",
+        "我经常吃沙拉或者玉米。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_69_1.png",
+        "images/img_69_2.png",
+        "images/img_69_3.png",
+        "images/img_69_4.png",
+        "images/img_69_5.png",
+        "images/img_69_6.png"
+      ]
+    },
+    {
+      "id": "070",
+      "title": "070",
+      "type": "sentence_pattern",
+      "pattern": "Where do we play after ...?  /wer  du:  wi:  pleɪ ˈa:f  tər/ 我们在...后在哪里玩？",
+      "pattern_phonetic": "/wer  du:  wi:  pleɪ ˈa:f  tər/",
+      "practice_en": [
+        "Where do we play after school?",
+        "We play at the juice shop.",
+        "Where do we play after school?",
+        "We play in the backyard.",
+        "Where do we play after school?",
+        "We play near the post office."
+      ],
+      "practice_cn": [
+        "我们放学后在哪里玩？",
+        "我们在果汁店玩。",
+        "我们放学后在哪里玩？",
+        "我们在后院里玩。",
+        "我们放学后在哪里玩？",
+        "我们在邮局附近玩。"
+      ],
+      "extension_en": [
+        "Where do we play after school?",
+        "We play at the science museum.",
+        "Where do we play after school?",
+        "We play in the treehouse.",
+        "Where do we play after school?",
+        "We play near the bridge."
+      ],
+      "extension_cn": [
+        "我们放学后在哪里玩？",
+        "我们在科技馆玩。",
+        "我们放学后在哪里玩？",
+        "我们在树屋里玩。",
+        "我们放学后在哪里玩？",
+        "我们在桥附近玩。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_70_1.png",
+        "images/img_70_2.png",
+        "images/img_70_3.png",
+        "images/img_70_4.png",
+        "images/img_70_5.png",
+        "images/img_70_6.png"
+      ]
+    },
+    {
+      "id": "071",
+      "title": "071",
+      "type": "sentence_pattern",
+      "pattern": "When do they go to ...?  /wen  du:  ðeɪ  ɡoʊ  tu:/  他们什么时候...？",
+      "pattern_phonetic": "/wen  du:  ðeɪ  ɡoʊ  tu:/",
+      "practice_en": [
+        "When do they go to bed?",
+        "They go to bed at nine p.m..",
+        "When do they go to the farm?",
+        "They go to the farm at six a.m..",
+        "When do they go to the hair salon?",
+        "They go to the hair salon at eight p.m.."
+      ],
+      "practice_cn": [
+        "他们什么时候睡觉？",
+        "他们晚上九点睡觉。",
+        "他们什么时候去农场？",
+        "他们早上六点去农场。",
+        "他们什么时候去理发店？",
+        "他们晚上八点去理发店。"
+      ],
+      "extension_en": [
+        "When do they go to the riverbank?",
+        "They go to the riverbank at six p.m..",
+        "When do they go to the train station?",
+        "They go to the train station at seven a.m..",
+        "When do they go to the grocery store?",
+        "They go to the grocery store at eight a.m.."
+      ],
+      "extension_cn": [
+        "他们什么时候去河边？",
+        "他们晚上六点去河边。",
+        "他们什么时候去火车站？",
+        "他们早上七点去火车站。",
+        "他们什么时候去杂货店？",
+        "他们早上八点去杂货店。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_71_1.png",
+        "images/img_71_2.png",
+        "images/img_71_3.png",
+        "images/img_71_4.png",
+        "images/img_71_5.png",
+        "images/img_71_6.png"
+      ]
+    },
+    {
+      "id": "072",
+      "title": "072",
+      "type": "sentence_pattern",
+      "pattern": "What weather does he like best?  /wə ˈwe  ðər  dʌ  zi:  laɪk  best/ 他最喜欢什么天气？",
+      "pattern_phonetic": "/wə ˈwe  ðər  dʌ  zi:  laɪk  best/",
+      "practice_en": [
+        "What weather does he like best?",
+        "He likes sunny days best.",
+        "What weather does he like best?",
+        "He likes rainy days best.",
+        "What weather does he like best?",
+        "He likes windy days best."
+      ],
+      "practice_cn": [
+        "他最喜欢什么天气？",
+        "他最喜欢晴天。",
+        "他最喜欢什么天气？",
+        "他最喜欢雨天。",
+        "他最喜欢什么天气？",
+        "他最喜欢刮风天。"
+      ],
+      "extension_en": [
+        "What weather does he like best?",
+        "He likes snowy days best.",
+        "What weather does he like best?",
+        "He likes cloudy days best.",
+        "What weather does he like best?",
+        "He likes foggy days best."
+      ],
+      "extension_cn": [
+        "他最喜欢什么天气？",
+        "他最喜欢下雪天。",
+        "他最喜欢什么天气？",
+        "他最喜欢多云天气。",
+        "他最喜欢什么天气？",
+        "他最喜欢有雾的天气。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_72_1.png",
+        "images/img_72_2.png",
+        "images/img_72_3.png",
+        "images/img_72_4.png",
+        "images/img_72_5.png",
+        "images/img_72_6.png"
+      ]
+    },
+    {
+      "id": "073",
+      "title": "073",
+      "type": "sentence_pattern",
+      "pattern": "I don’t want to get ...  /aɪ  doʊnt  wa:n  tu:  ɡet/ 我不想...",
+      "pattern_phonetic": "/aɪ  doʊnt  wa:n  tu:  ɡet/",
+      "practice_en": [
+        "I don't want to get sick.",
+        "I don't want to get hurt.",
+        "I don't want to get wet in the rain."
+      ],
+      "practice_cn": [
+        "我不想生病。",
+        "我不想受伤。",
+        "我不想被雨淋湿。"
+      ],
+      "extension_en": [
+        "I don't want to get lost.",
+        "I don't want to get dirty.",
+        "I don't want to get late for school."
+      ],
+      "extension_cn": [
+        "我不想迷路。",
+        "我不想把身上弄脏。",
+        "我不想上学迟到。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_73_1.png",
+        "images/img_73_2.png",
+        "images/img_73_3.png",
+        "images/img_73_4.png",
+        "images/img_73_5.png",
+        "images/img_73_6.png"
+      ]
+    },
+    {
+      "id": "074",
+      "title": "074",
+      "type": "sentence_pattern",
+      "pattern": "We don’t speak...  /wi:  doʊnt  spi:k/ 我们不说...",
+      "pattern_phonetic": "/wi:  doʊnt  spi:k/",
+      "practice_en": [
+        "We don’t speak English.",
+        "We don’t speak German.",
+        "We don’t speak Korean."
+      ],
+      "practice_cn": [
+        "我们不说英语。",
+        "我们不说德语。",
+        "我们不说韩语。"
+      ],
+      "extension_en": [
+        "We don’t speak Italian.",
+        "We don’t speak Spanish.",
+        "We don’t speak Russian."
+      ],
+      "extension_cn": [
+        "我们不说意大利语。",
+        "我们不说西班牙语。",
+        "我们不说俄语。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_74_1.png",
+        "images/img_74_2.png",
+        "images/img_74_3.png",
+        "images/img_74_4.png",
+        "images/img_74_5.png",
+        "images/img_74_6.png"
+      ]
+    },
+    {
+      "id": "075",
+      "title": "075",
+      "type": "sentence_pattern",
+      "pattern": "It doesn’t have any...  /ɪ  ˈdʌ  zn  tæ  vˈe  ni/ 它没有任何...",
+      "pattern_phonetic": "/ɪ  ˈdʌ  zn  tæ  vˈe  ni/",
+      "practice_en": [
+        "It doesn't have any water.",
+        "It doesn't have any sugar.",
+        "It doesn't have any salt."
+      ],
+      "practice_cn": [
+        "它没有任何水。",
+        "它没有任何糖。",
+        "它没有任何盐。"
+      ],
+      "extension_en": [
+        "It doesn't have any butter.",
+        "It doesn't have any cheese.",
+        "It doesn't have any chocolate."
+      ],
+      "extension_cn": [
+        "它没有任何黄油。",
+        "它没有任何奶酪。",
+        "它没有任何巧克力。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_75_1.png",
+        "images/img_75_2.png",
+        "images/img_75_3.png",
+        "images/img_75_4.png",
+        "images/img_75_5.png",
+        "images/img_75_6.png"
+      ]
+    },
+    {
+      "id": "076",
+      "title": "076",
+      "type": "sentence_pattern",
+      "pattern": "He doesn’t get much...  /hi: ˈdʌ  znt ɡet  mʌtʃ/ 他得不到很多...",
+      "pattern_phonetic": "/hi: ˈdʌ  znt ɡet  mʌtʃ/",
+      "practice_en": [
+        "He doesn’t get much help.",
+        "He doesn’t get much homework.",
+        "He doesn’t get much pocket money."
+      ],
+      "practice_cn": [
+        "他在学习上得不到太多帮助。",
+        "他没有很多家庭作业。",
+        "他拿到的零花钱不多。"
+      ],
+      "extension_en": [
+        "He doesn’t get much exercise.",
+        "He doesn’t get much practice.",
+        "He doesn’t get much fresh air."
+      ],
+      "extension_cn": [
+        "他运动量不多。",
+        "他的练习量不多。",
+        "他呼吸不到太多新鲜空气。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_76_1.png",
+        "images/img_76_2.png",
+        "images/img_76_3.png",
+        "images/img_76_4.png",
+        "images/img_76_5.png",
+        "images/img_76_6.png"
+      ]
+    },
+    {
+      "id": "077",
+      "title": "077",
+      "type": "sentence_pattern",
+      "pattern": "The cat doesn't sleep...  /ðə  kæt ˈdʌ  znt sli:p/  这只猫不睡在...",
+      "pattern_phonetic": "/ðə  kæt ˈdʌ  znt sli:p/",
+      "practice_en": [
+        "The cat doesn't sleep in a box.",
+        "The cat doesn't sleep in the basket.",
+        "The cat doesn't sleep on the mat."
+      ],
+      "practice_cn": [
+        "这只猫不在盒子里睡觉。",
+        "这只猫不在篮子里睡觉。",
+        "这只猫不在垫子上睡觉。"
+      ],
+      "extension_en": [
+        "The cat doesn't sleep in the house.",
+        "The cat doesn't sleep on the blanket.",
+        "The cat doesn't sleep on the pillow."
+      ],
+      "extension_cn": [
+        "这只猫不在这个房子里睡觉。",
+        "这只猫不在红毯子上睡觉。",
+        "这只猫不在枕头上睡觉。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_77_1.png",
+        "images/img_77_2.png",
+        "images/img_77_3.png",
+        "images/img_77_4.png",
+        "images/img_77_5.png",
+        "images/img_77_6.png"
+      ]
+    },
+    {
+      "id": "078",
+      "title": "078",
+      "type": "sentence_pattern",
+      "pattern": "I will be a...  /aɪ  wɪl  bi:  ə/  我将会成为一名...",
+      "pattern_phonetic": "/aɪ  wɪl  bi:  ə/",
+      "practice_en": [
+        "I will be a tailor.",
+        "I’ll be a zookeeper.",
+        "I’ll be a tour guide."
+      ],
+      "practice_cn": [
+        "我将会成为一名裁缝。",
+        "我将会成为一名动物园管理员。",
+        "我将会成为一名导游。"
+      ],
+      "extension_en": [
+        "I will be a florist.",
+        "I will be a reporter.",
+        "I'll be a film director."
+      ],
+      "extension_cn": [
+        "我将会成为一名花匠。",
+        "我将会成为一名记者。",
+        "我将会成为一名电影导演。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_78_1.png",
+        "images/img_78_2.png",
+        "images/img_78_3.png",
+        "images/img_78_4.png",
+        "images/img_78_5.png",
+        "images/img_78_6.png"
+      ]
+    },
+    {
+      "id": "079",
+      "title": "079",
+      "type": "sentence_pattern",
+      "pattern": "I'll be one of the... /aɪlbi:wʌnəvðə/ 我将成为...之一",
+      "pattern_phonetic": "/aɪlbi:wʌnəvðə/",
+      "practice_en": [
+        "I'll be one of the winners.",
+        "I'll be one of the story writers.",
+        "I'll be one of the future leaders."
+      ],
+      "practice_cn": [
+        "我将成为获胜者之一。",
+        "我将成为故事创作者之一。",
+        "我将成为未来的领导者之一。"
+      ],
+      "extension_en": [
+        "I will be one of the brave explorers.",
+        "I will be one of the smart scientists.",
+        "I will be one of the helpful volunteers."
+      ],
+      "extension_cn": [
+        "我将成为勇敢的探险家之一。",
+        "我将成为聪明的科学家之一。",
+        "我将成为乐于助人的志愿者之一。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_79_1.png",
+        "images/img_79_2.png",
+        "images/img_79_3.png",
+        "images/img_79_4.png",
+        "images/img_79_5.png",
+        "images/img_79_6.png"
+      ]
+    },
+    {
+      "id": "080",
+      "title": "080",
+      "type": "sentence_pattern",
+      "pattern": "I’ll buy a...  /aɪlbaɪə/  我要买一个...",
+      "pattern_phonetic": "/aɪlbaɪə/",
+      "practice_en": [
+        "I’ll buy a yellow umbrella.",
+        "I'll buy a shiny bell.",
+        "I'll buy a ball pen."
+      ],
+      "practice_cn": [
+        "我要买一把黄色的雨伞。",
+        "我要买一个闪亮的铃铛。",
+        "我要买一支圆珠笔。"
+      ],
+      "extension_en": [
+        "I'll buy a beautiful flower.",
+        "I’ll buy a comic book.",
+        "I’ll buy a new toothbrush."
+      ],
+      "extension_cn": [
+        "我要买一枝漂亮的花。",
+        "我要买一本漫画书。",
+        "我要买一把新牙刷。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_80_1.png",
+        "images/img_80_2.png",
+        "images/img_80_3.png",
+        "images/img_80_4.png",
+        "images/img_80_5.png",
+        "images/img_80_6.png"
+      ]
+    },
+    {
+      "id": "081",
+      "title": "081",
+      "type": "sentence_pattern",
+      "pattern": "She'll open the...  /ʃi:loʊpənðə/  她会打开...",
+      "pattern_phonetic": "/ʃi:loʊpənðə/",
+      "practice_en": [
+        "She'll open the window.",
+        "She'll open the curtains.",
+        "She'll open the paper bag."
+      ],
+      "practice_cn": [
+        "她会打开窗户。",
+        "她会拉开窗帘。",
+        "她会打开那个纸袋。"
+      ],
+      "extension_en": [
+        "She'll open the lunchbox.",
+        "She'll open the storybook.",
+        "She'll open the birthday present."
+      ],
+      "extension_cn": [
+        "她会打开饭盒。",
+        "她会翻开故事书。",
+        "她会打开生日礼物。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_81_1.png",
+        "images/img_81_2.png",
+        "images/img_81_3.png",
+        "images/img_81_4.png",
+        "images/img_81_5.png",
+        "images/img_81_6.png"
+      ]
+    },
+    {
+      "id": "082",
+      "title": "082",
+      "type": "sentence_pattern",
+      "pattern": "He'll find a way to...  /hi:lfaɪndəweɪtə/  他会找到...的办法",
+      "pattern_phonetic": "/hi:lfaɪndəweɪtə/",
+      "practice_en": [
+        "He'll find a way to fix the toy.",
+        "He'll find a way to win the game.",
+        "He'll find a way to help his friend."
+      ],
+      "practice_cn": [
+        "他会找到办法修好这个玩具。",
+        "他会找到办法赢得比赛。",
+        "他会找到办法帮助他的朋友。"
+      ],
+      "extension_en": [
+        "He'll find a way to build a treehouse.",
+        "He'll find a way to save his money.",
+        "He'll find a way to cross the river."
+      ],
+      "extension_cn": [
+        "他会找到办法建一个树屋。",
+        "他会找到办法存钱。",
+        "他会找到办法过河。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_82_1.png",
+        "images/img_82_2.png",
+        "images/img_82_3.png",
+        "images/img_82_4.png",
+        "images/img_82_5.png",
+        "images/img_82_6.png"
+      ]
+    },
+    {
+      "id": "083",
+      "title": "083",
+      "type": "sentence_pattern",
+      "pattern": "They'll play with a...  /ðeɪlpleɪwɪθə/  他们将会和一个...玩耍",
+      "pattern_phonetic": "/ðeɪlpleɪwɪθə/",
+      "practice_en": [
+        "They'll play with a blue boat.",
+        "They'll play with a cool robot.",
+        "They'll play with a friendly dog."
+      ],
+      "practice_cn": [
+        "他们会玩一艘蓝色的小船。",
+        "他们会玩一个很酷的机器人。",
+        "他们会和一只友好的狗玩。"
+      ],
+      "extension_en": [
+        "They'll play with a toy train.",
+        "They'll play with a funny puppet.",
+        "They'll play with a round frisbee."
+      ],
+      "extension_cn": [
+        "他们会玩一辆玩具火车。",
+        "他们会玩一个有趣的手偶。",
+        "他们会玩一个圆圆的飞盘。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_83_1.png",
+        "images/img_83_2.png",
+        "images/img_83_3.png",
+        "images/img_83_4.png",
+        "images/img_83_5.png",
+        "images/img_83_6.png"
+      ]
+    },
+    {
+      "id": "084",
+      "title": "084",
+      "type": "sentence_pattern",
+      "pattern": "It'll catch the...  /ˈɪtlkætʃðə/  它将会捉住...",
+      "pattern_phonetic": "/ˈɪtlkætʃðə/",
+      "practice_en": [
+        "It'll catch the butterfly in a second.",
+        "It'll catch the mouse in a minute.",
+        "It'll catch the spider in a moment."
+      ],
+      "practice_cn": [
+        "它眨眼之间就会捉住那只蝴蝶。",
+        "它马上就会捉住那只老鼠。",
+        "它片刻之后就会捉住那只蜘蛛。"
+      ],
+      "extension_en": [
+        "It'll catch the lizard in a second.",
+        "It'll catch the beetle in a minute.",
+        "It'll catch the firefly in a moment."
+      ],
+      "extension_cn": [
+        "它眨眼之间就会捉住那只蜥蜴。",
+        "它马上就会会捉住那只甲虫。",
+        "它片刻之后就会捉住那只萤火虫。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_84_1.png",
+        "images/img_84_2.png",
+        "images/img_84_3.png",
+        "images/img_84_4.png",
+        "images/img_84_5.png",
+        "images/img_84_6.png"
+      ]
+    },
+    {
+      "id": "085",
+      "title": "085",
+      "type": "sentence_pattern",
+      "pattern": "Will you learn...?  /wɪlju:lə:rn/ 你会学习...吗？",
+      "pattern_phonetic": "/wɪlju:lə:rn/",
+      "practice_en": [
+        "Will you learn this song tomorrow?",
+        "Will you learn English next year?",
+        "Will you learn the new words next week?"
+      ],
+      "practice_cn": [
+        "明天你会学习这首歌吗？",
+        "明年你会学习英语吗？",
+        "下周你会学习这些新单词吗？"
+      ],
+      "extension_en": [
+        "Will you learn German next term?",
+        "Will you learn computer skills next Monday?",
+        "Will you learn the rules tomorrow morning ?"
+      ],
+      "extension_cn": [
+        "下学期你会学习德语吗？",
+        "下周一你会学习电脑技能吗？",
+        "明天早上你会学习这些规则吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_85_1.png",
+        "images/img_85_2.png",
+        "images/img_85_3.png",
+        "images/img_85_4.png",
+        "images/img_85_5.png",
+        "images/img_85_6.png"
+      ]
+    },
+    {
+      "id": "086",
+      "title": "086",
+      "type": "sentence_pattern",
+      "pattern": "Will he move to...?  /wɪli:mu:vtə/  他会搬到...吗？",
+      "pattern_phonetic": "/wɪli:mu:vtə/",
+      "practice_en": [
+        "Will he move to the south soon?",
+        "Will he move to another town in a week?",
+        "Will he move to the beach in a year?"
+      ],
+      "practice_cn": [
+        "他很快就会搬到南方去吗？",
+        "他一周后会搬到另一个小镇去吗？",
+        "他一年后会搬到海边去吗？"
+      ],
+      "extension_en": [
+        "Will he move to the north right away?",
+        "Will he move to a busy street in two days?",
+        "Will he move to the countryside in a month?"
+      ],
+      "extension_cn": [
+        "他会立刻搬到北方去吗？",
+        "他两天后会搬到一条热闹的街道吗？",
+        "他一个月后会搬到乡下去吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_86_1.png",
+        "images/img_86_2.png",
+        "images/img_86_3.png",
+        "images/img_86_4.png",
+        "images/img_86_5.png",
+        "images/img_86_6.png"
+      ]
+    },
+    {
+      "id": "087",
+      "title": "087",
+      "type": "sentence_pattern",
+      "pattern": "Will his sister share the...with him?  /wɪlɪzˈsɪstərʃerði: ... wɪðɪm/ 他的姐姐会和他",
+      "pattern_phonetic": "/wɪlɪzˈsɪstərʃerði: ... wɪðɪm/",
+      "practice_en": [
+        "Will his sister share the apple pie with him?",
+        "Will his sister share the umbrella with him?",
+        "Will his sister share the ice pop with him?"
+      ],
+      "practice_cn": [
+        "他妹妹会和他分享这个苹果派吗？",
+        "他妹妹会和他分享这把雨伞吗？",
+        "他妹妹会和他分享这根冰棒吗？"
+      ],
+      "extension_en": [
+        "Will his sister share the old toy with him?",
+        "Will his sister share the egg sandwich with him?",
+        "Will his sister share the interesting book with him?"
+      ],
+      "extension_cn": [
+        "他妹妹会和他分享这个旧玩具吗？",
+        "他妹妹会和他分享这个鸡蛋三明治吗？",
+        "他妹妹会和他分享这本有趣的书吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_87_1.png",
+        "images/img_87_2.png",
+        "images/img_87_3.png",
+        "images/img_87_4.png",
+        "images/img_87_5.png",
+        "images/img_87_6.png"
+      ]
+    },
+    {
+      "id": "088",
+      "title": "088",
+      "type": "sentence_pattern",
+      "pattern": "Will her son put...?  /wɪlərsʌnpʊt/ 她的儿子会把...放...吗？",
+      "pattern_phonetic": "/wɪlərsʌnpʊt/",
+      "practice_en": [
+        "Will her son put the milk in the fridge?",
+        "Will her son put the picture on the wall?",
+        "Will her son put the ball under the couch?"
+      ],
+      "practice_cn": [
+        "她儿子会把牛奶放进冰箱吗？",
+        "她儿子会把画挂在墙上吗？",
+        "她儿子会把球放在沙发下面吗？"
+      ],
+      "extension_en": [
+        "Will her son put the gloves on the bed?",
+        "Will her son put the map in the drawer?",
+        "Will her son put the blanket over the chair?"
+      ],
+      "extension_cn": [
+        "她儿子会把手套放在床上吗？",
+        "她儿子会把地图放进抽屉里吗？",
+        "她儿子会把毯子盖在椅子上吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_88_1.png",
+        "images/img_88_2.png",
+        "images/img_88_3.png",
+        "images/img_88_4.png",
+        "images/img_88_5.png",
+        "images/img_88_6.png"
+      ]
+    },
+    {
+      "id": "089",
+      "title": "089",
+      "type": "sentence_pattern",
+      "pattern": "What will he ... /wəwɪli:/ 他将...什么？",
+      "pattern_phonetic": "/wəwɪli:/",
+      "practice_en": [
+        "What will he order at the coffee shop?",
+        "He’ll order a cup of coffee.",
+        "What will he order at the bakery?",
+        "He’ll order a cupcake.",
+        "What will he order at the restaurant?",
+        "He’ll order a piece of steak."
+      ],
+      "practice_cn": [
+        "他会在咖啡店点什么？",
+        "他会点一杯咖啡",
+        "他会在面包店点什么？",
+        "他会点一个纸杯蛋糕。",
+        "他会在餐馆点什么？",
+        "他会点一块牛排。"
+      ],
+      "extension_en": [
+        "What will he order at the dessert shop?",
+        "He’ll order a bar of chocolate.",
+        "What will he order at the snack bar?",
+        "He’ll order a pack of fries.",
+        "What will he order at the food court?",
+        "He’ll order a plate of dumplings."
+      ],
+      "extension_cn": [
+        "他会在甜品店点什么？",
+        "他会点一块巧克力。",
+        "他会在小吃店点什么？",
+        "他会点一包薯条。",
+        "他会在美食广场点什么？",
+        "他会点一盘饺子。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_89_1.png",
+        "images/img_89_2.png",
+        "images/img_89_3.png",
+        "images/img_89_4.png",
+        "images/img_89_5.png",
+        "images/img_89_6.png"
+      ]
+    },
+    {
+      "id": "090",
+      "title": "090",
+      "type": "sentence_pattern",
+      "pattern": "What'll you ...‌ /wətlju:/ 你将...什么？",
+      "pattern_phonetic": "/wətlju:/",
+      "practice_en": [
+        "‌What'll you plant in the balcony garden?‌",
+        "I’ll plant some flowers.",
+        "What'll you plant in the flowerpot?",
+        "I’ll plant some violets.",
+        "What'll you plant in the little bucket?",
+        "I’ll plant some roses."
+      ],
+      "practice_cn": [
+        "你会在阳台花园种什么植物？",
+        "我会种些花。",
+        "你会在花盆里种什么？",
+        "我会种些紫罗兰。",
+        "你会在小水桶里种什么？",
+        "我会种些玫瑰。"
+      ],
+      "extension_en": [
+        "What'll you plant in the schoolyard?",
+        "I’ll plant some bamboos.",
+        "What'll you plant in the science lab?",
+        "I’ll plant some beans.",
+        "What'll you plant in the space station?",
+        "I’ll plant some vegetables."
+      ],
+      "extension_cn": [
+        "你会在校园里种什么？",
+        "我会种些竹子。",
+        "我会种些豆子。",
+        "你会在太空站里种什么？",
+        "我会种些蔬菜。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_90_1.png",
+        "images/img_90_2.png",
+        "images/img_90_3.png",
+        "images/img_90_4.png",
+        "images/img_90_5.png",
+        "images/img_90_6.png"
+      ]
+    },
+    {
+      "id": "091",
+      "title": "091",
+      "type": "sentence_pattern",
+      "pattern": "Where will it ...  /werwɪlɪt/  它将在哪里...？",
+      "pattern_phonetic": "/werwɪlɪt/",
+      "practice_en": [
+        "‌Where will it enter the building tomorrow?‌",
+        "It'll enter by the main gate.",
+        "Where will it enter the tunnel in a minute?",
+        "It'll enter by the south end.",
+        "Where will it enter the cave this evening?",
+        "It’ll enter by this entrance."
+      ],
+      "practice_cn": [
+        "它明天会从哪里进入大楼？",
+        "它会从大门进入。",
+        "一分钟后它会从哪里进入隧道？",
+        "它会从南边入口进入。",
+        "今晚它会从哪里进入洞穴？",
+        "它会从这个入口进入。"
+      ],
+      "extension_en": [
+        "Where will it enter the forest tomorrow morning?",
+        "It'll enter by the old path.",
+        "Where will it enter the castle this weekend?",
+        "It'll enter by the bridge.",
+        "Where will it enter the village tonight?",
+        "It'll enter by the back road."
+      ],
+      "extension_cn": [
+        "明天早上它会从哪里进入森林？",
+        "它会从旧的小路进入。",
+        "这周末它会从哪里进入城堡？",
+        "它会从这座桥进入。",
+        "它会从后面的路进入。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_91_1.png",
+        "images/img_91_2.png",
+        "images/img_91_3.png",
+        "images/img_91_4.png",
+        "images/img_91_5.png",
+        "images/img_91_6.png"
+      ]
+    },
+    {
+      "id": "092",
+      "title": "092",
+      "type": "sentence_pattern",
+      "pattern": "How much ... will her ... need?  /haʊmʌtʃwɪlərni:d/ 她的..需要多少...？",
+      "pattern_phonetic": "/haʊmʌtʃwɪlərni:d/",
+      "practice_en": [
+        "How much honey will her latte need?",
+        "It’ ll need just a little.",
+        "How much honey will her milkshake need?",
+        "It’ll need just a drop.",
+        "How much honey will her smoothie need?",
+        "It’ll need just a spoon."
+      ],
+      "practice_cn": [
+        "她的拿铁需要多少蜂蜜？",
+        "她只需要一点。",
+        "她的奶昔需要多少蜂蜜？",
+        "她只需要一滴。",
+        "她的冰沙需要多少蜂蜜？",
+        "她只需要一勺。"
+      ],
+      "extension_en": [
+        "How much time will her father need?",
+        "He'll need half an hour.",
+        "How much time will her mother need?",
+        "He'll need twenty minutes.",
+        "How much time will her brother need?",
+        "He'll need eight days."
+      ],
+      "extension_cn": [
+        "她的爸爸需要多少时间？",
+        "他需要半小时。",
+        "她的妈妈需要多少时间？",
+        "她需要二十分钟。",
+        "她的哥哥需要多少时间？",
+        "他需要八天。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_92_1.png",
+        "images/img_92_2.png",
+        "images/img_92_3.png",
+        "images/img_92_4.png",
+        "images/img_92_5.png",
+        "images/img_92_6.png"
+      ]
+    },
+    {
+      "id": "093",
+      "title": "093",
+      "type": "sentence_pattern",
+      "pattern": "I won't have to wear a...  /aɪwoʊntævtəwerə/ 我就不用穿 ...",
+      "pattern_phonetic": "/aɪwoʊntævtəwerə/",
+      "practice_en": [
+        "I won't have to wear a life jacket tomorrow.",
+        "I won't have to wear a bow tie next party.",
+        "I won't have to wear a helmet this evening."
+      ],
+      "practice_cn": [
+        "明天我就不用穿救生衣了。",
+        "下次聚会我就不用戴领结了。",
+        "今天晚上我就不用戴头盔了。"
+      ],
+      "extension_en": [
+        "I won't have to wear a costume next year.",
+        "I won't have to wear a uniform next month.",
+        "I won't have to wear a raincoat this afternoon."
+      ],
+      "extension_cn": [
+        "明年我就不用穿戏服了。",
+        "我下个月就不用穿校服了。",
+        "今天下午我就不用穿雨衣了。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_93_1.png",
+        "images/img_93_2.png",
+        "images/img_93_3.png",
+        "images/img_93_4.png",
+        "images/img_93_5.png",
+        "images/img_93_6.png"
+      ]
+    },
+    {
+      "id": "094",
+      "title": "094",
+      "type": "sentence_pattern",
+      "pattern": "He won't have any...  /hi:woʊntæveni/  他不会有任何...",
+      "pattern_phonetic": "/hi:woʊntæveni/",
+      "practice_en": [
+        "He won't have any duties this Sunday.",
+        "He won't have any vacation time this summer.",
+        "He won't have any mistakes in my homework tonight."
+      ],
+      "practice_cn": [
+        "他这周日不会有任何任务。",
+        "今年夏天他将没有任何假期。",
+        "今晚他的作业中不会有任何错误。"
+      ],
+      "extension_en": [
+        "He won't have any cheese on my pizza next time.",
+        "He won't have any patience soon.",
+        "He won't have any stress this weekend."
+      ],
+      "extension_cn": [
+        "他下次吃披萨不会加任何奶酪。",
+        "他很快就不会有任何耐心。",
+        "他这个周末不会有什么压力。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_94_1.png",
+        "images/img_94_2.png",
+        "images/img_94_3.png",
+        "images/img_94_4.png",
+        "images/img_94_5.png",
+        "images/img_94_6.png"
+      ]
+    },
+    {
+      "id": "095",
+      "title": "095",
+      "type": "sentence_pattern",
+      "pattern": "You won't always hear...  /ju:woʊntɔ:lweɪzɪr/  你不会总是听到...",
+      "pattern_phonetic": "/ju:woʊntɔ:lweɪzɪr/",
+      "practice_en": [
+        "You won't always hear the baby crying next door.",
+        "You won't always hear your neighbor playing the piano.",
+        "You won't always hear the kettle boiling in the morning."
+      ],
+      "practice_cn": [
+        "你不会总是听到隔壁的宝宝在哭。",
+        "你不会总是听到你的邻居在弹钢琴。",
+        "你不会总是在早上听到水壶烧开的声音。"
+      ],
+      "extension_en": [
+        "You won't always hear the elevator moving in the building.",
+        "You won't always hear the keys typing in the computer lab.",
+        "You won't always hear the rope skipping on the playground."
+      ],
+      "extension_cn": [
+        "你不会总是听到大楼里的电梯在运行。",
+        "你不会总是听到电脑室里键盘的敲击声。",
+        "你不会总是听到操场上跳绳的声音。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_95_1.png",
+        "images/img_95_2.png",
+        "images/img_95_3.png",
+        "images/img_95_4.png",
+        "images/img_95_5.png",
+        "images/img_95_6.png"
+      ]
+    },
+    {
+      "id": "096",
+      "title": "096",
+      "type": "sentence_pattern",
+      "pattern": "They won't actually worry about the...  /ðeɪwoʊntæʧu:əliwə:riəbaʊðə/ 他们其实不会担心...",
+      "pattern_phonetic": "/ðeɪwoʊntæʧu:əliwə:riəbaʊðə/",
+      "practice_en": [
+        "They won't actually worry about the price.",
+        "They won't actually worry about the speed.",
+        "They won't actually worry about the changes."
+      ],
+      "practice_cn": [
+        "他们其实不会担心价格。",
+        "他们其实不会担心速度。",
+        "他们其实不会担心变化。"
+      ],
+      "extension_en": [
+        "They won't actually worry about the future.",
+        "They won't actually worry about the distance.",
+        "They won't actually worry about the mistakes."
+      ],
+      "extension_cn": [
+        "他们其实不会担心未来。",
+        "他们其实不会担心距离。",
+        "他们其实不会担心有错误。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_96_1.png",
+        "images/img_96_2.png",
+        "images/img_96_3.png",
+        "images/img_96_4.png",
+        "images/img_96_5.png",
+        "images/img_96_6.png"
+      ]
+    },
+    {
+      "id": "097",
+      "title": "097",
+      "type": "sentence_pattern",
+      "pattern": "One of them won't join the...  /wʌnəvðəmwoʊnʤɔɪnðə/  他们中有一个不会参加...",
+      "pattern_phonetic": "/wʌnəvðəmwoʊnʤɔɪnðə/",
+      "practice_en": [
+        "One of them won’t join the picnic.",
+        "One of them won’t join the camp.",
+        "One of them won’t join the practice."
+      ],
+      "practice_cn": [
+        "他们中有一个人不会参加这次野餐。",
+        "他们中有一个人不会参加这次夏令营。",
+        "他们中有一个人不会参加这次练习。"
+      ],
+      "extension_en": [
+        "One of them won’t join the science project.",
+        "One of them won’t join the contest.",
+        "One of them won’t join the celebration."
+      ],
+      "extension_cn": [
+        "他们中有一个人不会参加这个科学项目。",
+        "他们中有一个人不会参加这次比赛。",
+        "他们中有一个人不会参加这次庆祝活动。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_97_1.png",
+        "images/img_97_2.png",
+        "images/img_97_3.png",
+        "images/img_97_4.png",
+        "images/img_97_5.png",
+        "images/img_97_6.png"
+      ]
+    },
+    {
+      "id": "098",
+      "title": "098",
+      "type": "sentence_pattern",
+      "pattern": "Won't you clean your... after...?  /woʊntju:kli:njɔ:r ... æftər/  你难道不在...之后清理你的...吗？",
+      "pattern_phonetic": "/woʊntju:kli:njɔ:r ... æftər/",
+      "practice_en": [
+        "Won't you clean your teeth after breakfast?",
+        "Won't you clean your raincoat after the rain?",
+        "Won't you clean your art apron after art class?"
+      ],
+      "practice_cn": [
+        "你吃完早饭不刷牙吗？",
+        "雨后你不清理雨衣吗？",
+        "美术课后你不清洗围裙吗？"
+      ],
+      "extension_en": [
+        "Won't you clean your scissors after cutting?",
+        "Won't you clean your nails after gardening?",
+        "Won't you clean your markers after drawing?"
+      ],
+      "extension_cn": [
+        "剪完东西你不清理剪刀吗？",
+        "你种完花不清理指甲吗？",
+        "画完画你不清理马克笔吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_98_1.png",
+        "images/img_98_2.png",
+        "images/img_98_3.png",
+        "images/img_98_4.png",
+        "images/img_98_5.png",
+        "images/img_98_6.png"
+      ]
+    },
+    {
+      "id": "099",
+      "title": "099",
+      "type": "sentence_pattern",
+      "pattern": "Won't anyone have to turn off...?  /woʊnteniwʌnævtətə:rnɔ:f/  没有人需要关掉...吗？",
+      "pattern_phonetic": "/woʊnteniwʌnævtətə:rnɔ:f/",
+      "practice_en": [
+        "Won't anyone have to turn off the fan in the gym?",
+        "Won't anyone have to turn off the oven in the kitchen?",
+        "Won't anyone have to turn off the video in the meeting room?"
+      ],
+      "practice_cn": [
+        "没有人需要关掉体育馆的风扇吗？",
+        "没有人需要关掉厨房的烤箱吗？",
+        "没有人需要关掉会议室的视频吗？"
+      ],
+      "extension_en": [
+        "Won't anyone have to turn off the heater in the bedroom?",
+        "Won't anyone have to turn off the blender in the cafe?",
+        "Won't anyone have to turn off the machine in the factory?"
+      ],
+      "extension_cn": [
+        "没有人需要关掉卧室的暖气吗？",
+        "没有人需要关掉咖啡店的搅拌机吗？",
+        "没有人需要关掉工厂的机器吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_99_1.png",
+        "images/img_99_2.png",
+        "images/img_99_3.png",
+        "images/img_99_4.png",
+        "images/img_99_5.png",
+        "images/img_99_6.png"
+      ]
+    },
+    {
+      "id": "100",
+      "title": "100",
+      "type": "sentence_pattern",
+      "pattern": "Won't another... make you...?  /woʊntənʌðər ... meɪkju/  再一个...不会让你...吗？",
+      "pattern_phonetic": "/woʊntənʌðər ... meɪkju/",
+      "practice_en": [
+        "Won't another hug make you feel better?",
+        "Won't another prize make you proud?",
+        "Won't another game make you excited?"
+      ],
+      "practice_cn": [
+        "再一个拥抱不会让你感觉好些吗？",
+        "再得一个奖品不会让你自豪吗？",
+        "再玩一场游戏不会让你兴奋吗？"
+      ],
+      "extension_en": [
+        "Won't another puzzle make you think harder?",
+        "Won't another sports day make you energetic?",
+        "Won't another magic trick make you surprised?"
+      ],
+      "extension_cn": [
+        "再来一个谜题不会让你更努力思考吗？",
+        "再举办一次运动会不会让你充满活力吗？",
+        "再看一个魔术不会让你惊讶吗？"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_100_1.png",
+        "images/img_100_2.png",
+        "images/img_100_3.png",
+        "images/img_100_4.png",
+        "images/img_100_5.png",
+        "images/img_100_6.png"
+      ]
+    },
+    {
+      "id": "101",
+      "title": "101",
+      "type": "sentence_pattern",
+      "pattern": "Won’t all of you ...? /woʊnɔ:ləvju:/ 难道你们不会全都...吗？",
+      "pattern_phonetic": "/woʊnɔ:ləvju:/",
+      "practice_en": [
+        "Won't all of you come to my party?",
+        "No, we won't.",
+        "Won't all of you have a good time?",
+        "Yes, we will.",
+        "Won't all of you help each other?",
+        "Yes, we will."
+      ],
+      "practice_cn": [
+        "难道你们不会全都来我的派对吗？",
+        "是的，我们不是都会来。",
+        "难道你们不会全都玩得开心吗？",
+        "不，我们全都会的。",
+        "难道你们不会全都互相帮助吗？",
+        "不，我们全都会的。"
+      ],
+      "extension_en": [
+        "Won't all of you sing together?",
+        "No, we won't.",
+        "Won't all of you clean your hands?",
+        "Yes, we will.",
+        "Won't all of you follow the rules?",
+        "Yes, we will."
+      ],
+      "extension_cn": [
+        "难道你们不会全都一起唱歌吗？",
+        "是的，我们不是都会一起唱。",
+        "难道你们不会全都把手洗干净吗？",
+        "不，我们全都会的。",
+        "难道你们不会全都遵守规则吗？",
+        "不，我们全都会的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_101_1.png",
+        "images/img_101_2.png",
+        "images/img_101_3.png",
+        "images/img_101_4.png",
+        "images/img_101_5.png",
+        "images/img_101_6.png"
+      ]
+    },
+    {
+      "id": "102",
+      "title": "102",
+      "type": "sentence_pattern",
+      "pattern": "Won’t either of them...?  /woʊni:ðərəvðem/  难道他们俩都不会...吗？",
+      "pattern_phonetic": "/woʊni:ðərəvðem/",
+      "practice_en": [
+        "Won’t either of them say hello?",
+        "No, they won’t.",
+        "Won’t either of them play with us?",
+        "Yes, one of them will.",
+        "Won’t either of them turn off the light?",
+        "Yes, one of them will."
+      ],
+      "practice_cn": [
+        "难道他们俩都不会打招呼吗？",
+        "是的，他们不会。",
+        "难道他们俩都不会和我们玩吗？",
+        "不，其中一个会。",
+        "难道他们俩都不会关灯吗？",
+        "不，其中一个会。"
+      ],
+      "extension_en": [
+        "Won’t either of them help their mother?",
+        "Yes, one of them will.",
+        "Won’t either of them finish the race?",
+        "No, they won’t.",
+        "Won’t either of them eat their vegetables?",
+        "No, they won’t."
+      ],
+      "extension_cn": [
+        "难道他们俩都不会帮助他们的妈妈吗？",
+        "不，其中一个会。",
+        "难道他们俩都不会完成比赛吗？",
+        "是的，他们不会。",
+        "难道他们俩都不会吃他们的蔬菜吗？",
+        "是的，他们不会。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_102_1.png",
+        "images/img_102_2.png",
+        "images/img_102_3.png",
+        "images/img_102_4.png",
+        "images/img_102_5.png",
+        "images/img_102_6.png"
+      ]
+    },
+    {
+      "id": "103",
+      "title": "103",
+      "type": "sentence_pattern",
+      "pattern": "Some of them will ...  /sʌməvðəmwɪl/  他们中的一些人会...",
+      "pattern_phonetic": "/sʌməvðəmwɪl/",
+      "practice_en": [
+        "Some of them will read books.",
+        "Some of them will sing a song.",
+        "Some of them will draw a picture."
+      ],
+      "practice_cn": [
+        "他们中的一些人会读书。",
+        "他们中的一些人会唱首歌。",
+        "他们中的一些人会画一幅画。"
+      ],
+      "extension_en": [
+        "Some of them will fly kites.",
+        "Some of them will visit the zoo.",
+        "Some of them will write stories."
+      ],
+      "extension_cn": [
+        "他们中的一些人会放风筝。",
+        "他们中的一些人会参观动物园。",
+        "他们中的一些人会写故事。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_103_1.png",
+        "images/img_103_2.png",
+        "images/img_103_3.png",
+        "images/img_103_4.png",
+        "images/img_103_5.png",
+        "images/img_103_6.png"
+      ]
+    },
+    {
+      "id": "104",
+      "title": "104",
+      "type": "sentence_pattern",
+      "pattern": "I will only...  /aɪwɪloʊnli/  我将只...",
+      "pattern_phonetic": "/aɪwɪloʊnli/",
+      "practice_en": [
+        "I will only drink water.",
+        "I will only buy one toy.",
+        "I will only wear this hat."
+      ],
+      "practice_cn": [
+        "我只喝水。",
+        "我只买一个玩具。",
+        "我只戴这顶帽子。"
+      ],
+      "extension_en": [
+        "I will only plant flowers.",
+        "I will only say it once.",
+        "I will only listen to quiet music."
+      ],
+      "extension_cn": [
+        "我只种花。",
+        "我只说一次。",
+        "我只听安静的音乐。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_104_1.png",
+        "images/img_104_2.png",
+        "images/img_104_3.png",
+        "images/img_104_4.png",
+        "images/img_104_5.png",
+        "images/img_104_6.png"
+      ]
+    },
+    {
+      "id": "105",
+      "title": "105",
+      "type": "sentence_pattern",
+      "pattern": "I’ll have a ...  /aɪlævə/  我将...",
+      "pattern_phonetic": "/aɪlævə/",
+      "practice_en": [
+        "I'll have a glass of milk.",
+        "I'll have a good time.",
+        "I'll have a long holiday."
+      ],
+      "practice_cn": [
+        "我会喝一杯牛奶。",
+        "我会玩得很开心。",
+        "我会有一个长假。"
+      ],
+      "extension_en": [
+        "I'll have a pet hamster.",
+        "I'll have a new pencil case.",
+        "I'll have a birthday party."
+      ],
+      "extension_cn": [
+        "我会养一只仓鼠宠物。",
+        "我会有一个新铅笔盒。",
+        "我会举办一个生日派对。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_105_1.png",
+        "images/img_105_2.png",
+        "images/img_105_3.png",
+        "images/img_105_4.png",
+        "images/img_105_5.png",
+        "images/img_105_6.png"
+      ]
+    },
+    {
+      "id": "106",
+      "title": "106",
+      "type": "sentence_pattern",
+      "pattern": "I’ll have to...  /aɪlævtə/  将必须/我得...",
+      "pattern_phonetic": "/aɪlævtə/",
+      "practice_en": [
+        "I'll have to sleep early.",
+        "I'll have to visit my cousin.",
+        "I'll have to watch the video."
+      ],
+      "practice_cn": [
+        "我得早点睡了。",
+        "我得去看看我表弟/表妹。",
+        "我得看下那个视频。"
+      ],
+      "extension_en": [
+        "I'll have to feed the birds.",
+        "I'll have to take the medicine.",
+        "I'll have to see the dentist."
+      ],
+      "extension_cn": [
+        "我得去喂鸟了。",
+        "我得吃药了。",
+        "我得去看牙医了。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_106_1.png",
+        "images/img_106_2.png",
+        "images/img_106_3.png",
+        "images/img_106_4.png",
+        "images/img_106_5.png",
+        "images/img_106_6.png"
+      ]
+    },
+    {
+      "id": "107",
+      "title": "107",
+      "type": "sentence_pattern",
+      "pattern": "This’ll be a ...  /ðɪslbi: ə/  这将是一个...",
+      "pattern_phonetic": "/ðɪslbi: ə/",
+      "practice_en": [
+        "This'll be a fast race.",
+        "This'll be a short story.",
+        "This'll be a yummy lunch."
+      ],
+      "practice_cn": [
+        "这将是一场快速的比赛。",
+        "这将是个短篇故事。",
+        "这将是一顿美味的午餐。"
+      ],
+      "extension_en": [
+        "This'll be a long walk.",
+        "This'll be a loud concert.",
+        "This'll be a big surprise."
+      ],
+      "extension_cn": [
+        "这将是一段很长的步行。",
+        "这将是一场吵闹的音乐会。",
+        "这将是个大惊喜。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_107_1.png",
+        "images/img_107_2.png",
+        "images/img_107_3.png",
+        "images/img_107_4.png",
+        "images/img_107_5.png",
+        "images/img_107_6.png"
+      ]
+    },
+    {
+      "id": "108",
+      "title": "108",
+      "type": "sentence_pattern",
+      "pattern": "That’ll be a ...  /ˈðætlbi:ə/  那将是一个...",
+      "pattern_phonetic": "/ˈðætlbi:ə/",
+      "practice_en": [
+        "That'll be a good idea.",
+        "That'll be a heavy box.",
+        "That'll be a tall building."
+      ],
+      "practice_cn": [
+        "那会是个好主意。",
+        "那会是个很重的盒子。",
+        "那会是一座很高的楼。"
+      ],
+      "extension_en": [
+        "That'll be a scary movie.",
+        "That'll be a silly mistake.",
+        "That'll be a happy ending."
+      ],
+      "extension_cn": [
+        "那会是部恐怖电影。",
+        "那会是个愚蠢的错误。",
+        "那会是个幸福的结局。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_108_1.png",
+        "images/img_108_2.png",
+        "images/img_108_3.png",
+        "images/img_108_4.png",
+        "images/img_108_5.png",
+        "images/img_108_6.png"
+      ]
+    },
+    {
+      "id": "109",
+      "title": "109",
+      "type": "sentence_pattern",
+      "pattern": "Will either of her parents ...? /wɪli:ðərəvərperənts/ 她的父母中会有人...吗？",
+      "pattern_phonetic": "/wɪli:ðərəvərperənts/",
+      "practice_en": [
+        "Will either of her parents drive us?",
+        "Yes, they will.",
+        "Will either of her parents fix the bike?",
+        "Yes, they will.",
+        "Will either of her parents buy the tickets?",
+        "No, they won't."
+      ],
+      "practice_cn": [
+        "她的父母中会有人开车送我们吗",
+        "是的，他们会来。",
+        "她的父母中会有人修自行车吗？",
+        "是的，他们会修。",
+        "她的父母中会有人买票吗？",
+        "不，他们不会买。"
+      ],
+      "extension_en": [
+        "Will either of her parents pick her up?",
+        "No, they won't.",
+        "Will either of her parents answer the phone?",
+        "No, they won't.",
+        "Will either of her parents join the meeting?",
+        "Yes, they will."
+      ],
+      "extension_cn": [
+        "她的父母中会有人来接她吗？",
+        "不，他们不会来。",
+        "她的父母中会有人接电话吗？",
+        "不，他们不会接。",
+        "她的父母中会有人参加会议吗？",
+        "是的，他们会参加。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_109_1.png",
+        "images/img_109_2.png",
+        "images/img_109_3.png",
+        "images/img_109_4.png",
+        "images/img_109_5.png",
+        "images/img_109_6.png"
+      ]
+    },
+    {
+      "id": "110",
+      "title": "110",
+      "type": "sentence_pattern",
+      "pattern": "Will each one of the boys ... ? /wɪli:tʃwʌnəvðəbɔɪz/ 这些男孩中的每一个都会...吗？",
+      "pattern_phonetic": "/wɪli:tʃwʌnəvðəbɔɪz/",
+      "practice_en": [
+        "Will each one of the boys make a wish?",
+        "No, they won't.",
+        "Will each one of the boys finish his milk?",
+        "No, they won't.",
+        "Will each one of the boys stand in line?",
+        "Yes, they will."
+      ],
+      "practice_cn": [
+        "这些男孩中的每一个都会许一个愿吗？",
+        "不，他们不会。",
+        "这些男孩中的每一个都会喝完自己的牛奶吗？",
+        "不，他们不会。",
+        "这些男孩中的每一个都会排队吗？",
+        "是的，他们会。"
+      ],
+      "extension_en": [
+        "Will each one of the boys get a prize?",
+        "Yes, they will.",
+        "Will each one of the boys read one page?",
+        "Yes, they will.",
+        "Will each one of the boys hold a balloon?",
+        "No, they won't."
+      ],
+      "extension_cn": [
+        "这些男孩中的每一个都会得到奖品吗？",
+        "是的，他们会。",
+        "这些男孩中的每一个都会读一页书吗？",
+        "是的，他们会。",
+        "这些男孩中的每一个都会拿一个气球吗？",
+        "不，他们不会。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_110_1.png",
+        "images/img_110_2.png",
+        "images/img_110_3.png",
+        "images/img_110_4.png",
+        "images/img_110_5.png",
+        "images/img_110_6.png"
+      ]
+    },
+    {
+      "id": "111",
+      "title": "111",
+      "type": "sentence_pattern",
+      "pattern": "Will anybody stay at ...？ /wɪleniba:disteɪət/ 会有人待在...吗？",
+      "pattern_phonetic": "/wɪleniba:disteɪət/",
+      "practice_en": [
+        "Will anybody stay at the hotel?",
+        "Yes, someone will.",
+        "Will anybody stay at the party?",
+        "Yes, someone will.",
+        "Will anybody stay at the bus stop?",
+        "No, no one will."
+      ],
+      "practice_cn": [
+        "会有人留在酒店吗？",
+        "是的，有人会。",
+        "会有人留在派对上吗？",
+        "是的，有人会。",
+        "会有人等在公交车站吗？",
+        "不，没人会。"
+      ],
+      "extension_en": [
+        "Will anybody stay at the museum?",
+        "No, no one will.",
+        "Will anybody stay at the playground?",
+        "No, no one will.",
+        "Will anybody stay at the restaurant?",
+        "Yes, someone will."
+      ],
+      "extension_cn": [
+        "会有人留在博物馆吗？",
+        "不，没人会。",
+        "会有人留在游乐场吗？",
+        "不，没人会。",
+        "会有人留在餐厅吗？",
+        "是的，有人会。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_111_1.png",
+        "images/img_111_2.png",
+        "images/img_111_3.png",
+        "images/img_111_4.png",
+        "images/img_111_5.png",
+        "images/img_111_6.png"
+      ]
+    },
+    {
+      "id": "112",
+      "title": "112",
+      "type": "sentence_pattern",
+      "pattern": "Will most of us ...? /wɪlmoʊstəvəs/ 我们中的大多数人会...吗？",
+      "pattern_phonetic": "/wɪlmoʊstəvəs/",
+      "practice_en": [
+        "Will most of us go on the trip?",
+        "Yes, we will.",
+        "Will most of us pass the test?",
+        "Yes, we will.",
+        "Will most of us watch the show?",
+        "No, we won‘t."
+      ],
+      "practice_cn": [
+        "我们中的大多数人会去旅行吗？",
+        "是的，我们会。",
+        "我们中的大多数人会通过考试吗？",
+        "是的，我们会。",
+        "我们中的大多数人会看演出吗？",
+        "不，我们不会。"
+      ],
+      "extension_en": [
+        "Will most of us wear costumes?",
+        "No, we won‘t.",
+        "Will most of us get a sticker?",
+        "No, we won‘t.",
+        "Will most of us remember the song?",
+        "Yes, we will."
+      ],
+      "extension_cn": [
+        "我们中的大多数人会穿戏服吗？",
+        "不，我们不会。",
+        "我们中的大多数人会得到贴纸吗？",
+        "不，我们不会。",
+        "我们中的大多数人会记得这首歌吗？",
+        "是的，我们会。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_112_1.png",
+        "images/img_112_2.png",
+        "images/img_112_3.png",
+        "images/img_112_4.png",
+        "images/img_112_5.png",
+        "images/img_112_6.png"
+      ]
+    },
+    {
+      "id": "113",
+      "title": "113",
+      "type": "sentence_pattern",
+      "pattern": "Will any of you ...? /wɪleniəvju:/ 你们中有人会...吗？",
+      "pattern_phonetic": "/wɪleniəvju:/",
+      "practice_en": [
+        "Will any of you tell a story?",
+        "No, we won't.",
+        "Will any of you try this food?",
+        "No, we won't.",
+        "Will any of you sing for us?",
+        "Yes, we will."
+      ],
+      "practice_cn": [
+        "你们中有人会讲一个故事吗？",
+        "不，我们不会。",
+        "你们中有人会试试这个食物吗？",
+        "不，我们不会。",
+        "你们中有人会为我们唱歌吗？",
+        "是的，我们会。"
+      ],
+      "extension_en": [
+        "Will any of you stay here after class?",
+        "Yes, we will.",
+        "Will any of you share your pencil?",
+        "Yes, we will.",
+        "Will any of you draw on the board?",
+        "No, we won't."
+      ],
+      "extension_cn": [
+        "你们中有人会课后留在这吗？",
+        "是的，我们会。",
+        "你们中有人会分享你的铅笔吗？",
+        "是的，我们会。",
+        "你们中有人会在黑板上画画吗？",
+        "不，我们不会。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_113_1.png",
+        "images/img_113_2.png",
+        "images/img_113_3.png",
+        "images/img_113_4.png",
+        "images/img_113_5.png",
+        "images/img_113_6.png"
+      ]
+    },
+    {
+      "id": "114",
+      "title": "114",
+      "type": "sentence_pattern",
+      "pattern": "How much will it ...?  /haʊmʌtʃwɪlɪt/  这会...多少？",
+      "pattern_phonetic": "/haʊmʌtʃwɪlɪt/",
+      "practice_en": [
+        "How much will it cost?",
+        "Five dollars.",
+        "How much will it change?",
+        "Not much.",
+        "How much will it last?",
+        "Ten minutes."
+      ],
+      "practice_cn": [
+        "这个要多少钱？",
+        "5元。",
+        "这会有多大改变？",
+        "不会太大。",
+        "这个能用多久？",
+        "10分钟。"
+      ],
+      "extension_en": [
+        "How much will it grow?",
+        "A lot.",
+        "How much will it hurt?",
+        "Very badly.",
+        "How much will it snow tonight?",
+        "A little."
+      ],
+      "extension_cn": [
+        "它会生长多少？",
+        "很多。",
+        "这会有多疼？",
+        "非常疼。",
+        "今晚会下多少雪？",
+        "一点点。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_114_1.png",
+        "images/img_114_2.png",
+        "images/img_114_3.png",
+        "images/img_114_4.png",
+        "images/img_114_5.png",
+        "images/img_114_6.png"
+      ]
+    },
+    {
+      "id": "115",
+      "title": "115",
+      "type": "sentence_pattern",
+      "pattern": "Where will your sister...? /werwɪljɔ:rsɪstər/ 你的妹妹将在哪里...？",
+      "pattern_phonetic": "/werwɪljɔ:rsɪstər/",
+      "practice_en": [
+        "Where will your sister study tomorrow?",
+        "In the library.",
+        "Where will your sister put her bag?",
+        "Under the desk.",
+        "Where will your sister wait for us?",
+        "At the bus stop."
+      ],
+      "practice_cn": [
+        "你的妹妹明天将在哪里学习",
+        "在图书馆里。",
+        "你的妹妹会把她的包放在哪里？",
+        "在书桌下面。",
+        "你的妹妹会在哪里等我们？",
+        "在公共汽车站。"
+      ],
+      "extension_en": [
+        "Where will your sister meet her friend?",
+        "At the park gate.",
+        "Where will your sister plant the seeds?",
+        "In the garden.",
+        "Where will your sister keep her diary?",
+        "In the drawer."
+      ],
+      "extension_cn": [
+        "你的妹妹将在哪里见她的朋友？",
+        "在公园门口。",
+        "你的妹妹将在哪里播种？",
+        "在花园里。",
+        "你的妹妹会把日记本放在哪里？",
+        "在抽屉里。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_115_1.png",
+        "images/img_115_2.png",
+        "images/img_115_3.png",
+        "images/img_115_4.png",
+        "images/img_115_5.png",
+        "images/img_115_6.png"
+      ]
+    },
+    {
+      "id": "116",
+      "title": "116",
+      "type": "sentence_pattern",
+      "pattern": "Who will he...with? /hu:wɪli: ... wɪθ/ 他将和谁一起...？",
+      "pattern_phonetic": "/hu:wɪli: ... wɪθ/",
+      "practice_en": [
+        "Who will he play chess with?",
+        "With his brother.",
+        "Who will he go fishing with?",
+        "With his grandpa.",
+        "Who will he watch the stars with?",
+        "With his best friend."
+      ],
+      "practice_cn": [
+        "他将和谁下棋？",
+        "和他的哥哥。",
+        "他将和谁一起去钓鱼？",
+        "和他的爷爷。",
+        "他将和谁一起看星星？",
+        "和他最好的朋友。"
+      ],
+      "extension_en": [
+        "Who will he write the story with?",
+        "With his classmate.",
+        "Who will he walk the dog with?",
+        "With his sister.",
+        "Who will he practice soccer with?",
+        "With his teammates."
+      ],
+      "extension_cn": [
+        "他将和谁一起写故事？",
+        "和他的同学。",
+        "他将和谁一起遛狗？",
+        "和他的姐姐。",
+        "他将和谁一起练习足球？",
+        "和他的队友们。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_116_1.png",
+        "images/img_116_2.png",
+        "images/img_116_3.png",
+        "images/img_116_4.png",
+        "images/img_116_5.png",
+        "images/img_116_6.png"
+      ]
+    },
+    {
+      "id": "117",
+      "title": "117",
+      "type": "sentence_pattern",
+      "pattern": "I won’t be a ... /aɪwoʊnbi:ə/ 我不会成为一个...",
+      "pattern_phonetic": "/aɪwoʊnbi:ə/",
+      "practice_en": [
+        "I won’t be a pirate.",
+        "I won't be a builder.",
+        "I won't be a liar."
+      ],
+      "practice_cn": [
+        "我不会成为一名海盗。",
+        "我不会成为一个建筑工人。",
+        "我不会成为一个说谎的人。"
+      ],
+      "extension_en": [
+        "I won't be a judge.",
+        "I won't be a scientist.",
+        "I won't be a superhero."
+      ],
+      "extension_cn": [
+        "我不会成为一名法官。",
+        "我不会成为一名科学家。",
+        "我不会成为一名超级英雄。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_117_1.png",
+        "images/img_117_2.png",
+        "images/img_117_3.png",
+        "images/img_117_4.png",
+        "images/img_117_5.png",
+        "images/img_117_6.png"
+      ]
+    },
+    {
+      "id": "118",
+      "title": "118",
+      "type": "sentence_pattern",
+      "pattern": "Nobody will... /noʊba:diwɪl/ 没有人会...",
+      "pattern_phonetic": "/noʊba:diwɪl/",
+      "practice_en": [
+        "Nobody will know the secret.",
+        "Nobody will touch the hot stove.",
+        "Nobody will buy that old toy."
+      ],
+      "practice_cn": [
+        "没有人会知道这个秘密。",
+        "没有人会去摸热炉子。",
+        "没有人会买那个旧玩具。"
+      ],
+      "extension_en": [
+        "Nobody will win every game.",
+        "Nobody will climb that mountain.",
+        "Nobody will eat the last cookie."
+      ],
+      "extension_cn": [
+        "没有人会赢得每一场比赛。",
+        "没有人会爬上那座高山。",
+        "没有人会吃最后一块饼干。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_118_1.png",
+        "images/img_118_2.png",
+        "images/img_118_3.png",
+        "images/img_118_4.png",
+        "images/img_118_5.png",
+        "images/img_118_6.png"
+      ]
+    },
+    {
+      "id": "119",
+      "title": "119",
+      "type": "sentence_pattern",
+      "pattern": "Neither of the two girls will be at the ... /ni:ðərəvðətu:ɡə:rlzwɪlbi:əðə/ 这两个女孩都不会在...",
+      "pattern_phonetic": "/ni:ðərəvðətu:ɡə:rlzwɪlbi:əðə/",
+      "practice_en": [
+        "Neither of the two girls will be at the beach.",
+        "Neither of the two girls will be at the concert.",
+        "Neither of the two girls will be at the pet store."
+      ],
+      "practice_cn": [
+        "这两个女孩都不会在海滩。",
+        "这两个女孩都不会在音乐会上。",
+        "这两个女孩都不会在宠物店。"
+      ],
+      "extension_en": [
+        "Neither of the two girls will be at the talent show.",
+        "Neither of the two girls will be at the swimming pool.",
+        "Neither of the two girls will be at the movie theater."
+      ],
+      "extension_cn": [
+        "这两个女孩都不会在才艺表演上。",
+        "这两个女孩都不会在游泳池。",
+        "这两个女孩都不会在电影院。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_119_1.png",
+        "images/img_119_2.png",
+        "images/img_119_3.png",
+        "images/img_119_4.png",
+        "images/img_119_5.png",
+        "images/img_119_6.png"
+      ]
+    },
+    {
+      "id": "120",
+      "title": "120",
+      "type": "sentence_pattern",
+      "pattern": "Is anyone at the ...? /ɪzeniwʌnæðə/ ...有人在...吗？",
+      "pattern_phonetic": "/ɪzeniwʌnæðə/",
+      "practice_en": [
+        "Is anyone at the door?",
+        "Yes, there is.",
+        "Is anyone at the desk?",
+        "Yes, there is.",
+        "Is anyone at the window?",
+        "No, there isn’t."
+      ],
+      "practice_cn": [
+        "有人在门口吗？",
+        "是的，有的。",
+        "有人在书桌前吗？",
+        "是的，有的。",
+        "有人在窗户旁边吗？",
+        "不，没有。"
+      ],
+      "extension_en": [
+        "Is anyone at the party?",
+        "No, there isn’t.",
+        "Is anyone at the beach?",
+        "No, there isn’t.",
+        "Is anyone at the cinema?",
+        "Yes, there is."
+      ],
+      "extension_cn": [
+        "有人在派对上吗？",
+        "不，没有。",
+        "有人在海滩吗？",
+        "不，没有。",
+        "有人在电影院吗？",
+        "是的，有的。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_120_1.png",
+        "images/img_120_2.png",
+        "images/img_120_3.png",
+        "images/img_120_4.png",
+        "images/img_120_5.png",
+        "images/img_120_6.png"
+      ]
+    },
+    {
+      "id": "121",
+      "title": "121",
+      "type": "sentence_pattern",
+      "pattern": "Is there anything in the ...? /ɪzðəreniθɪŋɪnðə/ ...里面有东西吗？",
+      "pattern_phonetic": "/ɪzðəreniθɪŋɪnðə/",
+      "practice_en": [
+        "Is there anything in the sky?",
+        "No, there isn’t.",
+        "Is there anything in the picture?",
+        "No, there isn’t.",
+        "Is there anything in the water?",
+        "Yes, there is."
+      ],
+      "practice_cn": [
+        "天空中有东西吗？",
+        "不，没有。",
+        "图片里有东西吗？",
+        "不，没有。",
+        "水里有东西吗？",
+        "是的，有的。"
+      ],
+      "extension_en": [
+        "Is there anything in the room?",
+        "Yes, there is.",
+        "Is there anything in the soup?",
+        "Yes, there is.",
+        "Is there anything in the news?",
+        "No, there isn’t."
+      ],
+      "extension_cn": [
+        "房间里有东西吗？",
+        "是的，有的。",
+        "汤里有东西吗？",
+        "是的，有的。",
+        "新闻里有什么消息吗？",
+        "不，没有。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_121_1.png",
+        "images/img_121_2.png",
+        "images/img_121_3.png",
+        "images/img_121_4.png",
+        "images/img_121_5.png",
+        "images/img_121_6.png"
+      ]
+    },
+    {
+      "id": "122",
+      "title": "122",
+      "type": "sentence_pattern",
+      "pattern": "Is everyone happy with the...? /ɪzevriwʌnæpiwɪðə/ 大家都对...满意吗？",
+      "pattern_phonetic": "/ɪzevriwʌnæpiwɪðə/",
+      "practice_en": [
+        "Is everyone happy with the weather?",
+        "Yes, they are.",
+        "Is everyone happy with the movie?",
+        "Yes, they are.",
+        "Is everyone happy with the trip?",
+        "No, they aren’t."
+      ],
+      "practice_cn": [
+        "大家都对天气满意吗？",
+        "是的，他们很满意。",
+        "大家都对电影满意吗？",
+        "是的，他们很满意。",
+        "大家都对旅行满意吗？",
+        "不，他们不满意。"
+      ],
+      "extension_en": [
+        "Is everyone happy with the plan?",
+        "No, they aren’t.",
+        "Is everyone happy with the food?",
+        "Yes, they are.",
+        "Is everyone happy with the dessert?",
+        "Yes, they are."
+      ],
+      "extension_cn": [
+        "大家都对计划满意吗？",
+        "不，他们不满意。",
+        "大家都对食物满意吗？",
+        "是的，他们很满意。",
+        "大家都对甜点满意吗？",
+        "是的，他们很满意。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_122_1.png",
+        "images/img_122_2.png",
+        "images/img_122_3.png",
+        "images/img_122_4.png",
+        "images/img_122_5.png",
+        "images/img_122_6.png"
+      ]
+    },
+    {
+      "id": "123",
+      "title": "123",
+      "type": "sentence_pattern",
+      "pattern": "Are all the toys ...?  /a:rɔ:lðətɔɪz/ 所有的玩具都...吗？",
+      "pattern_phonetic": "/a:rɔ:lðətɔɪz/",
+      "practice_en": [
+        "Are all the toys old?",
+        "No, they aren’t.",
+        "Are all the toys dirty?",
+        "No, they aren’t.",
+        "Are all the toys interesting?",
+        "Yes, they are."
+      ],
+      "practice_cn": [
+        "这些玩具都旧了吗？",
+        "不，他们不旧。",
+        "这些玩具都脏了吗？",
+        "不，他们不脏。",
+        "这些玩具都好玩吗？",
+        "是的，他们都好玩。"
+      ],
+      "extension_en": [
+        "Are all the toys new?",
+        "Yes, they are.",
+        "Are all the toys clean?",
+        "Yes, they are.",
+        "Are all the toys boring?",
+        "No, they aren’t."
+      ],
+      "extension_cn": [
+        "这些玩具都是新的吗？",
+        "是的，他们都是新的。",
+        "这些玩具都干净吗？",
+        "是的，他们都是干净的。",
+        "这些玩具都没意思吗？",
+        "不，他们有意思。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_123_1.png",
+        "images/img_123_2.png",
+        "images/img_123_3.png",
+        "images/img_123_4.png",
+        "images/img_123_5.png",
+        "images/img_123_5.png"
+      ]
+    },
+    {
+      "id": "124",
+      "title": "124",
+      "type": "sentence_pattern",
+      "pattern": "Aren't you afraid of the ...?  /a:rntju:əfreɪdəvðə/  难道你不害怕...吗？",
+      "pattern_phonetic": "/a:rntju:əfreɪdəvðə/",
+      "practice_en": [
+        "Aren't you afraid of the dark room?",
+        "No, I'm not.",
+        "Aren't you afraid of the scary movie?",
+        "No, I'm not.",
+        "Aren't you afraid of the little spider?",
+        "Yes, I am."
+      ],
+      "practice_cn": [
+        "你难道不怕黑屋子吗？",
+        "不，我不怕。",
+        "你难道不怕恐怖片吗？",
+        "不，我不怕。",
+        "你难道不怕小蜘蛛吗？",
+        "是的，我怕。"
+      ],
+      "extension_en": [
+        "Aren't you afraid of the ghost?",
+        "Yes, I am.",
+        "Aren't you afraid of the loud thunder?",
+        "Yes, I am.",
+        "Aren't you afraid of the deep water?",
+        "No, I'm not."
+      ],
+      "extension_cn": [
+        "你难道不怕鬼吗？",
+        "是的，我怕。",
+        "你难道不怕响雷吗？",
+        "是的，我怕。",
+        "你难道不怕深水吗？",
+        "不，我不怕。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_124_1.png",
+        "images/img_124_2.png",
+        "images/img_124_3.png",
+        "images/img_124_4.png",
+        "images/img_124_5.png",
+        "images/img_124_6.png"
+      ]
+    },
+    {
+      "id": "125",
+      "title": "125",
+      "type": "sentence_pattern",
+      "pattern": "Isn't it time to make a ...?  /ɪzənɪtaɪmtəmeɪkə / 该做...了吗？",
+      "pattern_phonetic": "/ɪzənɪtaɪmtəmeɪkə /",
+      "practice_en": [
+        "Isn't it time to make a card?",
+        "Yes, it is.",
+        "Isn't it time to make a wish?",
+        "Yes, it is.",
+        "Isn't it time to make a snowman?",
+        "No, it isn't."
+      ],
+      "practice_cn": [
+        "该做张卡片了吗？",
+        "是的，该做了。",
+        "该许愿了吗？",
+        "是的，该做了。",
+        "该堆个雪人了吗？",
+        "不，还不用。"
+      ],
+      "extension_en": [
+        "Isn't it time to make a puppet?",
+        "No, it isn't.",
+        "Isn't it time to make a phone call?",
+        "No, it isn't.",
+        "Isn't it time to make a paper plane?",
+        "Yes, it is."
+      ],
+      "extension_cn": [
+        "该做个木偶了吗？",
+        "不，还不用。",
+        "该打个电话了吗？",
+        "不，还不用。",
+        "该折个纸飞机了吗？",
+        "是的，该做了。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_125_1.png",
+        "images/img_125_2.png",
+        "images/img_125_3.png",
+        "images/img_125_4.png",
+        "images/img_125_5.png",
+        "images/img_125_6.png"
+      ]
+    },
+    {
+      "id": "126",
+      "title": "126",
+      "type": "sentence_pattern",
+      "pattern": "Isn't that her...?  /ˈɪzənðætər/  那不是她的...吗？",
+      "pattern_phonetic": "/ˈɪzənðætər/",
+      "practice_en": [
+        "Isn't that her house?",
+        "No, it isn’t.",
+        "Isn't that her seat?",
+        "No, it isn’t.",
+        "Isn't that her voice?",
+        "Yes, it is."
+      ],
+      "practice_cn": [
+        "那不是她的房子吗？",
+        "不，那不是。",
+        "那不是她的座位吗？",
+        "不，那不是。",
+        "那不是她的声音吗？",
+        "是的，那是。"
+      ],
+      "extension_en": [
+        "Isn't that her umbrella?",
+        "Yes, it is.",
+        "Isn't that her lunch box?",
+        "Yes, it is.",
+        "Isn't that her drawing?",
+        "No, it isn’t."
+      ],
+      "extension_cn": [
+        "那不是她的雨伞吗？",
+        "是的，那是。",
+        "那不是她的午餐盒吗？",
+        "是的，那是。",
+        "那不是她的画吗？",
+        "不，那不是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_126_1.png",
+        "images/img_126_2.png",
+        "images/img_126_3.png",
+        "images/img_126_4.png",
+        "images/img_126_5.png",
+        "images/img_126_6.png"
+      ]
+    },
+    {
+      "id": "127",
+      "title": "127",
+      "type": "sentence_pattern",
+      "pattern": "Isn't anyone at the ...?  /ɪzəneniwʌnæðə/  没有人在...吗？",
+      "pattern_phonetic": "/ɪzəneniwʌnæðə/",
+      "practice_en": [
+        "Isn't anyone at the store?",
+        "No, there isn’t.",
+        "Isn't anyone at the station?",
+        "No, there isn’t.",
+        "Isn't anyone at the office?",
+        "Yes, there is."
+      ],
+      "practice_cn": [
+        "没有人在商店吗？",
+        "是的，没有人。",
+        "没有人在车站吗？",
+        "是的，没有人。",
+        "没有人在办公室吗？",
+        "不，有人在。"
+      ],
+      "extension_en": [
+        "Isn't anyone at the pool?",
+        "Yes, there is.",
+        "Isn't anyone at the museum?",
+        "Yes, there is.",
+        "Isn't anyone at the library?",
+        "No, there isn’t."
+      ],
+      "extension_cn": [
+        "没有人在游泳池吗？",
+        "不，有人在。",
+        "没有人在博物馆吗？",
+        "不，有人在。",
+        "没有人在图书馆吗？",
+        "是的，没有人。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_127_1.png",
+        "images/img_127_2.png",
+        "images/img_127_3.png",
+        "images/img_127_4.png",
+        "images/img_127_5.png",
+        "images/img_127_6.png"
+      ]
+    },
+    {
+      "id": "128",
+      "title": "128",
+      "type": "sentence_pattern",
+      "pattern": "Aren't both of your friends...? /a:rnboʊθəvjɔ:rfrendz/ 难道你的两个朋友不都...吗？",
+      "pattern_phonetic": "/a:rnboʊθəvjɔ:rfrendz/",
+      "practice_en": [
+        "Aren't both of your friends smart?",
+        "Yes, they are.",
+        "Aren't both of your friends careful?",
+        "Yes, they are.",
+        "Aren't both of your friends active?",
+        "No, they aren’t."
+      ],
+      "practice_cn": [
+        "难道你的两个朋友不都很聪明吗？",
+        "是的，他们是。",
+        "难道你的两个朋友不都很细心吗？",
+        "是的，他们是。",
+        "难道你的两个朋友不都很活泼吗？",
+        "不，他们不是。"
+      ],
+      "extension_en": [
+        "Aren't both of your friends brave?",
+        "No, they aren’t.",
+        "Aren't both of your friends honest?",
+        "No, they aren’t.",
+        "Aren't both of your friends cheerful?",
+        "Yes, they are."
+      ],
+      "extension_cn": [
+        "难道你的两个朋友不都很勇敢吗？",
+        "不，他们不是。",
+        "难道你的两个朋友不都很诚实吗？",
+        "不，他们不是。",
+        "难道你的两个朋友不都很开朗吗？",
+        "是的，他们是。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_128_1.png",
+        "images/img_128_2.png",
+        "images/img_128_3.png",
+        "images/img_128_4.png",
+        "images/img_128_5.png",
+        "images/img_128_6.png"
+      ]
+    },
+    {
+      "id": "129",
+      "title": "129",
+      "type": "sentence_pattern",
+      "pattern": "Is no one in the...?  /ɪznoʊwʌnɪnðə/  没有人在...里面吗？",
+      "pattern_phonetic": "/ɪznoʊwʌnɪnðə/",
+      "practice_en": [
+        "Is no one in the tent?",
+        "Yes, there's no one.",
+        "Is no one in the kitchen?",
+        "Yes, there's no one.",
+        "Is no one in the building?",
+        "No, there is someone."
+      ],
+      "practice_cn": [
+        "没有人在帐篷里吗？",
+        "是的，没人。",
+        "没有人在厨房里吗？",
+        "是的，没人。",
+        "没有人在大楼里吗？",
+        "不，有人。"
+      ],
+      "extension_en": [
+        "Is no one in the cave?",
+        "No, there is someone.",
+        "Is no one in the castle?",
+        "No, there is someone.",
+        "Is no one in the spaceship?",
+        "Yes, there's no one."
+      ],
+      "extension_cn": [
+        "没有人在山洞里吗？",
+        "不，有人。",
+        "没有人在城堡里吗？",
+        "不，有人。",
+        "没有人在宇宙飞船里吗？",
+        "是的，没人。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_129_1.png",
+        "images/img_129_2.png",
+        "images/img_129_3.png",
+        "images/img_129_4.png",
+        "images/img_129_5.png",
+        "images/img_129_6.png"
+      ]
+    },
+    {
+      "id": "130",
+      "title": "130",
+      "type": "sentence_pattern",
+      "pattern": "How old is your...?  /haʊoʊldɪzjɔ:r/  你的...多大了？",
+      "pattern_phonetic": "/haʊoʊldɪzjɔ:r/",
+      "practice_en": [
+        "How old is your pet cat?",
+        "It is three months old.",
+        "How old is your baby?",
+        "He is half a year old.",
+        "How old is your grandmother?",
+        "She is seventy five years old."
+      ],
+      "practice_cn": [
+        "你的宠物猫多大了？",
+        "它三个月大。",
+        "你的宝宝多大了？",
+        "他半岁了。",
+        "你的奶奶/外婆多大了？",
+        "她75岁了。"
+      ],
+      "extension_en": [
+        "How old is your best friend?",
+        "He is twelve years old.",
+        "How old is your neighbor?",
+        "He is twenty four years old.",
+        "How old is your Chinese teacher?",
+        "She is forty years old."
+      ],
+      "extension_cn": [
+        "你最好的朋友多大了？",
+        "他12岁了。",
+        "你的邻居多大了？",
+        "他24岁了。",
+        "你的语文老师多大了？",
+        "她40岁了。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_130_1.png",
+        "images/img_130_2.png",
+        "images/img_130_3.png",
+        "images/img_130_4.png",
+        "images/img_130_5.png",
+        "images/img_130_6.png"
+      ]
+    },
+    {
+      "id": "131",
+      "title": "131",
+      "type": "sentence_pattern",
+      "pattern": "What is on the...?  /wətɪza:nðə/  ...上面有什么？",
+      "pattern_phonetic": "/wətɪza:nðə/",
+      "practice_en": [
+        "What is on the roof?",
+        "There is a bird.",
+        "What is on the plate?",
+        "There is a fork.",
+        "What is on the grass?",
+        "There is a bunny."
+      ],
+      "practice_cn": [
+        "屋顶上有什么？",
+        "有只鸟。",
+        "盘子上有什么？",
+        "有把叉子。",
+        "草地上有什么？",
+        "有只兔子。"
+      ],
+      "extension_en": [
+        "What is on the paper?",
+        "There is a rubber.",
+        "What is on the menu?",
+        "There is a list.",
+        "What is on the screen?",
+        "There is a fly."
+      ],
+      "extension_cn": [
+        "纸上有什么？",
+        "有块橡皮。",
+        "菜单上有什么？",
+        "有一个菜品清单。",
+        "屏幕上有什么？",
+        "有只苍蝇。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_131_1.png",
+        "images/img_131_2.png",
+        "images/img_131_3.png",
+        "images/img_131_4.png",
+        "images/img_131_5.png",
+        "images/img_131_6.png"
+      ]
+    },
+    {
+      "id": "132",
+      "title": "132",
+      "type": "sentence_pattern",
+      "pattern": "Does anyone live in either of the ... ?   /dʌzˈeniˌwʌnˈlɪvɪnˈi:ðərəðə/   那两个 ... 里有人住吗？",
+      "pattern_phonetic": "/dʌzˈeniˌwʌnˈlɪvɪnˈi:ðərəðə/",
+      "practice_en": [
+        "Does anyone live in either of the houses?",
+        "Yes, someone does.",
+        "Does anyone live in either of the apartments?",
+        "No, nobody lives in either one.",
+        "Does anyone live in either of the rooms?",
+        "No, nobody lives in either one."
+      ],
+      "practice_cn": [
+        "那两栋房子里有人住吗？",
+        "是的，有人住。",
+        "那两套公寓里有人住吗？",
+        "不，两套都没人住。",
+        "那两个房间里有人住吗？",
+        "不，两个都没人住。"
+      ],
+      "extension_en": [
+        "Does anyone live in either of the villas?",
+        "Yes, someone does.",
+        "Does anyone live in either of the dormitories?",
+        "No, nobody lives in either one.",
+        "Does anyone live in either of the cabins?",
+        "Yes, someone does."
+      ],
+      "extension_cn": [
+        "那两栋别墅里有人住吗？",
+        "是的，有人住。",
+        "那两个宿舍里有人住吗？",
+        "不，两个都没人住。",
+        "那两个小木屋里有人住吗？",
+        "是的，有人住。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_132_1.png",
+        "images/img_132_2.png",
+        "images/img_132_3.png",
+        "images/img_132_4.png",
+        "images/img_132_5.png",
+        "images/img_132_6.png"
+      ]
+    },
+    {
+      "id": "133",
+      "title": "133",
+      "type": "sentence_pattern",
+      "pattern": "Does he have any ...?  /dʌzi:æveni/  他有...吗？",
+      "pattern_phonetic": "/dʌzi:æveni/",
+      "practice_en": [
+        "Does he have any ideas?",
+        "Yes, he does.",
+        "Does he have any money?",
+        "Yes, he does.",
+        "Does he have any questions?",
+        "No, he doesn't."
+      ],
+      "practice_cn": [
+        "他有想法吗？",
+        "是的，他有。",
+        "他有钱吗？",
+        "是的，他有。",
+        "他有问题吗？",
+        "不，他没有。"
+      ],
+      "extension_en": [
+        "Does he have any paper?",
+        "No, he doesn't.",
+        "Does he have any crayons?",
+        "Yes, he does.",
+        "Does he have any balloons?",
+        "Yes, he does."
+      ],
+      "extension_cn": [
+        "他有纸吗？",
+        "不，他没有。",
+        "他有蜡笔吗？",
+        "是的，他有。",
+        "他有气球吗？",
+        "是的，他有。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_133_1.png",
+        "images/img_133_2.png",
+        "images/img_133_3.png",
+        "images/img_133_4.png",
+        "images/img_133_5.png",
+        "images/img_133_6.png"
+      ]
+    },
+    {
+      "id": "134",
+      "title": "134",
+      "type": "sentence_pattern",
+      "pattern": "Does another boy  ...?  /dʌzənʌðərbɔɪ/  另一个男孩...吗？",
+      "pattern_phonetic": "/dʌzənʌðərbɔɪ/",
+      "practice_en": [
+        "Does another boy play basketball?",
+        "No, he doesn't.",
+        "Does another boy stay at home?",
+        "No, he doesn't.",
+        "Does another boy watch TV?",
+        "Yes, he does."
+      ],
+      "practice_cn": [
+        "另一个男孩打篮球吗？",
+        "不，他不打。",
+        "另一个男孩呆在家吗？",
+        "不，他不在。",
+        "另一个男孩看电视吗？",
+        "是的，他看。"
+      ],
+      "extension_en": [
+        "Does another boy ride the bike?",
+        "Yes, he does.",
+        "Does another boy read the book?",
+        "Yes, he does.",
+        "Does another boy climb the tree?",
+        "No, he doesn't."
+      ],
+      "extension_cn": [
+        "另一个男孩骑自行车吗？",
+        "是的，他骑。",
+        "另一个男孩读这本书吗？",
+        "是的，他读的。",
+        "另一个男孩爬树吗？",
+        "不，他不爬。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_134_1.png",
+        "images/img_134_2.png",
+        "images/img_134_3.png",
+        "images/img_134_4.png",
+        "images/img_134_5.png",
+        "images/img_134_6.png"
+      ]
+    },
+    {
+      "id": "135",
+      "title": "135",
+      "type": "sentence_pattern",
+      "pattern": "Don't you have to ...?  /doʊntju:ævtə/  难道你不需要...吗？",
+      "pattern_phonetic": "/doʊntju:ævtə/",
+      "practice_en": [
+        "Don't you have to call the police?",
+        "Yes, I do.",
+        "Don't you have to go to school?",
+        "Yes, I do.",
+        "Don't you have to see the dentist?",
+        "No, I don’t."
+      ],
+      "practice_cn": [
+        "你不需要报警吗？",
+        "不，我需要。",
+        "你不需要上学吗？",
+        "不，我需要。",
+        "你不需要看牙医吗？",
+        "是的，我不需要。"
+      ],
+      "extension_en": [
+        "Don't you have to clean the table?",
+        "No, I don’t.",
+        "Don't you have to wash clothes?",
+        "No, I don’t.",
+        "Don't you have to cook dinner?",
+        "Yes, I do."
+      ],
+      "extension_cn": [
+        "你不需要清理桌子吗？",
+        "是的，我不需要。",
+        "你不需要洗衣服吗？",
+        "是的，我不需要。",
+        "你不需要做晚饭吗？",
+        "不，我需要。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_135_1.png",
+        "images/img_135_2.png",
+        "images/img_135_3.png",
+        "images/img_135_4.png",
+        "images/img_135_5.png",
+        "images/img_135_6.png"
+      ]
+    },
+    {
+      "id": "136",
+      "title": "136",
+      "type": "sentence_pattern",
+      "pattern": "Doesn't he want to be ...?  /ˈdʌzəni:wa:nəbi:/ 他不想成为..吗？",
+      "pattern_phonetic": "/ˈdʌzəni:wa:nəbi:/",
+      "practice_en": [
+        "Doesn't he want to be a pilot?",
+        "No, he doesn't.",
+        "Doesn't he want to be a singer?",
+        "No, he doesn't.",
+        "Doesn't he want to be a driver?",
+        "Yes, he does."
+      ],
+      "practice_cn": [
+        "他不想当飞行员吗？",
+        "是的，他不想。",
+        "他不想当歌手吗？",
+        "是的，他不想。",
+        "他不想当司机吗？",
+        "不，他想。"
+      ],
+      "extension_en": [
+        "Doesn't he want to be a policeman?",
+        "Yes, he does.",
+        "Doesn't he want to be a soldier?",
+        "Yes, he does.",
+        "Doesn't he want to be a firefighter?",
+        "No, he doesn't."
+      ],
+      "extension_cn": [
+        "他不想当警察吗？",
+        "不，他想。",
+        "他不想当军人吗？",
+        "不，他想。",
+        "他不想当消防员吗？",
+        "是的，他不想。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_136_1.png",
+        "images/img_136_2.png",
+        "images/img_136_3.png",
+        "images/img_136_4.png",
+        "images/img_136_5.png",
+        "images/img_136_6.png"
+      ]
+    },
+    {
+      "id": "137",
+      "title": "137",
+      "type": "sentence_pattern",
+      "pattern": "Doesn't his friend have a...?  /dʌzntɪzfrendævə/  他的朋友没有...吗？",
+      "pattern_phonetic": "/dʌzntɪzfrendævə/",
+      "practice_en": [
+        "Doesn't his friend have a ticket?",
+        "Yes, he does.",
+        "Doesn't his friend have a guitar?",
+        "Yes, he does.",
+        "Doesn't his friend have a passport?",
+        "No, he doesn't."
+      ],
+      "practice_cn": [
+        "他的朋友没有票吗？",
+        "不，他有。",
+        "他的朋友没有吉他吗？",
+        "不，他有。",
+        "他的朋友没有护照吗？",
+        "是的，他没有。"
+      ],
+      "extension_en": [
+        "Doesn't his friend have a camera?",
+        "No, he doesn't.",
+        "Doesn't his friend have a dictionary?",
+        "No, he doesn't.",
+        "Doesn't his friend have a computer?",
+        "Yes, he does."
+      ],
+      "extension_cn": [
+        "他的朋友没有相机吗？",
+        "是的，他没有。",
+        "他的朋友没有字典吗？",
+        "是的，他没有。",
+        "他的朋友没有电脑吗？",
+        "不，他有。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_137_1.png",
+        "images/img_137_2.png",
+        "images/img_137_3.png",
+        "images/img_137_4.png",
+        "images/img_137_5.png",
+        "images/img_137_6.png"
+      ]
+    },
+    {
+      "id": "138",
+      "title": "138",
+      "type": "sentence_pattern",
+      "pattern": "Doesn't anyone find the ... ? /dʌzəneniwʌnfaɪnðə/ 没有人发现...吗？",
+      "pattern_phonetic": "/dʌzəneniwʌnfaɪnðə/",
+      "practice_en": [
+        "Doesn't anyone find the exit?",
+        "No, they don't.",
+        "Doesn't anyone find the old photo?",
+        "No, they don't.",
+        "Doesn't anyone find the correct answer?",
+        "Yes, they do."
+      ],
+      "practice_cn": [
+        "没有人找到出口吗？",
+        "是的，没人找到。",
+        "没有人找到旧照片吗？",
+        "是的，没人找到。",
+        "没有人找到正确答案吗？",
+        "不，有人找到了。"
+      ],
+      "extension_en": [
+        "Doesn't anyone find the secret door?",
+        "Yes, they do.",
+        "Doesn't anyone find the remote control?",
+        "Yes, they do.",
+        "Doesn't anyone find the main street?",
+        "No, they don't."
+      ],
+      "extension_cn": [
+        "没有人找到秘密的门吗？",
+        "不，有人找到了。",
+        "没有人找到遥控器吗？",
+        "不，有人找到了。",
+        "没有人找到主街吗？",
+        "是的，没人找到。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_138_1.png",
+        "images/img_138_2.png",
+        "images/img_138_3.png",
+        "images/img_138_4.png",
+        "images/img_138_5.png",
+        "images/img_138_6.png"
+      ]
+    },
+    {
+      "id": "139",
+      "title": "139",
+      "type": "sentence_pattern",
+      "pattern": "Doesn't either of them ... ?  /dʌzəni:ðərəvðem/  他们中没有人...吗？",
+      "pattern_phonetic": "/dʌzəni:ðərəvðem/",
+      "practice_en": [
+        "Doesn't either of them drink the tea?",
+        "No, they don't.",
+        "Doesn't either of them see the dog?",
+        "No, they don't.",
+        "Doesn't either of them take bus?",
+        "Yes, they do."
+      ],
+      "practice_cn": [
+        "他们俩都没喝茶吗？",
+        "是的，没人喝。",
+        "他们俩都没看见狗吗？",
+        "是的，没人看见。",
+        "他们俩都没坐公交车吗？",
+        "不，有人坐的。"
+      ],
+      "extension_en": [
+        "Doesn't either of them do homework?",
+        "Yes, they do.",
+        "Doesn't either of them have lunch?",
+        "Yes, they do.",
+        "Doesn't either of them play computer games?",
+        "No, they don't."
+      ],
+      "extension_cn": [
+        "他们俩都没写作业吗？",
+        "不，有人写了。",
+        "他们俩都没吃午饭吗？",
+        "不，有人吃了。",
+        "他们俩都没电脑游戏吗？",
+        "是的，没人玩。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_139_1.png",
+        "images/img_139_2.png",
+        "images/img_139_3.png",
+        "images/img_139_4.png",
+        "images/img_139_5.png",
+        "images/img_139_6.png"
+      ]
+    },
+    {
+      "id": "140",
+      "title": "140",
+      "type": "sentence_pattern",
+      "pattern": "When does his class ...?  /wendʌzɪzklæs/  他的课什么时候...？",
+      "pattern_phonetic": "/wendʌzɪzklæs/",
+      "practice_en": [
+        "When does his class go outside?",
+        "They go outside at eight a.m..",
+        "When does his class play games?",
+        "They play games at nine a.m..",
+        "When does his class hand in homework?",
+        "They hand in homework at four p.m.."
+      ],
+      "practice_cn": [
+        "他的班级什么时候去室外？",
+        "他们上午8点去室外。",
+        "他的班级什么时候做游戏？",
+        "他们上午9点做游戏。",
+        "他的班级什么时候交作业？",
+        "他们下午4点交作业。"
+      ],
+      "extension_en": [
+        "When does his class review lessons?",
+        "They review lessons at six p.m..",
+        "When does his class have group work?",
+        "They have group work at three p.m..",
+        "When does his class practice speaking?",
+        "They practice speaking at eleven a.m.."
+      ],
+      "extension_cn": [
+        "他的班级什么时候复习功课？",
+        "他们下午六点复习功课。",
+        "他的班级什么时候进行小组活动？",
+        "他们下午三点进行小组活动。",
+        "他的班级什么时候练习口语？",
+        "他们上午十一点练习口语。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_140_1.png",
+        "images/img_140_2.png",
+        "images/img_140_3.png",
+        "images/img_140_4.png",
+        "images/img_140_5.png",
+        "images/img_140_6.png"
+      ]
+    },
+    {
+      "id": "141",
+      "title": "141",
+      "type": "sentence_pattern",
+      "pattern": "How many ... does he have?  /haʊmeni ... dʌzi:æv/ 他有多少...？",
+      "pattern_phonetic": "/haʊmeni ... dʌzi:æv/",
+      "practice_en": [
+        "How many horses does he have?",
+        "He has five.",
+        "How many knives does he have?",
+        "He has two.",
+        "How many brushes does he have?",
+        "He has seven."
+      ],
+      "practice_cn": [
+        "他有多少匹马？",
+        "他有五匹。",
+        "他有多少把刀？",
+        "他有两把。",
+        "他有多少把刷子？",
+        "他有七把。"
+      ],
+      "extension_en": [
+        "How many coins does he have?",
+        "He has a hundred.",
+        "How many bowls does he have?",
+        "He has twenty one.",
+        "How many shelves does he have?",
+        "He has fifteen。"
+      ],
+      "extension_cn": [
+        "他有多少枚硬币？",
+        "他有一百枚。",
+        "他有多少个碗？",
+        "他有二十一个。",
+        "他有多少个架子？",
+        "他有15个。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_141_1.png",
+        "images/img_141_2.png",
+        "images/img_141_3.png",
+        "images/img_141_4.png",
+        "images/img_141_5.png",
+        "images/img_141_6.png"
+      ]
+    },
+    {
+      "id": "142",
+      "title": "142",
+      "type": "sentence_pattern",
+      "pattern": "How much .... does your mother want?  /haʊmʌtʃ ... dʌzjɔ:rmʌðərwa:nt/  你的妈妈想要多少...？",
+      "pattern_phonetic": "/haʊmʌtʃ ... dʌzjɔ:rmʌðərwa:nt/",
+      "practice_en": [
+        "How much flour does your mother want?",
+        "She wants one cup.",
+        "How much sugar does your mother want?",
+        "She wants one spoon.",
+        "How much salt does your mother want?",
+        "She wants one bag."
+      ],
+      "practice_cn": [
+        "你的妈妈需要多少面粉？",
+        "她想要一杯面粉。",
+        "你的妈妈需要多少糖？",
+        "她想要一勺糖。",
+        "你的妈妈需要多少盐？",
+        "她想要一包盐。"
+      ],
+      "extension_en": [
+        "How much rice does your mother want?",
+        "She wants one bowl.",
+        "How much meat does your mother want?",
+        "She wants one slice.",
+        "How much pepper does your mother want?",
+        "She wants one pinch."
+      ],
+      "extension_cn": [
+        "你的妈妈需要多少米饭？",
+        "她想要一碗米。",
+        "你的妈妈想要多少肉？",
+        "她想要一片肉。",
+        "你的妈妈需要多少胡椒粉？",
+        "她想要一撮胡椒粉。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_142_1.png",
+        "images/img_142_2.png",
+        "images/img_142_3.png",
+        "images/img_142_4.png",
+        "images/img_142_5.png",
+        "images/img_142_6.png"
+      ]
+    },
+    {
+      "id": "143",
+      "title": "143",
+      "type": "sentence_pattern",
+      "pattern": "How much does she spend on...?  /haʊmʌtʃdʌzʃi:spenda:n/  她在...上花多少钱？",
+      "pattern_phonetic": "/haʊmʌtʃdʌzʃi:spenda:n/",
+      "practice_en": [
+        "How much does she spend on gifts?",
+        "She spends thirteen dollars.",
+        "How much does she spend on hobbies?",
+        "She spends two hundred dollars.",
+        "How much does she spend on clothes?",
+        "She spends a thousand dollars."
+      ],
+      "practice_cn": [
+        "她在礼物上花多少钱？",
+        "她花了13元。",
+        "她在爱好上花多少钱？",
+        "她花了200元。",
+        "她在衣服上花多少钱？",
+        "她花了1000元。"
+      ],
+      "extension_en": [
+        "How much does she spend on movies?",
+        "She spend seventy dollars.",
+        "How much does she spend on snacks?",
+        "She spent fifty dollars.",
+        "How much does she spend on games?",
+        "She spent forty dollars."
+      ],
+      "extension_cn": [
+        "她在电影上花多少钱？",
+        "她花了70元。",
+        "她在零食上花多少钱？",
+        "她花了50块钱。",
+        "她在游戏上花多少钱？",
+        "她花了40元。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_143_1.png",
+        "images/img_143_2.png",
+        "images/img_143_3.png",
+        "images/img_143_4.png",
+        "images/img_143_5.png",
+        "images/img_143_6.png"
+      ]
+    },
+    {
+      "id": "144",
+      "title": "144",
+      "type": "sentence_pattern",
+      "pattern": "How long does it take to ...?  /haʊlɒŋdʌzɪteɪktə/  做...需要多长时间？",
+      "pattern_phonetic": "/haʊlɒŋdʌzɪteɪktə/",
+      "practice_en": [
+        "How long does it take to learn Spanish?",
+        "It takes two years.",
+        "How long does it take to wash clothes?",
+        "It takes twenty five minutes.",
+        "How long does it take to paint a picture?",
+        "It takes half an hour."
+      ],
+      "practice_cn": [
+        "学西班牙语需要多长时间？",
+        "需要两年。",
+        "洗衣服需要多长时间？",
+        "需要二十五分钟。",
+        "画一幅画需要多长时间？",
+        "需要半小时。"
+      ],
+      "extension_en": [
+        "How long does it take to write a letter?",
+        "It takes ten minutes.",
+        "How long does it take to watch a movie?",
+        "It takes two hours.",
+        "How long does it take to build a house?",
+        "It takes one year."
+      ],
+      "extension_cn": [
+        "写信需要多长时间？",
+        "需要十分钟。",
+        "看电影需要多长时间？",
+        "需要两小时。",
+        "建房子需要多长时间？",
+        "需要一年。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_144_1.png",
+        "images/img_144_2.png",
+        "images/img_144_3.png",
+        "images/img_144_4.png",
+        "images/img_144_5.png",
+        "images/img_144_6.png"
+      ]
+    },
+    {
+      "id": "145",
+      "title": "145",
+      "type": "sentence_pattern",
+      "pattern": "How often do you visit your ...?  /haʊa:fəndəju:vɪzɪtjɔ:r/  你多久看望一次你的...？",
+      "pattern_phonetic": "/haʊa:fəndəju:vɪzɪtjɔ:r/",
+      "practice_en": [
+        "How often do you visit your cousin?",
+        "I visit him every year.",
+        "How often do you visit your parents?",
+        "I visit them once a week.",
+        "How often do you visit your friends?",
+        "I visit them twice a week."
+      ],
+      "practice_cn": [
+        "你多久看望一次你的表兄？",
+        "我每年看望他一次。",
+        "你多久看望一次你父母？",
+        "我一周看望他们一次。",
+        "你多久看望一次你朋友们？",
+        "我两周看望他们一次。"
+      ],
+      "extension_en": [
+        "How often do you visit your grandfather?",
+        "I visit him once a month.",
+        "How often do you visit your uncle?",
+        "I visit him twice a year.",
+        "How often do you visit your old partners?",
+        "I visit them every Saturday."
+      ],
+      "extension_cn": [
+        "你多久看望一次你爷爷？",
+        "我一个月看望他一次。",
+        "你多久看望一次你叔叔？",
+        "我每年看望他两次。",
+        "你多久看望一次你的老搭档们？",
+        "我每周六看望他们一次。"
+      ],
+      "vocab_words": [],
+      "vocab_extensions": [],
+      "images": [
+        "images/img_145_1.png",
+        "images/img_145_2.png",
+        "images/img_145_3.png",
+        "images/img_145_4.png",
+        "images/img_145_5.png",
+        "images/img_145_6.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>听说闪卡查看器 · 全145课</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: #f1f5f9; min-height: 100vh; padding: 16px;
+  }
+  .app { max-width: 1200px; margin: 0 auto; }
+
+  .header {
+    text-align: center; padding: 20px 0 12px;
+    background: #fff; border-radius: 16px; margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .header h1 { font-size: 20px; color: #6d28d9; }
+  .header .status { font-size: 12px; color: #94a3b8; margin-top: 2px; }
+
+  .controls {
+    display: flex; gap: 10px; align-items: center;
+    background: #fff; border-radius: 14px; padding: 10px 14px;
+    margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    flex-wrap: wrap;
+  }
+  .controls select {
+    padding: 7px 12px; border: 2px solid #e2e8f0; border-radius: 10px;
+    font-size: 13px; font-weight: 600; cursor: pointer; min-width: 240px;
+    background: #fff; color: #1e293b; flex: 1;
+  }
+  .controls select:focus { outline: none; border-color: #a78bfa; }
+  .controls .info { font-size: 12px; color: #64748b; }
+
+  /* 确认栏 */
+  .confirm-bar {
+    background: #fff; border-radius: 14px; padding: 10px 14px;
+    margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .confirm-bar .label {
+    flex: 1; font-size: 13px; font-weight: 600; color: #1e293b;
+  }
+  .confirm-bar .btn-confirm {
+    padding: 7px 20px; border: none; border-radius: 10px;
+    font-size: 13px; font-weight: 700; cursor: pointer;
+    transition: all 0.12s; white-space: nowrap;
+  }
+  .confirm-bar .btn-confirm:active { transform: scale(0.95); }
+  .btn-cf-done { background: #f0fdf4; color: #16a34a; border: 2px solid #bbf7d0; }
+  .btn-cf-pending { background: #fef2f2; color: #dc2626; border: 2px solid #fecaca; }
+  .btn-cf-pending:hover { background: #fee2e2; }
+  .btn-nav {
+    padding: 7px 14px; border: 2px solid #e2e8f0; border-radius: 10px;
+    font-size: 13px; font-weight: 700; cursor: pointer; background: #fff; color: #475569;
+    transition: all 0.12s;
+  }
+  .btn-nav:hover { background: #f8fafc; border-color: #a78bfa; }
+  .btn-nav:active { transform: scale(0.95); }
+  .btn-nav:disabled { opacity: 0.3; cursor: not-allowed; }
+
+  .summary {
+    background: #fff; border-radius: 14px; padding: 14px 18px;
+    margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex; gap: 18px; flex-wrap: wrap;
+  }
+  .summary-item { text-align: center; }
+  .summary-item .num { font-size: 22px; font-weight: 800; color: #6d28d9; }
+  .summary-item .lbl { font-size: 11px; color: #94a3b8; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .grid-card {
+    background: #fff; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    cursor: pointer; transition: all 0.15s;
+    border: 2px solid transparent;
+  }
+  .grid-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(109,40,217,0.10);
+    border-color: #ddd6fe;
+  }
+  .grid-card:active { transform: scale(0.97); }
+  .grid-card .thumb {
+    width: 100%; aspect-ratio: 16/9;
+    background: #f8f7ff; display: flex; align-items: center; 
+    justify-content: center; overflow: hidden;
+  }
+  .grid-card .thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .grid-card .thumb .no-img { font-size: 28px; opacity: 0.3; }
+  .grid-card .body { padding: 10px 12px 12px; }
+  .grid-card .en-text {
+    font-size: 13px; font-weight: 600; color: #1e293b; line-height: 1.4;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; min-height: 36px; word-break: break-word;
+  }
+  .grid-card .badge { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  .grid-card .badge span {
+    font-size: 11px; padding: 2px 8px; border-radius: 6px;
+    background: #f1f5f9; color: #64748b;
+  }
+  .grid-card .badge .has-en { background: #dbeafe; color: #1d4ed8; }
+  .grid-card .badge .no-en { background: #fef2f2; color: #dc2626; }
+
+  .detail-overlay {
+    position:fixed; top:0; left:0; right:0; bottom:0;
+    background:rgba(0,0,0,0.5); z-index:100;
+    display:flex; align-items:center; justify-content:center;
+    padding:20px; backdrop-filter:blur(4px);
+  }
+  .detail-box {
+    background:#fff; border-radius:24px; max-width:480px; width:100%;
+    padding:24px; box-shadow:0 20px 60px rgba(0,0,0,0.2);
+    position:relative; max-height:90vh; overflow-y:auto;
+  }
+  .detail-box .close-btn {
+    position:absolute; top:10px; right:14px; border:none;
+    background:none; font-size:22px; cursor:pointer; color:#94a3b8;
+  }
+  .detail-box .detail-header { font-size:13px; color:#6d28d9; font-weight:700; margin-bottom:6px; }
+  .detail-box .detail-img {
+    background:#f8f7ff; border-radius:12px; aspect-ratio:16/9;
+    display:flex; align-items:center; justify-content:center;
+    overflow:hidden; margin-bottom:12px;
+  }
+  .detail-box .detail-img img { width:100%; height:100%; object-fit:contain; }
+  .detail-en { text-align:center; }
+  .detail-en .line {
+    font-size:22px; font-weight:700; color:#1e293b; padding:3px 0; line-height:1.3;
+  }
+
+  .loading { text-align:center; padding:80px 20px; color:#94a3b8; }
+  .loading .spinner {
+    width:36px; height:36px; border:4px solid #ede9fe;
+    border-top-color:#6d28d9; border-radius:50%;
+    animation:spin 0.8s linear infinite; margin:0 auto 14px;
+  }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .error { text-align:center; padding:60px 20px; }
+  .error .icon { font-size:48px; margin-bottom:12px; }
+  .error h3 { color:#1e293b; margin-bottom:8px; }
+  .error p { color:#64748b; font-size:14px; margin-bottom:16px; }
+  .error button { padding:10px 28px; border:none; border-radius:12px; font-size:15px; font-weight:700; cursor:pointer; background:#6d28d9; color:#fff; }
+  .empty { grid-column:1/-1; text-align:center; padding:40px; color:#94a3b8; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="header">
+    <h1>🃏 听说闪卡 · 全部课程</h1>
+    <div class="status" id="status">加载中...</div>
+  </div>
+
+  <div class="controls" id="controls" style="display:none;">
+    <select id="lessonSelect" onchange="selectLesson(this.value)"></select>
+  </div>
+
+  <div class="confirm-bar" id="confirmBar" style="display:none;">
+    <div class="label" id="confirmLabel">⬜ 尚未确认</div>
+    <button class="btn-nav" id="prevLessonBtn" onclick="switchLesson(-1)">← 上一课</button>
+    <button class="btn-confirm btn-cf-pending" id="confirmBtn" onclick="toggleConfirm(currentId)">✅ 标记已确认</button>
+    <button class="btn-nav" id="nextLessonBtn" onclick="switchLesson(1)">下一课 →</button>
+  </div>
+
+  <div id="summaryArea"></div>
+  <div class="grid" id="cardGrid"></div>
+  <div class="summary" id="bottomSummary" style="display:none;"></div>
+</div>
+
+<script>
+const IMG_DIR = './KC-jichujuxing/images/';
+const STORAGE_KEY = 'review_confirmed_v2';
+let allData = {};
+let currentId = '1';
+
+// ====== 确认状态管理 ======
+function getConfirmed() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }
+  catch(e) { return {}; }
+}
+function setConfirmed(id, val) {
+  const d = getConfirmed(); d[id] = val;
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(d));
+}
+function toggleConfirm(id) {
+  const d = getConfirmed();
+  d[id] = !d[id];
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(d));
+  refreshUI();
+  selectLesson(id);
+}
+
+function switchLesson(dir) {
+  console.log('switchLesson called', dir, 'currentId:', currentId);
+  const ids = Object.keys(allData).sort((a,b) => parseInt(a) - parseInt(b));
+  console.log('available ids:', ids.length);
+  const idx = ids.indexOf(currentId);
+  console.log('current index:', idx);
+  const ni = Math.max(0, Math.min(ids.length - 1, idx + dir));
+  console.log('new index:', ni);
+  if (ni !== idx) selectLesson(ids[ni]);
+}
+
+// ====== 初始化 ======
+async function init() {
+  try {
+    const resp = await fetch('./review-cards.json');
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    allData = await resp.json();
+    refreshUI();
+    selectLesson(Object.keys(allData)[0]);
+  } catch(e) {
+    document.getElementById('cardGrid').innerHTML =
+      '<div class="error"><div class="icon">⚠️</div><h3>加载失败</h3><p>' + e.message + '</p><button onclick="location.reload()">🔄 重试</button></div>';
+    document.getElementById('status').textContent = '❌ 失败';
+  }
+}
+
+function refreshUI() {
+  const ids = Object.keys(allData).sort((a,b) => parseInt(a) - parseInt(b));
+  const confirmed = getConfirmed();
+  const total = ids.length;
+  const done = ids.filter(id => confirmed[id]).length;
+  const totalCards = ids.reduce((s, id) => s + allData[id].cards.length, 0);
+
+  document.getElementById('status').textContent =
+    total + ' 课 · ' + done + ' 已确认 · ' + totalCards + ' 卡';
+
+  document.getElementById('bottomSummary').style.display = 'flex';
+  document.getElementById('bottomSummary').innerHTML =
+    '<div style="display:flex;gap:6px;flex-wrap:wrap;width:100%;align-items:center;">' +
+      '<span style="font-size:13px;font-weight:700;color:#6d28d9;margin-right:8px;">' + done + '/' + total + '</span>' +
+      ids.map(id => '<span style="font-size:12px;cursor:pointer;' + (confirmed[id]?'color:#6b7280;':'color:#1e293b;font-weight:600;') + '" onclick="selectLesson(' + id + ')">' + (confirmed[id] ? '🟢' : '⚪') + ' L' + id + '</span>').join('') +
+    '</div>';
+
+  document.getElementById('summaryArea').innerHTML = '';
+
+  const sel = document.getElementById('lessonSelect');
+  sel.innerHTML = ids.map(id => {
+    const lesson = allData[id];
+    const ck = confirmed[id] ? '✅' : '⬜';
+    return '<option value="' + id + '">' + ck + ' L' + id + ' ' + (lesson.name || '') + ' (' + lesson.cards.length + ' 卡)</option>';
+  }).join('');
+
+  document.getElementById('controls').style.display = 'flex';
+}
+
+function selectLesson(id) {
+  currentId = id;
+  const lesson = allData[id];
+  if (!lesson) { document.getElementById('cardGrid').innerHTML = '<div class="empty">无数据</div>'; return; }
+
+  const confirmed = getConfirmed();
+  const isDone = confirmed[id];
+  const total = lesson.cards.length;
+  const withEn = lesson.cards.filter(c => c.en && c.en.length > 0).length;
+  const ids = Object.keys(allData).sort((a,b) => parseInt(a) - parseInt(b));
+  const idx = ids.indexOf(id);
+
+  document.getElementById('lessonSelect').value = id;
+  document.getElementById('prevLessonBtn').disabled = (idx <= 0);
+  document.getElementById('nextLessonBtn').disabled = (idx >= ids.length - 1);
+  document.getElementById('confirmBar').style.display = 'flex';
+  document.getElementById('confirmLabel').textContent = isDone ? '🟢 已确认 · L' + id + ' ' + (lesson.name || '') : '⬜ 待确认 · L' + id + ' ' + (lesson.name || '');
+  const btn = document.getElementById('confirmBtn');
+  btn.className = 'btn-confirm ' + (isDone ? 'btn-cf-done' : 'btn-cf-pending');
+  btn.textContent = isDone ? '✅ 已确认' : '✅ 标记已确认';
+
+  if (total === 0) { document.getElementById('cardGrid').innerHTML = '<div class="empty">该课无卡片</div>'; return; }
+
+  document.getElementById('cardGrid').innerHTML = lesson.cards.map((card, i) => {
+    const enOk = card.en && card.en.length > 0;
+    const enCls = enOk ? 'has-en' : 'no-en';
+    const enLabel = enOk ? '有英文' : '缺英文';
+    const displayEn = enOk ? card.en.join('<span style="color:#94a3b8;font-weight:400;"> · </span>') : '(无英文)';
+    return '<div class="grid-card" onclick="showDetail(' + id + ',' + i + ')">' +
+      '<div class="thumb">' +
+        (card.img ? '<img src="' + IMG_DIR + card.img.split('/').pop() + '" onerror="this.style.display=\'none\';this.nextSibling.style.display=\'flex\'" loading="lazy"><div class="no-img" style="display:none">📷</div>'
+                 : '<div class="no-img">📷</div>') +
+      '</div>' +
+      '<div class="body">' +
+        '<div class="en-text">' + esc(displayEn) + '</div>' +
+        '<div class="badge"><span>#' + (i+1) + '</span><span class="' + enCls + '">' + enLabel + '</span></div>' +
+      '</div></div>';
+  }).join('');
+}
+
+function showDetail(lessonId, cardIdx) {
+  const card = allData[lessonId].cards[cardIdx];
+  const overlay = document.createElement('div');
+  overlay.className = 'detail-overlay';
+  overlay.onclick = function(e) { if (e.target === overlay) overlay.remove(); };
+  overlay.innerHTML =
+    '<div class="detail-box">' +
+      '<button class="close-btn" onclick="this.parentElement.parentElement.remove()">✕</button>' +
+      '<div class="detail-header">L' + lessonId + ' ' + (allData[lessonId].name||'') + ' · 卡片 #' + (cardIdx+1) + '</div>' +
+      '<div class="detail-img">' +
+        (card.img ? '<img src="' + IMG_DIR + card.img.split('/').pop() + '" onerror="this.style.display=\'none\';this.parentNode.innerHTML=\'<div style=font-size:48px;opacity:0.3;>📷</div>\'">'
+                 : '<div style="font-size:48px;opacity:0.3;">📷</div>') +
+      '</div>' +
+      '<div class="detail-en">' +
+        (card.en && card.en.length > 0
+          ? card.en.map(l => '<div class="line">' + esc(l) + '</div>').join('')
+          : '<div style="color:#94a3b8;font-size:16px;">（本卡无英文文本）</div>') +
+      '</div>' +
+      '<div style="margin-top:12px;font-size:12px;color:#94a3b8;text-align:center;">' +
+        (card.img ? card.img.split('/').pop() : '无图') +
+        ' · ' + (card.en.length > 0 ? card.en.length + ' 行英文' : '无英文') +
+      '</div>' +
+    '</div>';
+  document.body.appendChild(overlay);
+}
+
+function esc(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+init();
+</script>
+</body>
+</html>

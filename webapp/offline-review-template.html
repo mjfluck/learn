@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=yes">
+<title>课程复习卡片对照检查</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f5f5f5;color:#333;font-size:14px;line-height:1.5}
+.sticky-top{position:sticky;top:0;z-index:100}
+.header{background:#1a1a2e;color:#fff;padding:12px 16px}
+.header h1{font-size:16px;font-weight:600}
+.header .meta{font-size:11px;color:#aaa;margin-top:2px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:10px 16px;background:#fff;border-bottom:1px solid #e0e0e0}
+.stat{background:#f8f9fa;border-radius:6px;padding:8px;text-align:center}
+.stat .val{font-size:18px;font-weight:700}
+.stat .lbl{font-size:9px;color:#888;margin-top:2px}
+.stat.ok .val{color:#059669}
+.stat.warn .val{color:#d97706}
+.stat.err .val{color:#dc2626}
+.toolbar{background:#fff;padding:8px 16px;border-bottom:1px solid #e0e0e0;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.toolbar input{flex:1;min-width:100px;padding:7px 10px;border:1px solid #d0d0d0;border-radius:6px;font-size:13px;outline:none}
+.toolbar input:focus{border-color:#4f46e5}
+.toolbar .btn{padding:5px 10px;border:1px solid #d0d0d0;border-radius:6px;background:#fff;font-size:11px;cursor:pointer;white-space:nowrap}
+.toolbar .btn.active{background:#4f46e5;color:#fff;border-color:#4f46e5}
+.toolbar .count{font-size:11px;color:#888;margin-left:4px}
+.lesson{border-bottom:1px solid #e0e0e0;background:#fff}
+.lesson-header{padding:10px 16px;display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none}
+.lesson-header:hover{background:#f8f9fa}
+.lesson-num{font-weight:700;font-size:14px;white-space:nowrap}
+.lesson-title{flex:1;font-size:13px;color:#555;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lesson-badges{display:flex;gap:4px;flex-wrap:nowrap}
+.badge{font-size:10px;padding:2px 6px;border-radius:3px;white-space:nowrap}
+.badge-ok{background:#d1fae5;color:#065f46}
+.badge-warn{background:#fef3c7;color:#92400e}
+.badge-err{background:#fee2e2;color:#991b1b}
+.lesson-arrow{font-size:12px;color:#aaa;transition:transform .2s}
+.lesson-arrow.open{transform:rotate(90deg)}
+.lesson-detail{display:none;padding:0 0 12px}
+.lesson-detail.open{display:block}
+.card-row{padding:8px 16px;border-bottom:1px solid #f0f0f0;font-size:12px}
+.card-row:last-child{border-bottom:none}
+.card-idx{color:#3b82f6;font-weight:600;font-size:10px;margin-bottom:2px}
+.card-en{font-weight:500;color:#1a1a2e;word-break:break-word;margin-bottom:1px}
+.card-cn{color:#666;word-break:break-word;margin-bottom:4px}
+.card-meta{display:flex;flex-wrap:wrap;gap:4px;font-size:10px;margin-bottom:4px}
+.card-meta .tag{padding:1px 6px;border-radius:3px}
+.tag-ok{background:#d1fae5;color:#065f46}
+.tag-err{background:#fee2e2;color:#991b1b}
+.tag-warn{background:#fef3c7;color:#92400e}
+.card-audio{font-size:10px;color:#6366f1;background:#eef2ff;padding:3px 6px;border-radius:3px;word-break:break-word;margin-bottom:4px}
+.card-review-info{font-size:10px;color:#888;background:#f8f9fa;padding:3px 6px;border-radius:3px;word-break:break-word}
+.card-img-name{font-size:10px;color:#059669;margin-bottom:4px}
+.card-img-name.missing{color:#dc2626}
+.empty-state{text-align:center;padding:40px 16px;color:#999;font-size:13px}
+.loading-state{text-align:center;padding:20px 16px;color:#999;font-size:13px}
+</style>
+</head>
+<body>
+<div class="sticky-top">
+<div class="header"><h1>课程复习卡片对照检查</h1><div class="meta" id="meta"></div></div>
+<div class="stats" id="stats"></div>
+<div class="toolbar">
+<input type="search" id="search" placeholder="搜索课程或句子...">
+<button class="btn active" id="btn-all">全部</button>
+<button class="btn" id="btn-issues">有问题</button>
+<button class="btn" id="btn-expand">展开全部</button>
+<button class="btn" id="btn-collapse">收起全部</button>
+<span class="count" id="filterCount"></span>
+</div>
+</div>
+<div id="list"><div class="loading-state">数据加载中...</div></div>
+<script>
+var DATA_B64 = "__JSON_DATA_PLACEHOLDER__";
+(function(){
+var data;
+try{
+var binaryStr = atob(DATA_B64);
+var bytes = new Uint8Array(binaryStr.length);
+for (var i = 0; i < binaryStr.length; i++) {
+    bytes[i] = binaryStr.charCodeAt(i);
+}
+var jsonStr = new TextDecoder("utf-8").decode(bytes);
+data = JSON.parse(jsonStr);
+}catch(e){
+document.getElementById("list").innerHTML='<div class="empty-state">数据解析失败: '+e.message+'</div>';
+return
+}
+
+var s=data.stats;
+document.getElementById("meta").textContent="生成时间: "+data.generatedAt+" | "+s.totalLessons+" 课 | "+s.totalCards+" 张卡片";
+
+document.getElementById("stats").innerHTML=
+'<div class="stat ok"><div class="val">'+s.allOk+'</div><div class="lbl">全部通过</div></div>'+
+'<div class="stat err"><div class="val">'+s.withIssues+'</div><div class="lbl">存在问题</div></div>'+
+'<div class="stat '+((s.totalCards-s.imgOk)>0?"err":"ok")+'"><div class="val">'+s.imgOk+'/'+s.totalCards+'</div><div class="lbl">图片</div></div>'+
+'<div class="stat '+((s.totalCards-s.audioOk)>0?"err":"ok")+'"><div class="val">'+s.audioOk+'/'+s.totalCards+'</div><div class="lbl">音频</div></div>'+
+'<div class="stat '+((s.totalCards-s.inReviewCards)>0?"err":"ok")+'"><div class="val">'+s.inReviewCards+'/'+s.totalCards+'</div><div class="lbl">复习卡片</div></div>'+
+'<div class="stat '+((s.totalCards-s.inFlashcards)>0?"err":"ok")+'"><div class="val">'+s.inFlashcards+'/'+s.totalCards+'</div><div class="lbl">闪卡</div></div>';
+
+var currentFilter="all";
+var searchText="";
+
+function renderList(){
+var lessons=data.lessons;
+var filtered=lessons;
+if(currentFilter==="issues"){filtered=lessons.filter(function(l){return l.cardIssues>0})}
+if(searchText){var q=searchText.toLowerCase();filtered=filtered.filter(function(l){
+if(l.title.toLowerCase().indexOf(q)!==-1)return true;
+for(var i=0;i<l.cards.length;i++){var c=l.cards[i];if(c.en.toLowerCase().indexOf(q)!==-1||c.cn.toLowerCase().indexOf(q)!==-1)return true}
+return false
+})}
+document.getElementById("filterCount").textContent=filtered.length+" / "+lessons.length+" 课";
+
+var html="";
+if(filtered.length===0){html='<div class="empty-state">无匹配结果</div>'}
+filtered.forEach(function(l){
+var badges="";
+if(l.cardIssues===0){badges+='<span class="badge badge-ok">全部通过</span>'}
+else{badges+='<span class="badge badge-err">'+l.cardIssues+' 问题</span>'}
+if(!l.hasMapping)badges+='<span class="badge badge-err">无映射</span>'
+if(!l.hasReviewCards)badges+='<span class="badge badge-err">无复习卡</span>'
+if(!l.hasFlashcards)badges+='<span class="badge badge-warn">无闪卡</span>'
+
+html+='<div class="lesson"><div class="lesson-header" data-id="'+l.id+'">'+
+'<span class="lesson-num">#'+l.id+'</span>'+
+'<span class="lesson-title">'+esc(l.title)+'</span>'+
+'<span class="lesson-badges">'+badges+'</span>'+
+'<span class="lesson-arrow">&#9654;</span>'+
+'</div><div class="lesson-detail" id="detail-'+l.id+'">';
+l.cards.forEach(function(c){
+var tags="";
+if(c.imgExists)tags+='<span class="tag tag-ok">图片: '+esc(c.imgFile||"-")+'</span>'
+else tags+='<span class="tag tag-err">图片: 缺失</span>'
+
+var hasNewAudio=(c.audio&&c.audio.files&&c.audio.files.length>0);
+if(hasNewAudio){
+var ac=c.audio.files.length>1?' ('+c.audio.files.length+')':'';
+tags+='<span class="tag tag-ok">音频 OK'+ac+'</span>'
+}else if(c.audioExists){
+tags+='<span class="tag tag-ok">音频 OK</span>'
+}else if(c.audioFile){
+tags+='<span class="tag tag-err">音频: 文件缺失</span>'
+}else{
+tags+='<span class="tag tag-err">音频: 未匹配</span>'
+}
+if(c.audioFuzzy&&!hasNewAudio)tags+='<span class="tag tag-warn">模糊匹配</span>'
+
+if(c.inReviewCards)tags+='<span class="tag tag-ok">复习卡 OK</span>'
+else tags+='<span class="tag tag-err">复习卡: 缺失</span>'
+
+if(c.inFlashcards)tags+='<span class="tag tag-ok">闪卡 OK</span>'
+else tags+='<span class="tag tag-err">闪卡: 缺失</span>'
+
+var audioInfo="";
+if(c.audio && c.audio.files && c.audio.files.length > 0){
+    var sourceLabel = (c.audio.source || '').indexOf('老师') >= 0 ? '老师发音' : '原音';
+    var fileItems = c.audio.files.map(function(f){ return esc(f); }).join(', ');
+    var countNote = c.audio.files.length > 1 ? ' (' + c.audio.files.length + ' 个文件)' : '';
+    audioInfo = '<div class="card-audio">对应音频: ' + sourceLabel + countNote + '<br>' +
+        c.audio.files.map(function(f){ return '&nbsp;&nbsp;- ' + esc(f); }).join('<br>') + '</div>';
+}else if(c.audioFile){
+    audioInfo = '<div class="card-audio">对应音频: ' + esc(c.audioFile) + ' (' + (c.audioSource === "audio_teacher" ? "老师发音" : "原音") + (c.audioFuzzy ? " | 模糊匹配" : "") + ')</div>';
+}
+
+var reviewInfo="";
+if(!c.inReviewCards){reviewInfo='<div class="card-review-info">复习卡中无此卡片</div>'}
+else if(c.en!==c.reviewCardEn||c.cn!==c.reviewCardCn){reviewInfo='<div class="card-review-info">复习卡内容不一致 - EN: '+esc(c.reviewCardEn||"(空)")+' | CN: '+esc(c.reviewCardCn||"(空)")+'</div>'}
+
+html+='<div class="card-row">'+
+'<div class="card-idx">#'+c.index+'</div>'+
+'<div class="card-en">'+esc(c.en)+'</div>'+
+(c.cn?'<div class="card-cn">'+esc(c.cn)+'</div>':'')+
+'<div class="card-meta">'+tags+'</div>'+
+audioInfo+
+reviewInfo+
+'</div>'
+})
+html+='</div></div>'
+})
+document.getElementById("list").innerHTML=html
+}
+
+function esc(s){if(!s)return"";return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+
+renderList();
+
+document.getElementById("list").addEventListener("click",function(e){
+var hdr=e.target.closest(".lesson-header");
+if(!hdr)return;
+var id=hdr.getAttribute("data-id");
+var detail=document.getElementById("detail-"+id);
+var arrow=hdr.querySelector(".lesson-arrow");
+if(detail.classList.contains("open")){detail.classList.remove("open");arrow.classList.remove("open")}
+else{detail.classList.add("open");arrow.classList.add("open")}
+})
+
+document.getElementById("search").addEventListener("input",function(){
+searchText=this.value;renderList()
+})
+
+document.getElementById("btn-all").addEventListener("click",function(){
+currentFilter="all";
+document.getElementById("btn-all").classList.add("active");
+document.getElementById("btn-issues").classList.remove("active");
+renderList()
+})
+document.getElementById("btn-issues").addEventListener("click",function(){
+currentFilter="issues";
+document.getElementById("btn-issues").classList.add("active");
+document.getElementById("btn-all").classList.remove("active");
+renderList()
+})
+document.getElementById("btn-expand").addEventListener("click",function(){
+var all=document.querySelectorAll(".lesson-detail");
+var arrows=document.querySelectorAll(".lesson-arrow");
+for(var i=0;i<all.length;i++){all[i].classList.add("open");arrows[i].classList.add("open")}
+})
+document.getElementById("btn-collapse").addEventListener("click",function(){
+var all=document.querySelectorAll(".lesson-detail");
+var arrows=document.querySelectorAll(".lesson-arrow");
+for(var i=0;i<all.length;i++){all[i].classList.remove("open");arrows[i].classList.remove("open")}
+})
+})()
+</script>
+</body>
+</html>

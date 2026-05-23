@@ -1,0 +1,1066 @@
+{
+  "17": {
+    "cards": {
+      "1": {
+        "audioFile": "Are these warm coatsN1.mp3",
+        "audioSource": "audio_original"
+      },
+      "2": {
+        "audioFile": "Are those old housesN2.mp3",
+        "audioSource": "audio_original"
+      },
+      "4": {
+        "audioFile": "Are these tall buildingsY3.mp3",
+        "audioSource": "audio_original"
+      },
+      "5": {
+        "audioFile": "Are those new shoesN3.mp3",
+        "audioSource": "audio_original"
+      }
+    }
+  },
+  "28": {
+    "cards": {
+      "2": {
+        "audioFile": "Are his friends easy-going？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Are his friends active？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "29": {
+    "cards": {
+      "0": {
+        "audioFile": "Is her pet a puppy？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "89": {
+    "cards": {
+      "0": {
+        "audioFile": "What will he order at the coffee shop？coffee.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "What will he order at the bakery？cupcake.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "What will he order at the restaurant？steak.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "What will he order at the dessert shop？chocolate.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "What will he order at the snack bar？fries.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "What will he order at the food court？dumpling.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "90": {
+    "cards": {
+      "0": {
+        "audioFile": "‌What'll you plant in the balcony garden？flowers.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "What'll you plant in the flowerpot？violets.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "What'll you plant in the little bucket？roses.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "What'll you plant in the schoolyard？bamboos.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "What'll you plant in the science lab？beans.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "What'll you plant in the space station？vegetables.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "91": {
+    "cards": {
+      "0": {
+        "audioFile": "‌Where will it enter the building tomorrow？main gate.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Where will it enter the tunnel in a minute？south end.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Where will it enter the cave this evening？entrance.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Where will it enter the forest tomorrow morning？old path.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Where will it enter the castle this weekend？bridge.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Where will it enter the village tonight？back road.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "92": {
+    "cards": {
+      "0": {
+        "audioFile": "How much honey will her latte need？a little.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "How much honey will her milkshake need？a drop.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "How much honey will her smoothie need？a spoon.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "How much time will her father need？half an hour.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "How much time will her mother need？twenty minutes.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "How much time will her brother need？eight days.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "94": {
+    "cards": {
+      "2": {
+        "audioFile": "He won't have any mistakes in his homework tonight.mp3",
+        "audioSource": "audio_original"
+      }
+    }
+  },
+  "100": {
+    "cards": {
+      "1": {
+        "audioFile": "Won't another prize make you proud(1).mp3",
+        "audioSource": "audio_original"
+      }
+    }
+  },
+  "101": {
+    "cards": {
+      "0": {
+        "audioFile": "Won't all of you come to my party？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Won't all of you have a good time？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Won't all of you help each other？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Won't all of you sing together？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Won't all of you clean your hands？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Won't all of you follow the rules？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "102": {
+    "cards": {
+      "0": {
+        "audioFile": "Won’t either of them say hello？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Won’t either of them play with us？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Won’t either of them turn off the light？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Won’t either of them help their mother？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Won’t either of them finish the race？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Won’t either of them eat their vegetables？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "109": {
+    "cards": {
+      "0": {
+        "audioFile": "Will either of her parents drive us？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Will either of her parents fix the bike？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Will either of her parents buy the tickets？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Will either of her parents pick her up？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Will either of her parents answer the phone？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Will either of her parents join the meeting？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "110": {
+    "cards": {
+      "0": {
+        "audioFile": "Will each one of the boys make a wish？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Will each one of the boys finish his milk？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Will each one of the boys stand in line？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Will each one of the boys get a prize？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Will each one of the boys read one page？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Will each one of the boys hold a balloon？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "111": {
+    "cards": {
+      "0": {
+        "audioFile": "Will anybody stay at the hotel？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Will anybody stay at the party？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Will anybody stay at the bus stop？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Will anybody stay at the museum？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Will anybody stay at the playground？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Will anybody stay at the restaurant？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "112": {
+    "cards": {
+      "0": {
+        "audioFile": "Will most of us go on the trip？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Will most of us pass the test？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Will most of us watch the show？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Will most of us wear costumes？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Will most of us get a sticker？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Will most of us remember the song？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "113": {
+    "cards": {
+      "0": {
+        "audioFile": "Will any of you tell a story？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Will any of you try this food？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Will any of you sing for us？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Will any of you stay here after class？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Will any of you share your pencil？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Will any of you draw on the board？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "114": {
+    "cards": {
+      "0": {
+        "audioFile": "How much will it cost？Five dollars.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "How much will it change？Not much.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "How much will it snow tonight？A little.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "How much will it grow？A lot.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "How much will it hurt？Very badly.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "How much will it snow tonight？A little.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "115": {
+    "cards": {
+      "0": {
+        "audioFile": "Where will your sister study tomorrow？In the library.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Where will your sister put her bag？Under the desk.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Where will your sister wait for us？At the bus stop.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Where will your sister meet her friend？At the park gate.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Where will your sister plant the seeds？In the garden.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Where will your sister keep her diary？In the drawer.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "116": {
+    "cards": {
+      "0": {
+        "audioFile": "Who will he play chess with？With his brother.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Who will he go fishing with？With his grandpa.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Who will he watch the stars with？With his best friend.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Who will he write the story with？With his classmate.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Who will he walk the dog with？With his sister.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Who will he practice soccer with？With his teammates.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "120": {
+    "cards": {
+      "0": {
+        "audioFile": "Is anyone at the door？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Is anyone at the desk？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Is anyone at the window？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Is anyone at the party？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Is anyone at the beach？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Is anyone at the cinema？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "121": {
+    "cards": {
+      "0": {
+        "audioFile": "Is there anything in the sky？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Is there anything in the picture？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Is there anything in the water？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Is there anything in the room？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Is there anything in the soup？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Is there anything in the news？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "122": {
+    "cards": {
+      "0": {
+        "audioFile": "Is everyone happy with the weather？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Is everyone happy with the movie？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Is everyone happy with the trip？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Is everyone happy with the plan？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Is everyone happy with the food？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Is everyone happy with the dessert？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "123": {
+    "cards": {
+      "0": {
+        "audioFile": "Are all the toys old？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Are all the toys dirty？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Are all the toys interesting？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Are all the toys new？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Are all the toys clean？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Are all the toys boring？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "124": {
+    "cards": {
+      "0": {
+        "audioFile": "Aren't you afraid of the dark room？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Aren't you afraid of the scary movie？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Aren't you afraid of the little spider？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Aren't you afraid of the ghost？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Aren't you afraid of the loud thunder？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Aren't you afraid of the deep water？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "125": {
+    "cards": {
+      "0": {
+        "audioFile": "Isn't it time to make a card？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Isn't it time to make a wish？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Isn't it time to make a snowman？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Isn't it time to make a puppet？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Isn't it time to make a phone call？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Isn't it time to make a paper plane？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "126": {
+    "cards": {
+      "0": {
+        "audioFile": "Isn't that her house？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Isn't that her seat？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Isn't that her voice？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Isn't that her umbrella？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Isn't that her lunch box？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Isn't that her drawing？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "127": {
+    "cards": {
+      "0": {
+        "audioFile": "Isn't anyone at the store？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Isn't anyone at the station？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Isn't anyone at the office？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Isn't anyone at the pool？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Isn't anyone at the museum？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Isn't anyone at the library？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "128": {
+    "cards": {
+      "0": {
+        "audioFile": "Aren't both of your friends smart？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Aren't both of your friends cheerful？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Aren't both of your friends active？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Aren't both of your friends brave？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Aren't both of your friends honest？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Aren't both of your friends cheerful？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "130": {
+    "cards": {
+      "0": {
+        "audioFile": "How old is your pet cat？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "How old is your baby？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "How old is your grandmother？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "How old is your best friend？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "How old is your neighbor？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "How old is your Chinese teacher？.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "131": {
+    "cards": {
+      "0": {
+        "audioFile": "What is on the roof？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "What is on the plate？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "What is on the grass？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "What is on the paper？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "What is on the menu？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "What is on the screen？.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "132": {
+    "cards": {
+      "0": {
+        "audioFile": "Does anyone live in either of the houses？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Does anyone live in either of the apartments？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Does anyone live in either of the rooms？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Does anyone live in either of the villas？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Does anyone live in either of the dormitories？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Does anyone live in either of the cabins？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "133": {
+    "cards": {
+      "0": {
+        "audioFile": "Does he have any ideas？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Does he have any money？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Does he have any questions？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Does he have any paper？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Does he have any crayons？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Does he have any balloons？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "134": {
+    "cards": {
+      "0": {
+        "audioFile": "Does another boy play basketball？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Does another boy stay at home？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Does another boy watch TV？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Does another boy ride the bike？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Does another boy read the book？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Does another boy climb the tree？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "135": {
+    "cards": {
+      "0": {
+        "audioFile": "Don't you have to call the police？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Don't you have to go to school？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Don't you have to see the dentist？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Don't you have to clean the table？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Don't you have to wash clothes？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Don't you have to cook dinner？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "136": {
+    "cards": {
+      "0": {
+        "audioFile": "Doesn't he want to be a pilot？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Doesn't he want to be a singer？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Doesn't he want to be a driver？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Doesn't he want to be a policeman？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Doesn't he want to be a soldier？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Doesn't he want to be a firefighter？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "137": {
+    "cards": {
+      "0": {
+        "audioFile": "Doesn't his friend have a ticket？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Doesn't his friend have a guitar？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Doesn't his friend have a passport？.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Doesn't his friend have a camera？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Doesn't his friend have a dictionary？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Doesn't his friend have a computer？Y.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "138": {
+    "cards": {
+      "0": {
+        "audioFile": "Doesn't anyone find the exit？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Doesn't anyone find the old photo？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Doesn't anyone find the correct answer？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Doesn't anyone find the secret door？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Doesn't anyone find the remote control？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Doesn't anyone find the main street？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "139": {
+    "cards": {
+      "0": {
+        "audioFile": "Doesn't either of them drink the tea？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "Doesn't either of them see the dog？N.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "Doesn't either of them take bus？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "Doesn't either of them do homework？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "Doesn't either of them have lunch？Y.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "Doesn't either of them play computer games？N.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "140": {
+    "cards": {
+      "0": {
+        "audioFile": "When does his class go outside.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "When does his class play games.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "When does his class hand in homework.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "When does his class review lessons.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "When does his class have group work.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "When does his class practice speaking.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "141": {
+    "cards": {
+      "0": {
+        "audioFile": "How many horses does he have.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "How many knives does he have.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "How many brushes does he have.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "How many coins does he have.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "How many bowls does he have.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "How many shelves does he have.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  },
+  "142": {
+    "cards": {
+      "0": {
+        "audioFile": "How much flour does your mother want.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "1": {
+        "audioFile": "How much sugar does your mother want.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "2": {
+        "audioFile": "How much salt does your mother want.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "3": {
+        "audioFile": "How much rice does your mother want.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "4": {
+        "audioFile": "How much meat does your mother want.mp3",
+        "audioSource": "audio_teacher"
+      },
+      "5": {
+        "audioFile": "How much pepper does your mother want.mp3",
+        "audioSource": "audio_teacher"
+      }
+    }
+  }
+}

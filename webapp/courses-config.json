@@ -1,0 +1,37 @@
+{
+  "courses": [
+    {
+      "id": "grammar",
+      "name": "语法句型与词汇发音",
+      "shortName": "句型词汇",
+      "description": "基础英语句型学习+词汇发音训练，涵盖日常对话核心句式与标准发音",
+      "icon": "📝",
+      "order": 1,
+      "color": "#f97316",
+      "mediaPath": "../KC-jichujuxing/",
+      "filePattern": "L{id}.mp4"
+    },
+    {
+      "id": "phonics",
+      "name": "英语自然拼读",
+      "shortName": "拼读",
+      "description": "孙志立老师英语自然拼读课程，系统学习自然拼读规则",
+      "icon": "🔤",
+      "order": 2,
+      "color": "#34d399",
+      "mediaPath": "../KC-ziranpindu/",
+      "filePattern": "L{id}：*.mp4"
+    },
+    {
+      "id": "picturebook",
+      "name": "英文绘本阅读",
+      "shortName": "绘本",
+      "description": "孙志立老师英文绘本阅读课程，培养英语阅读兴趣",
+      "icon": "📖",
+      "order": 3,
+      "color": "#f59e0b",
+      "mediaPath": "../KC-huiben/",
+      "filePattern": "[{id}]--S*.mp4"
+    }
+  ]
+}

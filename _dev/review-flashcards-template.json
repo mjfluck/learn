@@ -1,0 +1,218 @@
+{
+  "说明": "========================================================",
+  "说明2": "复习闪卡数据模板 — 孙老师会说话的英文句型课 基础篇 L1-L145",
+  "说明3": "按课号组织，每课包含2-3种卡类型",
+  "说明4": "--------------------------------------------------------",
+  "说明5": "卡类型说明：",
+  "说明6": "  pattern  -> 句型公式卡（正面：句型+音标，背面：全部例句）",
+  "说明7": "  sentence -> 句子卡（正面：英语/中文，背面：对应的中/英文）",
+  "说明8": "  vocab    -> 词汇发音卡（正面：单词，背面：音标+中文含义）",
+  "说明9": "  qa       -> 问答卡（正面：问句，背面：答句）",
+  "说明10": "  fill     -> 填空卡（正面：带空句型+提示，背面：完整句）",
+  "说明11": "========================================================",
+
+  "meta": {
+    "totalLessons": 145,
+    "cardTypeMap": {
+      "pattern": "句型公式卡",
+      "sentence": "句子卡（英中互译）",
+      "vocab": "词汇发音卡",
+      "qa": "问答卡",
+      "fill": "填空卡"
+    }
+  },
+
+  "lessons": [
+    {
+      "lessonId": 1,
+      "name": "I am a...",
+      "type": "pattern",
+      "hasPattern": true,
+      "hasVocabulary": false,
+      "hasQA": false,
+
+      "patternCard": {
+        "front": "I am a...  /aɪæmə/  我是一个……",
+        "back": "I am a student. 我是一个学生。\nI'm a boy. 我是一个男孩。\nI'm a cook. 我是一个厨师。\nI am a teacher. 我是一名老师。\nI'm a doctor. 我是一名医生。\nI'm a football player. 我是一名足球运动员。"
+      },
+
+      "sentenceCards": [
+        { "id": 1, "front": "I am a student.", "back": "我是一个学生。" },
+        { "id": 2, "front": "我是一个学生。", "back": "I am a student." },
+        { "id": 3, "front": "I'm a boy.", "back": "我是一个男孩。" },
+        { "id": 4, "front": "我是一个男孩。", "back": "I'm a boy." },
+        { "id": 5, "front": "I'm a cook.", "back": "我是一个厨师。" },
+        { "id": 6, "front": "I'm a football player.", "back": "我是一名足球运动员。" }
+      ],
+
+      "fillCards": [
+        { "id": 1, "front": "I am a ______. (学生)", "back": "student" },
+        { "id": 2, "front": "I'm a ______. (男孩)", "back": "boy" },
+        { "id": 3, "front": "I'm a ______. (厨师)", "back": "cook" }
+      ]
+    },
+
+    {
+      "lessonId": 9,
+      "name": "Are you a...?",
+      "type": "pattern",
+      "hasPattern": true,
+      "hasQA": true,
+
+      "patternCard": {
+        "front": "Are you a...?  /ɑrjuə/  你是一个……吗？",
+        "back": "Are you a student? 你是一个学生吗？\nAre you a teacher? 你是一个老师吗？\nAre you a doctor? 你是一个医生吗？\nAre you a painter? 你是一个画家吗？\nAre you a farmer? 你是一个农民吗？\nAre you a cook? 你是一个厨师吗？"
+      },
+
+      "sentenceCards": [
+        { "id": 1, "front": "Are you a student?", "back": "你是一个学生吗？" },
+        { "id": 2, "front": "你是一个学生吗？", "back": "Are you a student?" },
+        { "id": 3, "front": "Are you a teacher?", "back": "你是一个老师吗？" },
+        { "id": 4, "front": "Are you a farmer?", "back": "你是一个农民吗？" }
+      ],
+
+      "qaCards": [
+        { "id": 1, "front": "Are you a student?", "back": "Yes, I am. / No, I'm not." },
+        { "id": 2, "front": "Are you a cook?", "back": "Yes, I am. / No, I'm not." }
+      ]
+    },
+
+    {
+      "lessonId": 38,
+      "name": "What is his...?",
+      "type": "pattern",
+      "hasPattern": true,
+      "hasQA": true,
+
+      "patternCard": {
+        "front": "What is his...?  /wətɪzɪz/  他的……是什么？\n回答: His ... is ...",
+        "back": "What is his hobby? — His hobby is chess. (国际象棋)\nWhat is his hobby? — His hobby is drawing. (画画)\nWhat is his hobby? — His hobby is science. (科学)\nWhat is his hobby? — His hobby is yoga. (瑜伽)\nWhat is his hobby? — His hobby is music. (音乐)"
+      },
+
+      "qaCards": [
+        { "id": 1, "front": "What is his hobby?", "back": "His hobby is chess." },
+        { "id": 2, "front": "What is his hobby?", "back": "His hobby is drawing." },
+        { "id": 3, "front": "What is his hobby?", "back": "His hobby is science." },
+        { "id": 4, "front": "What is his hobby?", "back": "His hobby is yoga." },
+        { "id": 5, "front": "What is his hobby?", "back": "His hobby is music." }
+      ]
+    },
+
+    {
+      "lessonId": 44,
+      "name": "I'm not a...",
+      "type": "pattern",
+      "hasPattern": true,
+      "hasFill": true,
+
+      "patternCard": {
+        "front": "I'm not a...  /aɪmna:tə/  我不是一个……",
+        "back": "I'm not a scared child. 我不是一个胆小的孩子。\nI'm not a fast reader. 我不是一个阅读速度快的人。\nI'm not a slow runner. 我不是一个跑得慢的人。\nI'm not a careless kid. 我不是一个粗心的孩子。\nI'm not a loud singer. 我不是一个唱歌大声的人。\nI'm not a lazy person. 我不是一个懒惰的人。"
+      },
+
+      "sentenceCards": [
+        { "id": 1, "front": "I'm not a scared child.", "back": "我不是一个胆小的孩子。" },
+        { "id": 2, "front": "我不是一个胆小的孩子。", "back": "I'm not a scared child." },
+        { "id": 3, "front": "I'm not a lazy person.", "back": "我不是一个懒惰的人。" },
+        { "id": 4, "front": "I'm not a fast reader.", "back": "我不是一个阅读速度快的人。" }
+      ],
+
+      "fillCards": [
+        { "id": 1, "front": "I'm not a ______ child. (胆小的)", "back": "scared" },
+        { "id": 2, "front": "I'm not a ______ person. (懒惰的)", "back": "lazy" },
+        { "id": 3, "front": "I'm not a ______ kid. (粗心的)", "back": "careless" }
+      ]
+    },
+
+    {
+      "lessonId": 59,
+      "name": "Do you have a...?",
+      "type": "pattern",
+      "hasPattern": true,
+      "hasQA": true,
+
+      "patternCard": {
+        "front": "Do you have a...?  /du:ju:hævə/  你有……吗？\nYes, I do. / No, I don't.",
+        "back": "Do you have a lamp? — Yes, I do.\nDo you have a ruler? — No, I don't.\nDo you have a pencil case? — No, I don't.\nDo you have a study? — Yes, I do.\nDo you have a computer? — Yes, I do.\nDo you have a suitcase? — No, I don't."
+      },
+
+      "qaCards": [
+        { "id": 1, "front": "Do you have a lamp?", "back": "Yes, I do." },
+        { "id": 2, "front": "Do you have a ruler?", "back": "No, I don't." },
+        { "id": 3, "front": "Do you have a computer?", "back": "Yes, I do." },
+        { "id": 4, "front": "Do you have a suitcase?", "back": "No, I don't." }
+      ],
+
+      "sentenceCards": [
+        { "id": 1, "front": "Do you have a lamp?", "back": "你有台灯吗？" },
+        { "id": 2, "front": "你有台灯吗？", "back": "Do you have a lamp?" },
+        { "id": 3, "front": "Do you have a computer?", "back": "你有电脑吗？" }
+      ]
+    },
+
+    {
+      "lessonId": 4,
+      "name": "词汇发音练习（1）",
+      "type": "vocabulary",
+      "hasPattern": false,
+      "hasVocabulary": true,
+
+      "vocabCards": [
+        { "id": 1, "front": "book", "back": "/bʊk/  书", "group": "练习词" },
+        { "id": 2, "front": "good", "back": "/ɡʊd/  好的", "group": "练习词" },
+        { "id": 3, "front": "foot", "back": "/fʊt/  脚", "group": "练习词" },
+        { "id": 4, "front": "table", "back": "/ˈteɪbl/  桌子", "group": "练习词" },
+        { "id": 5, "front": "face", "back": "/feɪs/  脸", "group": "练习词" },
+        { "id": 6, "front": "make", "back": "/meɪk/  制作", "group": "练习词" },
+        { "id": 7, "front": "look", "back": "/lʊk/  看", "group": "扩展词" },
+        { "id": 8, "front": "wood", "back": "/wʊd/  木头", "group": "扩展词" },
+        { "id": 9, "front": "take", "back": "/teɪk/  拿，取", "group": "扩展词" },
+        { "id": 10, "front": "name", "back": "/neɪm/  名字", "group": "扩展词" }
+      ]
+    },
+
+    {
+      "lessonId": 78,
+      "name": "I will be a...",
+      "type": "pattern",
+      "hasPattern": true,
+      "hasFill": true,
+
+      "patternCard": {
+        "front": "I will be a...  /aɪ wɪl bi: ə/\nI'll be a...  /aɪl bi: ə/\n我将会成为一名……",
+        "back": "I will be a tailor. 我将会成为一名裁缝。\nI'll be a zookeeper. 我将会成为一名动物园管理员。\nI'll be a tour guide. 我将会成为一名导游。\nI will be a florist. 我将会成为一名花匠。\nI will be a reporter. 我将会成为一名记者。\nI'll be a film director. 我将会成为一名电影导演。"
+      },
+
+      "sentenceCards": [
+        { "id": 1, "front": "I will be a tailor.", "back": "我将会成为一名裁缝。" },
+        { "id": 2, "front": "我将会成为一名裁缝。", "back": "I will be a tailor." },
+        { "id": 3, "front": "I'll be a tour guide.", "back": "我将会成为一名导游。" },
+        { "id": 4, "front": "I'll be a film director.", "back": "我将会成为一名电影导演。" }
+      ],
+
+      "fillCards": [
+        { "id": 1, "front": "I will be a ______. (裁缝)", "back": "tailor" },
+        { "id": 2, "front": "I'll be a ______. (导游)", "back": "tour guide" },
+        { "id": 3, "front": "I will be a ______. (记者)", "back": "reporter" },
+        { "id": 4, "front": "I'll be a ______. (电影导演)", "back": "film director" }
+      ]
+    },
+
+    {
+      "lessonId": 85,
+      "name": "Will you learn...?",
+      "type": "pattern",
+      "hasPattern": true,
+
+      "patternCard": {
+        "front": "Will you learn...?  /wɪlju:lə:rn/\n你会学习……吗？\n（将来时疑问句）",
+        "back": "Will you learn this song tomorrow? 明天你会学习这首歌吗？\nWill you learn English next year? 明年你会学习英语吗？\nWill you learn the new words next week? 下周你会学习这些新单词吗？\nWill you learn German next term? 下学期你会学习德语吗？\nWill you learn computer skills next Monday? 下周一你会学习电脑技能吗？\nWill you learn the rules tomorrow morning? 明天早上你会学习这些规则吗？"
+      },
+
+      "qaCards": [
+        { "id": 1, "front": "Will you learn this song tomorrow?", "back": "Yes, I will. / No, I won't." },
+        { "id": 2, "front": "Will you learn English next year?", "back": "Yes, I will. / No, I won't." }
+      ]
+    }
+  ]
+}

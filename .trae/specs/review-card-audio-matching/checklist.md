@@ -1,0 +1,13 @@
+- [x] 后端 `/api/serveAudio` 接口实现：接收 path 参数，正确返回 MP3 文件
+- [x] 后端 `/api/serveAudio` 接口实现：文件不存在时返回 404
+- [x] 后端 `/api/getReviewCardAudio` 接口实现：接收 lessonId+sentence，返回匹配的音频路径
+- [x] 后端 `/api/getReviewCardAudio` 接口实现：精确匹配失败时降级到 audio_teacher 模糊匹配
+- [x] 后端 `/api/getReviewCards` 接口实现：返回包含完整卡片数据的 JSON（en, cn, image, audioFilePath）
+- [x] 前端 `loadReviewCards()` 函数实现：正确从 API 加载数据并赋值到 `reviewCardData`
+- [x] 前端 `generateFlashcards()` 修改：使用 `reviewCardData` 替代 `FLASHCARD_CONTENT` 生成闪卡组
+- [x] 前端 `updateFlashcard()` 修改：每张卡片显示"🔊 播放音频"按钮
+- [x] 前端 `playCardAudio()` 函数实现：通过 `/api/serveAudio` 播放 MP3 音频
+- [x] 前端 `playCardAudio()` 函数实现：同一时间只播放一个音频，切换时停止前一个
+- [x] 同步脚本 `_dev/sync_cards_from_content.py`：为每张卡片匹配并写入音频路径
+- [x] 同步脚本 `_dev/sync_cards_from_content.py`：运行后 `_dev/review-cards.json` 包含 `audioOriginal` 和 `audioTeacher` 字段
+- [x] 端到端验证：打开闪卡复习页面，点击音频按钮能正常播放对应 MP3

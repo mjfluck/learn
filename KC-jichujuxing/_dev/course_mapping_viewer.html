@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课程内容映射查看器</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f5f7fa; color: #333; }
+.header { background: linear-gradient(135deg, #1a73e8, #0d47a1); color: #fff; padding: 24px 32px; }
+.header h1 { font-size: 24px; font-weight: 600; }
+.header p { font-size: 14px; opacity: .85; margin-top: 6px; }
+.stats-bar { display: flex; gap: 16px; padding: 20px 32px; flex-wrap: wrap; }
+.stat-card { background: #fff; border-radius: 10px; padding: 16px 24px; flex: 1; min-width: 150px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.stat-card .label { font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: .5px; }
+.stat-card .value { font-size: 28px; font-weight: 700; margin-top: 4px; }
+.stat-card .value.green { color: #34a853; }
+.stat-card .value.red { color: #ea4335; }
+.stat-card .value.orange { color: #fbbc04; }
+.controls { padding: 0 32px 16px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.controls input, .controls select { padding: 8px 12px; border: 1px solid #dadce0; border-radius: 6px; font-size: 14px; background: #fff; }
+.controls input { flex: 1; min-width: 200px; }
+.controls select { min-width: 120px; }
+.table-wrap { margin: 0 32px 32px; background: #fff; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,.08); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+thead { background: #f8f9fa; }
+th { padding: 12px 14px; text-align: left; font-weight: 600; color: #555; border-bottom: 2px solid #e8eaed; cursor: pointer; white-space: nowrap; user-select: none; }
+th:hover { color: #1a73e8; }
+th .arrow { font-size: 10px; margin-left: 4px; }
+td { padding: 10px 14px; border-bottom: 1px solid #f0f1f3; vertical-align: middle; }
+tr:hover td { background: #f8faff; }
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+.badge.complete { background: #e6f4ea; color: #1e7e34; }
+.badge.incomplete { background: #fce8e6; color: #c5221f; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 6px; }
+.status-dot.yes { background: #34a853; }
+.status-dot.no { background: #ea4335; }
+.cid { font-weight: 600; color: #1a73e8; }
+.file-count { font-size: 12px; color: #666; }
+.type-tag { padding: 2px 8px; border-radius: 4px; font-size: 11px; }
+.type-tag.sentence_pattern { background: #e8f0fe; color: #1967d2; }
+.type-tag.vocab_pronunciation { background: #fef7e0; color: #e37400; }
+.path-text { font-size: 11px; color: #888; font-family: 'Courier New', monospace; word-break: break-all; }
+.footer { text-align: center; padding: 20px; color: #888; font-size: 12px; }
+.links { display: flex; gap: 20px; justify-content: center; margin-top: 8px; }
+.links a { color: #1a73e8; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+@media (max-width: 768px) {
+  .header, .stats-bar, .controls, .table-wrap { margin-left: 12px; margin-right: 12px; }
+  .stats-bar { padding: 12px; }
+  .stat-card { min-width: 120px; padding: 12px 16px; }
+  .controls { padding: 0 12px 12px; }
+  th, td { padding: 8px 10px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>课程内容映射查看器</h1>
+  <p id="header-info">加载中...</p>
+</div>
+
+<div class="stats-bar" id="stats-bar"></div>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="搜索课程编号、标题..." oninput="renderTable()">
+  <select id="filterStatus" onchange="renderTable()">
+    <option value="all">全部状态</option>
+    <option value="complete">✅ 完整</option>
+    <option value="incomplete">❌ 缺失</option>
+  </select>
+  <select id="filterType" onchange="renderTable()">
+    <option value="all">全部类型</option>
+    <option value="sentence_pattern">句型课</option>
+    <option value="vocab_pronunciation">词汇发音课</option>
+  </select>
+  <span style="font-size:13px;color:#888;" id="count-info"></span>
+</div>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th onclick="sortBy('id')">课号 <span class="arrow" id="s-id"></span></th>
+        <th onclick="sortBy('title')">标题 <span class="arrow" id="s-title"></span></th>
+        <th>类型</th>
+        <th>视频</th>
+        <th>原声音频</th>
+        <th>老师带读</th>
+        <th>状态</th>
+        <th>视频文件</th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+</div>
+
+<div class="footer">
+  <p>数据来源: course_mapping.json (生成日期: <span id="gen-date"></span>)</p>
+  <div class="links">
+    <a href="course_mapping.json" target="_blank">查看 JSON</a>
+    <a href="missing_report.md" target="_blank">查看缺失报告</a>
+    <a href="menuL1-145.docx" target="_blank">查看文档</a>
+  </div>
+</div>
+
+<script>
+let data = null;
+let sortField = 'id';
+let sortDir = 1;
+
+function loadData() {
+  fetch('course_mapping.json')
+    .then(r => r.json())
+    .then(d => {
+      data = d;
+      document.getElementById('header-info').textContent =
+        '共 ' + d.total_courses + ' 门课程 | 来源: ' + d.source_document + ' | 版本: ' + d.version;
+      document.getElementById('gen-date').textContent = d.generated_at;
+      renderStats();
+      renderTable();
+    })
+    .catch(e => {
+      document.getElementById('table-body').innerHTML =
+        '<tr><td colspan="8" style="text-align:center;padding:40px;color:#ea4335;">加载 course_mapping.json 失败: ' + e.message + '</td></tr>';
+    });
+}
+
+function renderStats() {
+  if (!data) return;
+  const c = data.courses;
+  const total = c.length;
+  const complete = c.filter(x => x.status === 'complete').length;
+  const incomplete = c.filter(x => x.status === 'incomplete').length;
+  const hasVideo = c.filter(x => x.resources.video.exists).length;
+  const hasOrig = c.filter(x => x.resources.audio_original.exists && x.resources.audio_original.file_count > 0).length;
+  const hasTeach = c.filter(x => x.resources.audio_teacher.exists && x.resources.audio_teacher.file_count > 0).length;
+  const sb = document.getElementById('stats-bar');
+  sb.innerHTML = [
+    '<div class="stat-card"><div class="label">课程总数</div><div class="value">' + total + '</div></div>',
+    '<div class="stat-card"><div class="label">完整</div><div class="value green">' + complete + '</div></div>',
+    '<div class="stat-card"><div class="label">缺失</div><div class="value ' + (incomplete > 0 ? 'red' : 'green') + '">' + incomplete + '</div></div>',
+    '<div class="stat-card"><div class="label">有视频</div><div class="value ' + (hasVideo === total ? 'green' : 'orange') + '">' + hasVideo + '/' + total + '</div></div>',
+    '<div class="stat-card"><div class="label">有原声</div><div class="value ' + (hasOrig === total ? 'green' : 'orange') + '">' + hasOrig + '/' + total + '</div></div>',
+    '<div class="stat-card"><div class="label">有老师带读</div><div class="value ' + (hasTeach === total ? 'green' : 'orange') + '">' + hasTeach + '/' + total + '</div></div>'
+  ].join('');
+}
+
+function renderTable() {
+  if (!data) return;
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const fs = document.getElementById('filterStatus').value;
+  const ft = document.getElementById('filterType').value;
+
+  let list = data.courses.filter(c => {
+    if (fs !== 'all' && c.status !== fs) return false;
+    if (ft !== 'all' && c.type !== ft) return false;
+    if (q && c.id.indexOf(q) === -1 && c.title.toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+
+  list.sort((a, b) => {
+    let va, vb;
+    if (sortField === 'id') { va = parseInt(a.id); vb = parseInt(b.id); }
+    else if (sortField === 'title') { va = a.title; vb = b.title; }
+    else { va = a.id; vb = b.id; }
+    if (va < vb) return -sortDir;
+    if (va > vb) return sortDir;
+    return 0;
+  });
+
+  document.getElementById('count-info').textContent = '显示 ' + list.length + ' / ' + data.courses.length + ' 课';
+
+  const icons = { id: 's-' + sortField };
+  document.querySelectorAll('th .arrow').forEach(el => el.textContent = '');
+  const arrowEl = document.getElementById(icons.id);
+  if (arrowEl) arrowEl.textContent = sortDir === 1 ? '▲' : '▼';
+
+  const tbody = document.getElementById('table-body');
+  tbody.innerHTML = list.map(c => {
+    const v = c.resources.video;
+    const o = c.resources.audio_original;
+    const t = c.resources.audio_teacher;
+    const dot = s => '<span class="status-dot ' + (s ? 'yes' : 'no') + '"></span>';
+    return '<tr>' +
+      '<td class="cid">L' + c.id + '</td>' +
+      '<td>' + c.title + '</td>' +
+      '<td><span class="type-tag ' + c.type + '">' + (c.type === 'sentence_pattern' ? '句型' : '词汇发音') + '</span></td>' +
+      '<td>' + dot(v.exists) + (v.exists ? '有' : '无') + '</td>' +
+      '<td>' + dot(o.exists && o.file_count > 0) + (o.exists ? o.file_count + ' 个' : '无') + '</td>' +
+      '<td>' + dot(t.exists && t.file_count > 0) + (t.exists ? t.file_count + ' 个' : '无') + '</td>' +
+      '<td><span class="badge ' + c.status + '">' + (c.status === 'complete' ? '✅ 完整' : '❌ 缺失') + '</span></td>' +
+      '<td class="path-text" title="' + (v.file || '') + '">' + (v.file ? v.file.substring(0, 30) + (v.file.length > 30 ? '…' : '') : '—') + '</td>' +
+      '</tr>';
+  }).join('');
+}
+
+function sortBy(field) {
+  if (sortField === field) sortDir = -sortDir;
+  else { sortField = field; sortDir = 1; }
+  renderTable();
+}
+
+loadData();
+</script>
+</body>
+</html>

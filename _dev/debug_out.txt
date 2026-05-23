@@ -1,0 +1,2 @@
+<div class="confirm-bar" id="confirmBar" style="display:none;">
+    <div class="label" id="confirmLabel">⬜ 尚未确认</div>
